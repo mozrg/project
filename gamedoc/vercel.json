@@ -1,0 +1,11 @@
+{
+  "framework": null,
+  "buildCommand": "node build-vercel.js",
+  "outputDirectory": "public",
+  "functions": {
+    "api/*.mjs": {
+      "includeFiles": "data/**/*.json",
+      "excludeFiles": "{.editor-password,config.json,.env*}"
+    }
+  }
+}

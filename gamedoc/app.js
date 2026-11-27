@@ -574,7 +574,8 @@
         const now = new Date();
         const hh = String(now.getHours()).padStart(2, '0');
         const mm = String(now.getMinutes()).padStart(2, '0');
-        txt.textContent = serverOn ? `Сохранено в папку data, ${hh}:${mm}` : `Сохранено в браузере, ${hh}:${mm}`;
+        const destination = serverOn && !cloudStorage ? 'в папку data' : 'в браузере';
+        txt.textContent = `Сохранено ${destination}, ${hh}:${mm}`;
       } catch (_) {
         txt.textContent = 'Ошибка сохранения';
       }
@@ -587,6 +588,7 @@
 
   // --- Автосохранение на диск через локальный сервер (server.js) ---
   let serverOn = false;
+  let cloudStorage = false;
   let syncBusy = false;
   let syncDirty = false;
   let hasUnsaved = false;
@@ -627,7 +629,10 @@
           body: JSON.stringify(state)
         });
         if (!r.ok) throw new Error('save failed');
-        if (!syncDirty) hasUnsaved = false;
+        if (!syncDirty) {
+          hasUnsaved = false;
+          if (cloudStorage) document.getElementById('saveStatusText').textContent = 'Сохранено на сервере';
+        }
       } while (syncDirty);
     } catch (_) {
       serverOn = false;
@@ -639,7 +644,7 @@
 
   function applyReadonly() {
     if (canEdit) return;
-    document.querySelectorAll('input:not([type=file]):not(#searchInput), textarea').forEach(el => { if (!el.readOnly) el.readOnly = true; });
+    document.querySelectorAll('input:not([type=file]):not(#searchInput):not(#editPassword), textarea').forEach(el => { if (!el.readOnly) el.readOnly = true; });
     document.querySelectorAll('select').forEach(el => { if (!el.disabled) el.disabled = true; });
   }
 
@@ -651,24 +656,59 @@
   }
 
   function setupAuthBtn() {
-    const b = document.getElementById('authBtn');
-    b.classList.remove('hidden');
-    b.querySelector('span').textContent = canEdit ? 'Выйти из режима правки' : 'Войти для редактирования';
-    b.onclick = async () => {
-      if (canEdit) {
-        await fetch('/api/logout', { method: 'POST' });
-        location.reload();
+    const button = document.getElementById('authBtn');
+    const dialog = document.getElementById('loginDialog');
+    const form = document.getElementById('loginForm');
+    const input = document.getElementById('editPassword');
+    const error = document.getElementById('loginError');
+    const submit = document.getElementById('loginSubmit');
+    const messages = {
+      wrong_password: 'Неверный пароль',
+      too_many_attempts: 'Слишком много попыток. Попробуйте позже.',
+      auth_not_configured: 'Пароль редактора ещё не задан на сервере.',
+      storage_not_configured: 'Хранилище правок ещё не подключено.',
+    };
+    const unavailable = 'Вход временно недоступен. Попробуйте позже.';
+
+    button.classList.remove('hidden');
+    button.querySelector('span').textContent = canEdit ? 'Выйти из режима правки' : 'Войти для редактирования';
+    button.onclick = async () => {
+      if (!canEdit) {
+        form.reset();
+        error.textContent = '';
+        dialog.showModal();
         return;
       }
-      const pw = prompt('Пароль для редактирования:');
-      if (pw === null) return;
-      const r = await fetch('/api/login', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ password: pw })
-      });
-      if (r.ok) location.reload();
-      else showToast(r.status === 429 ? 'Слишком много попыток, подождите' : 'Неверный пароль');
+      try {
+        const r = await fetch('/api/logout', { method: 'POST' });
+        if (r.ok) return location.reload();
+      } catch (_) {}
+      showToast('Не удалось выйти из режима правки');
+    };
+
+    document.getElementById('loginCancel').onclick = () => dialog.close();
+    dialog.onclose = () => form.reset();
+    form.onsubmit = async event => {
+      event.preventDefault();
+      if (submit.disabled) return;
+      submit.disabled = true;
+      error.textContent = '';
+      try {
+        const r = await fetch('/api/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ password: input.value })
+        });
+        const data = await r.json();
+        if (r.ok && data.ok === true) return location.reload();
+        error.textContent = messages[data.error] || unavailable;
+      } catch (_) {
+        error.textContent = unavailable;
+      } finally {
+        submit.disabled = false;
+        input.value = '';
+        if (dialog.open) input.focus();
+      }
     };
   }
 
@@ -679,12 +719,14 @@
       return;
     }
     try {
-      const r = await fetch('/api/project', { cache: 'no-store' });
-      if (r.status !== 200 && r.status !== 404) throw new Error('no server');
-      serverOn = true;
-      const me = await fetch('/api/me').then(x => x.json()).catch(() => ({ edit: false }));
-      setAccess(!!me.edit);
+      const me = await fetch('/api/me', { cache: 'no-store' }).then(r => r.json());
+      if (typeof me.edit !== 'boolean') throw new Error('no server');
+      cloudStorage = me.cloud === true;
+      setAccess(me.edit);
       setupAuthBtn();
+      const r = await fetch('/api/project', { cache: 'no-store' });
+      if (r.status !== 200 && r.status !== 404) throw new Error('no project');
+      serverOn = true;
       if (r.status === 200) {
         const data = await r.json();
         if (data && Array.isArray(data.pages) && data.pages.length) {
@@ -699,9 +741,11 @@
       }
       window.addEventListener('focus', pullExternalPages);
       document.addEventListener('visibilitychange', () => { if (!document.hidden) pullExternalPages(); });
-      txt.textContent = canEdit ? 'Сохраняется в папку data' : 'Режим просмотра';
+      const destination = cloudStorage ? 'на сервере' : 'в папку data';
+      txt.textContent = canEdit ? `Сохраняется ${destination}` : 'Режим просмотра';
     } catch (_) {
-      txt.textContent = 'Только в браузере — запустите start.bat';
+      if (document.getElementById('authBtn').classList.contains('hidden')) setAccess(false);
+      txt.textContent = 'Сервер недоступен';
     }
   }
 
@@ -2398,7 +2442,8 @@
     document.getElementById('backdrop').addEventListener('click', closeMobileSidebar);
     document.addEventListener('keydown', (e) => {
       if (!canEdit && ['Enter', 'Backspace', 'Delete', 'Tab'].includes(e.key) &&
-          /^(INPUT|TEXTAREA)$/.test(e.target.tagName) && e.target.id !== 'searchInput') e.stopImmediatePropagation();
+          /^(INPUT|TEXTAREA)$/.test(e.target.tagName) &&
+          !['searchInput', 'editPassword'].includes(e.target.id)) e.stopImmediatePropagation();
     }, true);
     new MutationObserver(applyReadonly).observe(document.body, { childList: true, subtree: true });
     document.getElementById('searchInput').addEventListener('keydown', (e) => {

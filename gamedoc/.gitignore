@@ -1,0 +1,6 @@
+/.editor-password
+/config.json
+/.env*
+/.vercel/
+/node_modules/
+/public/
