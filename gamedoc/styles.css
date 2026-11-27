@@ -1551,6 +1551,7 @@ body.readonly .graph-node { cursor: default; }
 
 .login-dialog {
   width: min(360px, calc(100% - 32px));
+  margin: auto;
   padding: 24px;
   background: var(--bg-sidebar);
   color: var(--text);
