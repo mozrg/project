@@ -1,0 +1,18 @@
+{
+  "id": "page_luau",
+  "sectionId": "logic",
+  "title": "Архитектура Luau",
+  "summary": "Хранение рецептов, инвентаря и DataStore в Roblox Studio.",
+  "status": "idea",
+  "tags": [
+    "Luau"
+  ],
+  "blocks": [
+    {
+      "id": "b_mwwc5ovi_y5aif",
+      "type": "code",
+      "title": "ItemsConfig.lua",
+      "content": "local Items = {\n  BasicPCB = {\n    Name = \"Печатная плата\",\n    Tier = 1,\n    Price = 25,\n    Recipe = { Copper = 1, Fiberglass = 1 }\n  },\n  StarterGPU = {\n    Name = \"Бюджетная GPU\",\n    Tier = 2,\n    Price = 320,\n    Recipe = { BasicPCB = 1, SimpleChip = 1, Fan = 1 }\n  }\n}\n\nreturn Items"
+    }
+  ]
+}

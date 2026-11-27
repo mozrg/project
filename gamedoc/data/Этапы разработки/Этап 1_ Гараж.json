@@ -1,0 +1,19 @@
+{
+  "id": "page_stage_1",
+  "sectionId": "stages",
+  "title": "Этап 1: Гараж",
+  "summary": "Начало игры",
+  "status": "progress",
+  "tags": [
+    "Этап 1",
+    "MVP"
+  ],
+  "blocks": [
+    {
+      "id": "b_mwwjeu4r_gb97f",
+      "type": "text",
+      "title": "Заметка",
+      "content": ""
+    }
+  ]
+}

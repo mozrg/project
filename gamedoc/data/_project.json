@@ -1,0 +1,45 @@
+{
+  "projectTitle": "Tech Foundry",
+  "activeView": "page",
+  "activePageId": "p_mwwje6kl_gy8h4",
+  "migrations": {
+    "electronics_catalog_v1": true,
+    "progression_markets_v1": true
+  },
+  "kanban": [
+    {
+      "id": "t_mwwc5ovi_yhzf7",
+      "column": "todo",
+      "title": "Расписать пошагово Этап 1",
+      "note": "Сырьё, верстак, первые 4 детали и цены"
+    },
+    {
+      "id": "t_mwwc5ovi_75jb5",
+      "column": "todo",
+      "title": "Продумать мини-игру пайки",
+      "note": "Короткая механика на точность или тайминг"
+    },
+    {
+      "id": "t_mwwc5ovi_vncg1",
+      "column": "progress",
+      "title": "Составить дерево электроники",
+      "note": "От базовых плат до смартфонов, дронов и роботов"
+    },
+    {
+      "id": "t_mwwc5ovi_5xrg6",
+      "column": "done",
+      "title": "Определить формат игры",
+      "note": "Гибрид: прототип руками → серийный выпуск на станках"
+    }
+  ],
+  "order": [
+    "page_stage_1",
+    "page_stage_2",
+    "page_stage_3",
+    "page_electronics",
+    "page_luau",
+    "p_mwwcdy2s_avq50",
+    "p_mwwje6kl_gy8h4",
+    "page_progression_markets"
+  ]
+}
