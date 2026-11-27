@@ -1,0 +1,672 @@
+{
+  "tf_pc_workstation": {
+    "sizeMeters": [
+      2.12,
+      0.94,
+      1.43
+    ],
+    "meshCount": 19,
+    "totalTriangles": 6764,
+    "meshes": [
+      {
+        "name": "PC_Frame",
+        "triangles": 2384,
+        "srgb": [
+          40,
+          44,
+          54
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "PC_Top",
+        "triangles": 60,
+        "srgb": [
+          118,
+          82,
+          52
+        ],
+        "robloxMaterial": "WoodPlanks"
+      },
+      {
+        "name": "PC_DrawerCab",
+        "triangles": 60,
+        "srgb": [
+          32,
+          36,
+          44
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "PC_Drawers",
+        "triangles": 360,
+        "srgb": [
+          46,
+          52,
+          62
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "PC_DeskMat",
+        "triangles": 60,
+        "srgb": [
+          24,
+          28,
+          36
+        ],
+        "robloxMaterial": "Fabric"
+      },
+      {
+        "name": "PC_MonitorArm",
+        "triangles": 1732,
+        "srgb": [
+          40,
+          44,
+          54
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "PC_MainMonitor",
+        "triangles": 120,
+        "srgb": [
+          22,
+          25,
+          32
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "PC_MainScreen",
+        "triangles": 12,
+        "srgb": [
+          14,
+          18,
+          26
+        ],
+        "robloxMaterial": "Glass"
+      },
+      {
+        "name": "PC_SideMonitor",
+        "triangles": 60,
+        "srgb": [
+          22,
+          25,
+          32
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "PC_SideScreen",
+        "triangles": 12,
+        "srgb": [
+          14,
+          18,
+          26
+        ],
+        "robloxMaterial": "Glass"
+      },
+      {
+        "name": "PC_CaseChassis",
+        "triangles": 504,
+        "srgb": [
+          28,
+          32,
+          40
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "PC_CaseGlass",
+        "triangles": 60,
+        "srgb": [
+          120,
+          155,
+          195
+        ],
+        "robloxMaterial": "Glass"
+      },
+      {
+        "name": "PC_CaseInterior",
+        "triangles": 300,
+        "srgb": [
+          44,
+          52,
+          66
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "PC_CaseRGB",
+        "triangles": 192,
+        "srgb": [
+          40,
+          210,
+          255
+        ],
+        "robloxMaterial": "Neon"
+      },
+      {
+        "name": "PC_Keyboard",
+        "triangles": 120,
+        "srgb": [
+          22,
+          25,
+          32
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "PC_Keycaps",
+        "triangles": 240,
+        "srgb": [
+          210,
+          216,
+          226
+        ],
+        "robloxMaterial": "Plastic"
+      },
+      {
+        "name": "PC_AccentKeys",
+        "triangles": 120,
+        "srgb": [
+          56,
+          136,
+          246
+        ],
+        "robloxMaterial": "Neon"
+      },
+      {
+        "name": "PC_Speakers",
+        "triangles": 120,
+        "srgb": [
+          22,
+          25,
+          32
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "PC_Mug",
+        "triangles": 248,
+        "srgb": [
+          232,
+          236,
+          242
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      }
+    ],
+    "file": "C:\\Users\\Miver\\OneDrive\\Документы\\GitHub\\project\\models\\tf_pc_workstation.glb",
+    "expectedHeightStuds": 5.3,
+    "asymmetricFeature": "Tower & drawers on +X, side vertical monitor on -X, monitors & keyboard face -Y (Blender)"
+  },
+  "tf_office_chair": {
+    "sizeMeters": [
+      0.638,
+      0.6147,
+      1.2613
+    ],
+    "meshCount": 4,
+    "totalTriangles": 5012,
+    "meshes": [
+      {
+        "name": "Chair_Base",
+        "triangles": 3100,
+        "srgb": [
+          44,
+          48,
+          56
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Chair_Cushion",
+        "triangles": 180,
+        "srgb": [
+          26,
+          30,
+          38
+        ],
+        "robloxMaterial": "Fabric"
+      },
+      {
+        "name": "Chair_Accent",
+        "triangles": 60,
+        "srgb": [
+          42,
+          118,
+          224
+        ],
+        "robloxMaterial": "Fabric"
+      },
+      {
+        "name": "Chair_Arms",
+        "triangles": 1672,
+        "srgb": [
+          44,
+          48,
+          56
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      }
+    ],
+    "file": "C:\\Users\\Miver\\OneDrive\\Документы\\GitHub\\project\\models\\tf_office_chair.glb",
+    "expectedHeightStuds": 4.4,
+    "asymmetricFeature": "Backrest at +Y, Seat opens toward -Y (Blender)"
+  },
+  "tf_lab_psu_scope": {
+    "sizeMeters": [
+      1.07,
+      0.31,
+      0.2738
+    ],
+    "meshCount": 10,
+    "totalTriangles": 3196,
+    "meshes": [
+      {
+        "name": "PSU_Body",
+        "triangles": 1224,
+        "srgb": [
+          228,
+          232,
+          238
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "PSU_Bezel",
+        "triangles": 60,
+        "srgb": [
+          32,
+          36,
+          44
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "PSU_Screen",
+        "triangles": 12,
+        "srgb": [
+          16,
+          22,
+          28
+        ],
+        "robloxMaterial": "Glass"
+      },
+      {
+        "name": "PSU_Knobs",
+        "triangles": 104,
+        "srgb": [
+          70,
+          78,
+          92
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "PSU_RedPost",
+        "triangles": 44,
+        "srgb": [
+          220,
+          48,
+          48
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "PSU_BlackPost",
+        "triangles": 104,
+        "srgb": [
+          30,
+          32,
+          38
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Scope_Body",
+        "triangles": 1224,
+        "srgb": [
+          205,
+          214,
+          224
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Scope_Bezel",
+        "triangles": 60,
+        "srgb": [
+          32,
+          36,
+          44
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Scope_Screen",
+        "triangles": 12,
+        "srgb": [
+          16,
+          22,
+          28
+        ],
+        "robloxMaterial": "Glass"
+      },
+      {
+        "name": "Scope_Knobs",
+        "triangles": 352,
+        "srgb": [
+          70,
+          78,
+          92
+        ],
+        "robloxMaterial": "Metal"
+      }
+    ],
+    "file": "C:\\Users\\Miver\\OneDrive\\Документы\\GitHub\\project\\models\\tf_lab_psu_scope.glb",
+    "expectedHeightStuds": 0.9,
+    "asymmetricFeature": "PSU at -X, Scope at +X, screens face -Y (Blender)"
+  },
+  "tf_workbench_props": {
+    "sizeMeters": [
+      4.1521,
+      0.5563,
+      0.6491
+    ],
+    "meshCount": 19,
+    "totalTriangles": 9496,
+    "meshes": [
+      {
+        "name": "LampFixed_Arm",
+        "triangles": 1376,
+        "srgb": [
+          38,
+          42,
+          50
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "LampFixed_Shade",
+        "triangles": 60,
+        "srgb": [
+          38,
+          42,
+          50
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "LampFixed_Bulb",
+        "triangles": 60,
+        "srgb": [
+          255,
+          224,
+          175
+        ],
+        "robloxMaterial": "Neon"
+      },
+      {
+        "name": "Peg_Rail",
+        "triangles": 60,
+        "srgb": [
+          54,
+          60,
+          72
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Peg_Blades",
+        "triangles": 352,
+        "srgb": [
+          178,
+          186,
+          198
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Peg_RedHandles",
+        "triangles": 1056,
+        "srgb": [
+          214,
+          48,
+          48
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Peg_BlueHandles",
+        "triangles": 1056,
+        "srgb": [
+          42,
+          118,
+          224
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Spool_Stand",
+        "triangles": 1224,
+        "srgb": [
+          54,
+          60,
+          72
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Spool_Wire",
+        "triangles": 188,
+        "srgb": [
+          205,
+          212,
+          222
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Chem_FluxBottle",
+        "triangles": 164,
+        "srgb": [
+          232,
+          148,
+          36
+        ],
+        "robloxMaterial": "Glass"
+      },
+      {
+        "name": "Chem_IPABottle",
+        "triangles": 164,
+        "srgb": [
+          42,
+          118,
+          224
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Chem_Caps",
+        "triangles": 88,
+        "srgb": [
+          54,
+          60,
+          72
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Fume_Body",
+        "triangles": 60,
+        "srgb": [
+          54,
+          60,
+          72
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Fume_Filter",
+        "triangles": 60,
+        "srgb": [
+          34,
+          38,
+          46
+        ],
+        "robloxMaterial": "Fabric"
+      },
+      {
+        "name": "Bins_Blue",
+        "triangles": 240,
+        "srgb": [
+          42,
+          118,
+          224
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Bins_Red",
+        "triangles": 240,
+        "srgb": [
+          214,
+          48,
+          48
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Bins_Green",
+        "triangles": 120,
+        "srgb": [
+          38,
+          176,
+          86
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Stool_Frame",
+        "triangles": 2692,
+        "srgb": [
+          54,
+          60,
+          72
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Stool_Seat",
+        "triangles": 236,
+        "srgb": [
+          34,
+          38,
+          46
+        ],
+        "robloxMaterial": "Leather"
+      }
+    ],
+    "file": "C:\\Users\\Miver\\OneDrive\\Документы\\GitHub\\project\\models\\tf_workbench_props.glb",
+    "expectedHeightStuds": 2.3,
+    "asymmetricFeature": "Packed props along X axis: LampFixed(-1.2), Peg(-0.5), Spool(+0.15), Chem(+0.45), Fume(+0.82), Bins(+1.35), Stool(+2.15)"
+  },
+  "tf_garage_props": {
+    "sizeMeters": [
+      2.4825,
+      0.38,
+      0.72
+    ],
+    "meshCount": 8,
+    "totalTriangles": 980,
+    "meshes": [
+      {
+        "name": "Breaker_Body",
+        "triangles": 120,
+        "srgb": [
+          124,
+          134,
+          148
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Breaker_Switches",
+        "triangles": 360,
+        "srgb": [
+          36,
+          40,
+          48
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Breaker_MainRed",
+        "triangles": 60,
+        "srgb": [
+          214,
+          48,
+          48
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Trash_Body",
+        "triangles": 188,
+        "srgb": [
+          36,
+          40,
+          48
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Trash_Rim",
+        "triangles": 60,
+        "srgb": [
+          124,
+          134,
+          148
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "CrateBlue_Body",
+        "triangles": 120,
+        "srgb": [
+          36,
+          108,
+          198
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "CrateCard_Body",
+        "triangles": 60,
+        "srgb": [
+          164,
+          128,
+          86
+        ],
+        "robloxMaterial": "Cardboard"
+      },
+      {
+        "name": "CrateCard_Tape",
+        "triangles": 12,
+        "srgb": [
+          124,
+          134,
+          148
+        ],
+        "robloxMaterial": "Plastic"
+      }
+    ],
+    "file": "C:\\Users\\Miver\\OneDrive\\Документы\\GitHub\\project\\models\\tf_garage_props.glb",
+    "expectedHeightStuds": 2.5,
+    "asymmetricFeature": "Packed along X: Breaker(-0.9), TrashBin(-0.2), BlueCrate(+0.45), Cardboard(+1.10)"
+  }
+}

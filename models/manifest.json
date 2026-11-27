@@ -1,0 +1,466 @@
+{
+  "workbench": {
+    "sizeMeters": [
+      2.34,
+      1.08,
+      1.6
+    ],
+    "meshCount": 9,
+    "totalTriangles": 2312,
+    "meshes": [
+      {
+        "name": "WB_Frame",
+        "triangles": 956,
+        "srgb": [
+          50,
+          56,
+          66
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "WB_Cabinet",
+        "triangles": 60,
+        "srgb": [
+          34,
+          38,
+          46
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "WB_Drawers",
+        "triangles": 360,
+        "srgb": [
+          46,
+          52,
+          62
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "WB_Top",
+        "triangles": 60,
+        "srgb": [
+          128,
+          92,
+          60
+        ],
+        "robloxMaterial": "WoodPlanks"
+      },
+      {
+        "name": "WB_Mat",
+        "triangles": 300,
+        "srgb": [
+          22,
+          64,
+          88
+        ],
+        "robloxMaterial": "Plastic"
+      },
+      {
+        "name": "WB_Tray",
+        "triangles": 300,
+        "srgb": [
+          160,
+          170,
+          184
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "WB_LampArm",
+        "triangles": 156,
+        "srgb": [
+          38,
+          42,
+          48
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "WB_LampShade",
+        "triangles": 60,
+        "srgb": [
+          38,
+          42,
+          48
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "WB_LampBulb",
+        "triangles": 60,
+        "srgb": [
+          255,
+          224,
+          175
+        ],
+        "robloxMaterial": "Neon"
+      }
+    ],
+    "file": "C:\\Users\\Miver\\OneDrive\\Документы\\GitHub\\project\\models\\tf_workbench.glb",
+    "expectedHeightStuds": 5.6,
+    "asymmetricFeature": "Cabinet on -X, Lamp on +X, Front facing -Y (in Blender)"
+  },
+  "solder_station": {
+    "sizeMeters": [
+      0.43,
+      0.3465,
+      0.1606
+    ],
+    "meshCount": 5,
+    "totalTriangles": 676,
+    "meshes": [
+      {
+        "name": "SS_Body",
+        "triangles": 120,
+        "srgb": [
+          44,
+          54,
+          72
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "SS_Display",
+        "triangles": 60,
+        "srgb": [
+          16,
+          20,
+          28
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "SS_Knob",
+        "triangles": 212,
+        "srgb": [
+          175,
+          185,
+          200
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "SS_Switch",
+        "triangles": 60,
+        "srgb": [
+          210,
+          58,
+          58
+        ],
+        "robloxMaterial": "Plastic"
+      },
+      {
+        "name": "SS_Stand",
+        "triangles": 224,
+        "srgb": [
+          65,
+          72,
+          84
+        ],
+        "robloxMaterial": "Metal"
+      }
+    ],
+    "file": "C:\\Users\\Miver\\OneDrive\\Документы\\GitHub\\project\\models\\tf_solder_station.glb",
+    "expectedHeightStuds": 0.75,
+    "asymmetricFeature": "Stand on +X, Front display facing -Y"
+  },
+  "solder_iron": {
+    "sizeMeters": [
+      0.4625,
+      0.054,
+      0.054
+    ],
+    "meshCount": 4,
+    "totalTriangles": 644,
+    "meshes": [
+      {
+        "name": "IronHandle",
+        "triangles": 188,
+        "srgb": [
+          52,
+          130,
+          215
+        ],
+        "robloxMaterial": "Plastic"
+      },
+      {
+        "name": "IronGrip",
+        "triangles": 188,
+        "srgb": [
+          26,
+          28,
+          34
+        ],
+        "robloxMaterial": "Plastic"
+      },
+      {
+        "name": "IronBarrel",
+        "triangles": 216,
+        "srgb": [
+          190,
+          198,
+          210
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "IronTip",
+        "triangles": 52,
+        "srgb": [
+          210,
+          175,
+          135
+        ],
+        "robloxMaterial": "Metal"
+      }
+    ],
+    "file": "C:\\Users\\Miver\\OneDrive\\Документы\\GitHub\\project\\models\\tf_solder_iron.glb",
+    "expectedLengthStuds": 1.35,
+    "axis": "Length along X; IronTip at +X",
+    "asymmetricFeature": "IronTip cone at +X"
+  },
+  "multimeter": {
+    "sizeMeters": [
+      0.18,
+      0.3,
+      0.082
+    ],
+    "meshCount": 5,
+    "totalTriangles": 656,
+    "meshes": [
+      {
+        "name": "MeterBumper",
+        "triangles": 60,
+        "srgb": [
+          232,
+          174,
+          34
+        ],
+        "robloxMaterial": "Plastic"
+      },
+      {
+        "name": "MeterBody",
+        "triangles": 60,
+        "srgb": [
+          34,
+          38,
+          46
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "MeterLCD",
+        "triangles": 60,
+        "srgb": [
+          138,
+          168,
+          146
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "MeterDial",
+        "triangles": 320,
+        "srgb": [
+          24,
+          26,
+          32
+        ],
+        "robloxMaterial": "Plastic"
+      },
+      {
+        "name": "MeterJacks",
+        "triangles": 156,
+        "srgb": [
+          185,
+          50,
+          50
+        ],
+        "robloxMaterial": "Metal"
+      }
+    ],
+    "file": "C:\\Users\\Miver\\OneDrive\\Документы\\GitHub\\project\\models\\tf_multimeter.glb",
+    "expectedHeightStuds": 0.28,
+    "expectedLengthStuds": 1.45,
+    "asymmetricFeature": "MeterLCD at -Y top, MeterJacks at +Y bottom"
+  },
+  "pcb_powerbank": {
+    "sizeMeters": [
+      0.64,
+      0.4,
+      0.0265
+    ],
+    "meshCount": 3,
+    "totalTriangles": 352,
+    "meshes": [
+      {
+        "name": "PCB_Substrate",
+        "triangles": 60,
+        "srgb": [
+          22,
+          102,
+          54
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "PCB_Copper",
+        "triangles": 244,
+        "srgb": [
+          224,
+          184,
+          72
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "PCB_Silkscreen",
+        "triangles": 48,
+        "srgb": [
+          232,
+          238,
+          236
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      }
+    ],
+    "file": "C:\\Users\\Miver\\OneDrive\\Документы\\GitHub\\project\\models\\tf_pcb_powerbank.glb",
+    "expectedWidthStuds": 2.4,
+    "expectedDepthStuds": 1.5,
+    "asymmetricFeature": "Battery silkscreen on -X, traces to +X"
+  },
+  "components_pack": {
+    "sizeMeters": [
+      3.3642,
+      0.1336,
+      0.097
+    ],
+    "meshCount": 11,
+    "totalTriangles": 1284,
+    "meshes": [
+      {
+        "name": "Comp_Battery18650_Body",
+        "triangles": 212,
+        "srgb": [
+          36,
+          118,
+          212
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Comp_Battery18650_Ring",
+        "triangles": 68,
+        "srgb": [
+          240,
+          242,
+          246
+        ],
+        "robloxMaterial": "Plastic"
+      },
+      {
+        "name": "Comp_Battery18650_Cap",
+        "triangles": 188,
+        "srgb": [
+          205,
+          212,
+          222
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Comp_ControllerIC_Body",
+        "triangles": 60,
+        "srgb": [
+          24,
+          26,
+          30
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Comp_ControllerIC_Pins",
+        "triangles": 192,
+        "srgb": [
+          205,
+          212,
+          222
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Comp_Capacitor_Body",
+        "triangles": 212,
+        "srgb": [
+          26,
+          48,
+          92
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Comp_Capacitor_Stripe",
+        "triangles": 60,
+        "srgb": [
+          218,
+          226,
+          238
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Comp_Capacitor_Top",
+        "triangles": 68,
+        "srgb": [
+          205,
+          212,
+          222
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Comp_USBC_Shell",
+        "triangles": 84,
+        "srgb": [
+          205,
+          212,
+          222
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Comp_USBC_Tongue",
+        "triangles": 60,
+        "srgb": [
+          225,
+          185,
+          76
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Comp_Rock_Mesh",
+        "triangles": 80,
+        "srgb": [
+          118,
+          122,
+          128
+        ],
+        "robloxMaterial": "Rock"
+      }
+    ],
+    "file": "C:\\Users\\Miver\\OneDrive\\Документы\\GitHub\\project\\models\\tf_components_pack.glb",
+    "note": "Multi-component pack split into 5 Models in ReplicatedStorage.Shared.Assets.Components",
+    "expectedHeightsStuds": {
+      "Battery18650": 0.24,
+      "ControllerIC": 0.1,
+      "Capacitor": 0.36,
+      "USBC": 0.16,
+      "Rock": 0.35
+    },
+    "asymmetricFeature": "Battery at -X, Rock at +X"
+  }
+}
