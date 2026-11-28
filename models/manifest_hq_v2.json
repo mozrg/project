@@ -1,0 +1,546 @@
+{
+  "pcb_hq_v2": {
+    "sizeMeters": [
+      0.642,
+      0.402,
+      0.0502
+    ],
+    "minMeters": [
+      -0.321,
+      -0.201,
+      -0.0012
+    ],
+    "maxMeters": [
+      0.321,
+      0.201,
+      0.049
+    ],
+    "meshCount": 8,
+    "totalTriangles": 2432,
+    "meshes": [
+      {
+        "name": "PCB_Substrate",
+        "triangles": 44,
+        "srgb": [
+          16,
+          86,
+          46
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "PCB_FR4Core",
+        "triangles": 12,
+        "srgb": [
+          146,
+          134,
+          88
+        ],
+        "robloxMaterial": "Plastic"
+      },
+      {
+        "name": "PCB_Copper",
+        "triangles": 1620,
+        "srgb": [
+          226,
+          186,
+          72
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "PCB_Inductor_SMDs",
+        "triangles": 180,
+        "srgb": [
+          38,
+          42,
+          50
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "PCB_SolderFillets",
+        "triangles": 184,
+        "srgb": [
+          198,
+          206,
+          218
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "PCB_MLCC_Caps",
+        "triangles": 132,
+        "srgb": [
+          182,
+          146,
+          94
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "PCB_SOC_LEDs",
+        "triangles": 48,
+        "srgb": [
+          92,
+          238,
+          168
+        ],
+        "robloxMaterial": "Glass"
+      },
+      {
+        "name": "PCB_Silkscreen",
+        "triangles": 212,
+        "srgb": [
+          238,
+          244,
+          242
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      }
+    ],
+    "file": "C:\\Users\\Miver\\OneDrive\\Документы\\GitHub\\project\\models\\tf_pcb_hq_v2.glb",
+    "expectedWidthStuds": 2.4,
+    "expectedDepthStuds": 1.5,
+    "asymmetricFeature": "Battery cradles on -X, Inductor/LEDs/USBC towards +X"
+  },
+  "components_hq_v2": {
+    "sizeMeters": [
+      3.3539,
+      0.1316,
+      0.0945
+    ],
+    "minMeters": [
+      -1.702,
+      -0.0648,
+      0.0
+    ],
+    "maxMeters": [
+      1.6519,
+      0.0668,
+      0.0945
+    ],
+    "meshCount": 14,
+    "totalTriangles": 4068,
+    "meshes": [
+      {
+        "name": "Comp_Battery18650_Body",
+        "triangles": 480,
+        "srgb": [
+          28,
+          114,
+          212
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Comp_Battery18650_Band",
+        "triangles": 192,
+        "srgb": [
+          22,
+          30,
+          48
+        ],
+        "robloxMaterial": "Plastic"
+      },
+      {
+        "name": "Comp_Battery18650_Ring",
+        "triangles": 88,
+        "srgb": [
+          242,
+          245,
+          248
+        ],
+        "robloxMaterial": "Plastic"
+      },
+      {
+        "name": "Comp_Battery18650_Cap",
+        "triangles": 276,
+        "srgb": [
+          212,
+          218,
+          228
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Comp_ControllerIC_Body",
+        "triangles": 88,
+        "srgb": [
+          22,
+          25,
+          30
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Comp_ControllerIC_Mark",
+        "triangles": 64,
+        "srgb": [
+          148,
+          156,
+          170
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Comp_ControllerIC_Pins",
+        "triangles": 1008,
+        "srgb": [
+          212,
+          218,
+          228
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Comp_Capacitor_Body",
+        "triangles": 544,
+        "srgb": [
+          22,
+          48,
+          102
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Comp_Capacitor_Stripe",
+        "triangles": 44,
+        "srgb": [
+          224,
+          232,
+          242
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Comp_Capacitor_Top",
+        "triangles": 280,
+        "srgb": [
+          212,
+          218,
+          228
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Comp_USBC_Shell",
+        "triangles": 484,
+        "srgb": [
+          212,
+          218,
+          228
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Comp_USBC_Core",
+        "triangles": 56,
+        "srgb": [
+          22,
+          25,
+          30
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Comp_USBC_Tongue",
+        "triangles": 144,
+        "srgb": [
+          228,
+          186,
+          72
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Comp_Rock_Mesh",
+        "triangles": 320,
+        "srgb": [
+          114,
+          118,
+          126
+        ],
+        "robloxMaterial": "Rock"
+      }
+    ],
+    "file": "C:\\Users\\Miver\\OneDrive\\Документы\\GitHub\\project\\models\\tf_components_hq_v2.glb",
+    "note": "High-detail 5 electronic components spaced cleanly along X",
+    "expectedHeightsStuds": {
+      "Battery18650": 0.23,
+      "ControllerIC": 0.105,
+      "Capacitor": 0.36,
+      "USBC": 0.155,
+      "Rock": 0.275
+    },
+    "asymmetricFeature": "Battery at -X, Rock at +X"
+  },
+  "keyboard_hq_v2": {
+    "sizeMeters": [
+      0.474,
+      0.1755,
+      0.0489
+    ],
+    "minMeters": [
+      -0.273,
+      -0.0785,
+      -0.0013
+    ],
+    "maxMeters": [
+      0.201,
+      0.097,
+      0.0476
+    ],
+    "meshCount": 10,
+    "totalTriangles": 2996,
+    "meshes": [
+      {
+        "name": "KB_Chassis",
+        "triangles": 220,
+        "srgb": [
+          34,
+          40,
+          52
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "KB_Plate",
+        "triangles": 12,
+        "srgb": [
+          22,
+          26,
+          35
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "KB_SideLED",
+        "triangles": 24,
+        "srgb": [
+          56,
+          189,
+          248
+        ],
+        "robloxMaterial": "Neon"
+      },
+      {
+        "name": "KB_Keys_Base",
+        "triangles": 1060,
+        "srgb": [
+          44,
+          50,
+          64
+        ],
+        "robloxMaterial": "Plastic"
+      },
+      {
+        "name": "KB_Keys_Mods",
+        "triangles": 420,
+        "srgb": [
+          28,
+          34,
+          46
+        ],
+        "robloxMaterial": "Plastic"
+      },
+      {
+        "name": "KB_Keys_Accent",
+        "triangles": 140,
+        "srgb": [
+          40,
+          134,
+          232
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "KB_RotaryKnob",
+        "triangles": 336,
+        "srgb": [
+          206,
+          214,
+          226
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Mouse_Body",
+        "triangles": 480,
+        "srgb": [
+          32,
+          36,
+          46
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Mouse_Buttons",
+        "triangles": 176,
+        "srgb": [
+          46,
+          52,
+          66
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Mouse_Wheel",
+        "triangles": 128,
+        "srgb": [
+          206,
+          214,
+          226
+        ],
+        "robloxMaterial": "Metal"
+      }
+    ],
+    "file": "C:\\Users\\Miver\\OneDrive\\Документы\\GitHub\\project\\models\\tf_keyboard_hq_v2.glb",
+    "expectedWidthStuds": 2.05,
+    "asymmetricFeature": "Spacebar at -Y (front), Mouse at +X (right)"
+  },
+  "breaker_panel_hq_v2": {
+    "sizeMeters": [
+      0.579,
+      0.2344,
+      0.776
+    ],
+    "minMeters": [
+      -0.299,
+      -0.1339,
+      -0.388
+    ],
+    "maxMeters": [
+      0.28,
+      0.1005,
+      0.388
+    ],
+    "meshCount": 12,
+    "totalTriangles": 4144,
+    "meshes": [
+      {
+        "name": "Breaker_Enclosure",
+        "triangles": 1388,
+        "srgb": [
+          158,
+          168,
+          180
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Breaker_FrameTrim",
+        "triangles": 244,
+        "srgb": [
+          36,
+          42,
+          52
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Breaker_DINRail",
+        "triangles": 248,
+        "srgb": [
+          196,
+          206,
+          218
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Breaker_HazardAmber",
+        "triangles": 88,
+        "srgb": [
+          242,
+          188,
+          34
+        ],
+        "robloxMaterial": "Plastic"
+      },
+      {
+        "name": "Breaker_MainIsolator",
+        "triangles": 172,
+        "srgb": [
+          212,
+          46,
+          46
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Breaker_MCB_Bodies",
+        "triangles": 1056,
+        "srgb": [
+          236,
+          240,
+          246
+        ],
+        "robloxMaterial": "SmoothPlastic"
+      },
+      {
+        "name": "Breaker_MCB_Toggles",
+        "triangles": 440,
+        "srgb": [
+          36,
+          42,
+          52
+        ],
+        "robloxMaterial": "Plastic"
+      },
+      {
+        "name": "Breaker_MCB_Blue",
+        "triangles": 88,
+        "srgb": [
+          42,
+          118,
+          224
+        ],
+        "robloxMaterial": "Plastic"
+      },
+      {
+        "name": "Breaker_CopperBusbar",
+        "triangles": 180,
+        "srgb": [
+          206,
+          126,
+          62
+        ],
+        "robloxMaterial": "Metal"
+      },
+      {
+        "name": "Breaker_Wires_Live",
+        "triangles": 120,
+        "srgb": [
+          182,
+          92,
+          36
+        ],
+        "robloxMaterial": "Plastic"
+      },
+      {
+        "name": "Breaker_Wires_Neutral",
+        "triangles": 60,
+        "srgb": [
+          36,
+          108,
+          208
+        ],
+        "robloxMaterial": "Plastic"
+      },
+      {
+        "name": "Breaker_Wires_Ground",
+        "triangles": 60,
+        "srgb": [
+          92,
+          182,
+          56
+        ],
+        "robloxMaterial": "Plastic"
+      }
+    ],
+    "file": "C:\\Users\\Miver\\OneDrive\\Документы\\GitHub\\project\\models\\tf_breaker_panel_hq_v2.glb",
+    "expectedHeightStuds": 2.65,
+    "asymmetricFeature": "Main Isolator top-left (-X,+Z in Blender); Meter LCD bay top-right (+X,+Z); Front faces -Y"
+  }
+}
