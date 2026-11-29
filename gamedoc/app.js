@@ -1252,11 +1252,17 @@
     addNodeBtn.innerHTML = `${ICONS.plus}<span>Нода</span>`;
     addNodeBtn.title = 'Добавить новую ноду (или двойной клик по полю)';
 
+    const pasteBtn = document.createElement('button');
+    pasteBtn.className = 'tool-btn';
+    pasteBtn.type = 'button';
+    pasteBtn.textContent = 'Вставить схему';
+    pasteBtn.addEventListener('click', () => openGraphImport(block));
+
     const hint = document.createElement('span');
     hint.className = 'graph-hint';
     hint.textContent = 'Точка снизу — связь · 2× клик по полю — нода · 2× клик по ноде — текст · Shift+рамка — выделить несколько';
 
-    leftTools.append(addNodeBtn, hint);
+    leftTools.append(addNodeBtn, pasteBtn, hint);
 
     const rightTools = document.createElement('div');
     rightTools.className = 'graph-toolbar-group';
@@ -2118,6 +2124,65 @@
     renderBlocks(page);
   }
 
+  function openGraphImport(afterBlock) {
+    const page = getActivePage();
+    if (!canEdit || !page) return;
+
+    const dialog = document.getElementById('graphImportDialog');
+    const form = document.getElementById('graphImportForm');
+    const source = document.getElementById('graphImportSource');
+    const error = document.getElementById('graphImportError');
+    source.value = '';
+    source.removeAttribute('aria-invalid');
+    error.textContent = '';
+
+    form.onsubmit = event => {
+      event.preventDefault();
+      if (!canEdit || getActivePage() !== page) return;
+
+      let graph;
+      try {
+        graph = parseMermaidFlowchart(source.value);
+      } catch (problem) {
+        if (!(problem instanceof SyntaxError)) throw problem;
+        error.textContent = problem.message;
+        source.setAttribute('aria-invalid', 'true');
+        source.focus();
+        return;
+      }
+
+      const ids = new Map(graph.nodes.map(node => [node.id, uid('n')]));
+      const container = document.getElementById('blocksList');
+      const width = Math.max(...graph.nodes.map(node => node.x + 170));
+      const scale = Math.max(0.45, Math.min(1, (container.clientWidth - 32) / width));
+      const previousIndex = page.blocks.indexOf(afterBlock);
+      const index = previousIndex === -1 ? page.blocks.length : previousIndex + 1;
+      page.blocks.splice(index, 0, {
+        id: uid('b'),
+        type: 'logic',
+        title: 'Вставленная схема',
+        view: { x: Math.max(16, Math.round((container.clientWidth - width * scale) / 2)), y: 16, scale },
+        nextNum: graph.nodes.length + 1,
+        nodes: graph.nodes.map((node, i) => ({ ...node, id: ids.get(node.id), num: i + 1 })),
+        edges: graph.edges.map(edge => ({
+          id: uid('e'),
+          from: ids.get(edge.from),
+          to: ids.get(edge.to),
+          label: edge.label
+        }))
+      });
+      dialog.close();
+      saveState(true);
+      renderBlocks(page);
+      const inserted = container.children[index];
+      inserted?.scrollIntoView({ block: 'nearest' });
+      inserted?.querySelector('.graph-viewport')?.focus({ preventScroll: true });
+      showToast('Схема вставлена');
+    };
+    dialog.showModal();
+    source.focus();
+  }
+
   function addBlock(type) {
     const page = getActivePage();
     if (!page) return;
@@ -2527,6 +2592,14 @@
 
     document.querySelectorAll('[data-add-block]').forEach(btn => {
       btn.addEventListener('click', () => addBlock(btn.dataset.addBlock));
+    });
+    document.getElementById('pasteGraphBtn').addEventListener('click', () => openGraphImport());
+    document.getElementById('graphImportCancel').addEventListener('click', () => {
+      document.getElementById('graphImportDialog').close();
+    });
+    document.getElementById('graphImportSource').addEventListener('input', event => {
+      event.target.removeAttribute('aria-invalid');
+      document.getElementById('graphImportError').textContent = '';
     });
 
     document.getElementById('exportJsonBtn').addEventListener('click', exportJson);

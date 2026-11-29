@@ -12,7 +12,13 @@ const PORT = process.env.PORT || 3000;
 const HOST = process.env.HOST || '127.0.0.1';
 const PASSWORD_FILE = path.join(ROOT, '.editor-password');
 const SECTIONS = { stages: 'Этапы разработки', ideas: 'Идеи и механики', logic: 'Логика и системы' };
-const STATIC = { '/': 'index.html', '/index.html': 'index.html', '/app.js': 'app.js', '/styles.css': 'styles.css' };
+const STATIC = {
+  '/': 'index.html',
+  '/index.html': 'index.html',
+  '/mermaid-flowchart.js': 'mermaid-flowchart.js',
+  '/app.js': 'app.js',
+  '/styles.css': 'styles.css'
+};
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8' };
 
 const slug = s => (s || '').replace(/[\\/:*?"<>|]+/g, '_').trim().slice(0, 60) || 'Без названия';
