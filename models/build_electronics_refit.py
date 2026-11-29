@@ -19,6 +19,7 @@ for k,v in rgb.items():
 parts=defaultdict(list)
 spec=defaultdict(list)
 section="Base"
+dimensions=json.loads((out/"electronics_dimensions.json").read_text(encoding="utf-8-sig"))
 
 def rect(w,h,r=0):
     if not r: return [(-w/2,-h/2),(w/2,-h/2),(w/2,h/2),(-w/2,h/2)]
@@ -145,8 +146,10 @@ for dev,(w,d,r,mx,mz,ax,az) in sizes.items():
     profile("Routed laminate",(0,.020,0),edge,.052,mask,holes=slots)
     for x,z in mounts: disk("Plated mounting eye",x,.047,z,.091,.004,"gold",hole=.064)
     layout=layouts[dev]
+    factor=dimensions[item]["scale"]
     for px,pz,sid,label in layout["pads"]:
         x,z,component=layout["sockets"][sid]
+        if component=="Battery18650": px=x+(.5*65/(280*factor)+.055)*(1 if px>x else -1)
         a=(x*ax,z*az);b=(px*ax,pz*az)
         elbow=(a[0]+(b[0]-a[0])*.42,a[1])
         for p,q in ((a,elbow),(elbow,b)):
@@ -154,12 +157,13 @@ for dev,(w,d,r,mx,mz,ax,az) in sizes.items():
     # Populate footprints with metal lands visible around the installed parts.
     for x,z,component in layout["sockets"].values():
         x*=ax;z*=az
+        ratio=dimensions[component]["scale"]/factor
         if component=="ControllerIC":
             for side in (-1,1):
-                for k in range(8): plate("SOIC land",x+(k-3.5)*.047,.049,z+side*.13,.028,.075,.004,"tin")
+                for k in range(8): plate("SOIC land",x+(k-3.5)*.047*ratio,.049,z+side*.13*ratio,.028*ratio,.075*ratio,.004,"tin")
         elif component=="GyroIMU":
             for side in (-1,1):
-                for k in range(4):plate("LGA land",x+(k-1.5)*.042,.049,z+side*.095,.024,.041,.004,"gold")
+                for k in range(4):plate("LGA land",x+(k-1.5)*.042*ratio,.049,z+side*.095*ratio,.024*ratio,.041*ratio,.004,"gold")
     # An edge header on the flight controller and power terminals on the UPS.
     if dev=="DroneFC":
         for k in range(8):disk("Harness eyelet",-.54+k*.145,.048,-.79,.051,.005,"gold",hole=.024)
@@ -216,8 +220,8 @@ for dev,(w,d,r,mx,mz,ax,az) in sizes.items():
         # Separate port endplate with a punched connector aperture.
         port=layout["sockets"].get("USBC1",layout["sockets"].get("Jack1"))
         portz=port[1]*az
-        py=.12 if dev!="AudioAmp" else .13
-        apertures=[shift(circle(.102),portz,py-H/2)] if dev=="AudioAmp" else [shift(rect(.27,.102,.046),portz,py-H/2)]
+        py=.048+(3.58 if dev=="AudioAmp" else 1.60)/(280*factor)
+        apertures=[shift(circle(3.60/(280*factor)),portz,py-H/2)] if dev=="AudioAmp" else [shift(rect(9.35/(280*factor),3.8/(280*factor),1.65/(280*factor)),portz,py-H/2)]
         if dev=="MiniUPS":apertures.append(shift(circle(.101),.4,.15-H/2))
         side={"AudioAmp":"carbon","Powerbank":"nickel","MiniUPS":"linen","GaN100W":"cream"}[dev]
         # Long side rails, joined with a radiused back and removable connector bezel.
@@ -318,6 +322,42 @@ disk("Panel nut",.176,.085,0,.095,.026,"nickel","X",.064,n=6)
 item="TransformerHF"
 plate("Insulation tape",0,.328,0,.326,.22,.021,"linen",.012)
 
+# Bench stereoscope. Units here are world studs (280 mm per stud).
+item="WorkshopScope";section="Stand"
+plate("Weighted foot",0,.045,0,.61,.69,.09,"oxide",.09)
+for x in (-.21,.21):
+    for z in (-.25,.25):disk("Elastomer foot",x,.013,z,.055,.026,"insulator")
+disk("Pillar socket",0,.11,0,.112,.105,"carbon")
+disk("Ground column",0,.615,0,.046,1.00,"nickel")
+disk("Retaining cap",0,1.117,0,.057,.032,"oxide")
+disk("Height stop",0,.78,0,.079,.065,"carbon",hole=.046)
+section="Carriage"
+plate("Boom slider",.035,.875,0,.20,.18,.16,"oxide",.03)
+for z in (-.041,.041):disk("Boom rail",.36,.892,z,.026,.66,"nickel","X")
+plate("Focus gearbox",.659,.86,0,.20,.205,.23,"cream",.045)
+for z in (-.133,.133):
+    disk("Coarse focus",.648,.863,z,.089,.066,"carbon","Z")
+    disk("Fine focus",.648,.863,z*1.32,.043,.033,"nickel","Z")
+disk("Objective carrier",.70,.71,0,.116,.25,"cream")
+disk("Objective barrel",.70,.56,0,.100,.105,"carbon")
+disk("Illuminator ring",.70,.500,0,.115,.032,"nickel",hole=.063)
+disk("Front element",.70,.512,0,.061,.013,"jade")
+plate("Stereo prism head",.70,.895,0,.32,.23,.19,"cream",.076)
+def eyepiece(x,z):
+    from mathutils import Matrix
+    for h,length,r,finish in ((.0,.22,.047,"oxide"),(.15,.13,.053,"carbon"),(.217,.023,.061,"insulator"),(.232,.008,.039,"jade")):
+        disk("Ocular",0,0,0,r,length,finish)
+        ob=parts[(item,section,finish)][-1]
+        mat=Matrix.Translation(Vector((x,-z,.98))) @ Matrix.Rotation(math.radians(-28),4,"X") @ Matrix.Translation(Vector((0,0,h+.07)))
+        for v in ob.data.vertices:v.co=mat @ v.co
+for x in (.62,.78):eyepiece(x,.025)
+
+item="DesolderWick";section="Tool"
+# The free end is the local origin. A two-flange reel sits behind the working tip.
+for side in (-1,1):disk("Spool flange",-.104,.058,side*.020,.060,.009,"jade","Z",.018)
+disk("Copper winding",-.104,.058,0,.053,.031,"copper","Z",.018)
+profile("Woven ribbon",(-.048,.006,0),[(-.057,.012),(-.055,.019),(.048,-.002),(.048,-.006)],.014,"copper","Z")
+
 # Group geometry by material. One draw mesh per finish and assembly group.
 manifest={}
 for (item,section,mat),obs in parts.items():
@@ -339,21 +379,48 @@ Path(tempfile.gettempdir(),"tf_electronics_meshes.json").write_text(json.dumps(m
 
 
 # Keep an editable Blender scene arranged by device for inspection and further work.
+# Reassemble retained Blender meshes with their fitted geometry before saving the metric scene.
+from mathutils import Matrix
+for filename in ("tf_components_hq_v3.glb","tf_components_v4.glb","tf_components_v5.glb"):
+    before=set(bpy.data.objects)
+    bpy.ops.import_scene.gltf(filepath=str(out/filename))
+    for ob in set(bpy.data.objects)-before:
+        if ob.type!="MESH":continue
+        original=ob.data.name.split(".")[0]
+        match=next(((key,d["legacy"][original]) for key,d in dimensions.items()
+                    if original in d["legacy"] and not bpy.data.objects.get(key+"__Source__"+original)),None)
+        if not match:
+            bpy.data.objects.remove(ob,do_unlink=True);continue
+        key,(center,size)=match
+        coords=[ob.matrix_world @ vert.co for vert in ob.data.vertices]
+        lo=Vector([min(v[i] for v in coords) for i in range(3)])
+        hi=Vector([max(v[i] for v in coords) for i in range(3)])
+        mid=(lo+hi)/2; ext=hi-lo
+        for vert,v in zip(ob.data.vertices,coords):
+            x,y,z=[(v[i]-mid[i])/max(.000001,ext[i]) for i in range(3)]
+            vert.co=(center[0]+x*size[0],-center[2]+y*size[2],center[1]+z*size[1])
+        ob.parent=None;ob.matrix_world=Matrix.Identity(4);ob.name=key+"__Source__"+original
+bpy.context.scene.unit_settings.system="METRIC"
+bpy.context.scene.unit_settings.length_unit="MILLIMETERS"
 for index, item_name in enumerate(dict.fromkeys(key[0] for key in parts)):
     collection=bpy.data.collections.new(item_name)
     bpy.context.scene.collection.children.link(collection)
     for obj in [o for o in bpy.context.scene.objects if o.name.startswith(item_name+"__")]:
         for parent in list(obj.users_collection): parent.objects.unlink(obj)
         collection.objects.link(obj)
-        obj.location.x=(index%4)*3.65
-        obj.location.y=-(index//4)*2.55
+        obj.scale*=.28*dimensions.get(item_name,{"scale":1})["scale"]
+        obj.location.x=(index%4)*.36
+        obj.location.y=-(index//4)*.31
 for area in bpy.context.screen.areas:
     if area.type=="VIEW_3D":
         view=area.spaces.active
-        view.region_3d.view_distance=16
-        view.region_3d.view_location=(4.8,-5.0,0)
+        view.region_3d.view_distance=2.1
+        view.region_3d.view_location=(.55,-.74,0)
         view.shading.color_type="MATERIAL"
         view.overlay.show_floor=False
 bpy.context.preferences.filepaths.save_version=0
 bpy.ops.wm.save_as_mainfile(filepath=str(out/"electronics_refit.blend"))
+
+
+
 

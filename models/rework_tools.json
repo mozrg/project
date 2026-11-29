@@ -1,0 +1,882 @@
+[
+ {
+  "group": "MainsIron",
+  "name": "IronTip",
+  "mesh": "MainsIron_IronTip",
+  "center": [
+   12.0,
+   0.0,
+   -0.0
+  ],
+  "size": [
+   24.0,
+   4.400000095367432,
+   4.400000095367432
+  ],
+  "color": [
+   184,
+   189,
+   184
+  ]
+ },
+ {
+  "group": "MainsIron",
+  "name": "HeaterTube",
+  "mesh": "MainsIron_HeaterTube",
+  "center": [
+   44.0,
+   0.0,
+   -0.0
+  ],
+  "size": [
+   42.0,
+   9.600000381469727,
+   9.600000381469727
+  ],
+  "color": [
+   107,
+   117,
+   122
+  ]
+ },
+ {
+  "group": "MainsIron",
+  "name": "FingerGuard",
+  "mesh": "MainsIron_FingerGuard",
+  "center": [
+   68.5,
+   0.0,
+   -0.0
+  ],
+  "size": [
+   11.0,
+   20.0,
+   20.0
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "MainsIron",
+  "name": "Grip",
+  "mesh": "MainsIron_Grip",
+  "center": [
+   108.5,
+   0.0,
+   -0.0
+  ],
+  "size": [
+   73.0,
+   18.799999237060547,
+   18.799999237060547
+  ],
+  "color": [
+   31,
+   51,
+   79
+  ]
+ },
+ {
+  "group": "MainsIron",
+  "name": "StrainRelief",
+  "mesh": "MainsIron_StrainRelief",
+  "center": [
+   155.5,
+   0.0,
+   -0.0
+  ],
+  "size": [
+   23.0,
+   12.0,
+   12.0
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "StationPencil",
+  "name": "IronTip",
+  "mesh": "StationPencil_IronTip",
+  "center": [
+   5.0,
+   0.0,
+   -0.0
+  ],
+  "size": [
+   10.0,
+   2.700000047683716,
+   2.700000047683716
+  ],
+  "color": [
+   184,
+   189,
+   184
+  ]
+ },
+ {
+  "group": "StationPencil",
+  "name": "Cartridge",
+  "mesh": "StationPencil_Cartridge",
+  "center": [
+   23.399999618530273,
+   0.0,
+   -0.0
+  ],
+  "size": [
+   27.200000762939453,
+   5.800000190734863,
+   5.800000190734863
+  ],
+  "color": [
+   107,
+   117,
+   122
+  ]
+ },
+ {
+  "group": "StationPencil",
+  "name": "FingerGrip",
+  "mesh": "StationPencil_FingerGrip",
+  "center": [
+   57.5,
+   0.0,
+   -0.0
+  ],
+  "size": [
+   43.0,
+   11.399999618530273,
+   11.399999618530273
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "StationPencil",
+  "name": "Body",
+  "mesh": "StationPencil_Body",
+  "center": [
+   101.0,
+   0.0,
+   -0.0
+  ],
+  "size": [
+   46.0,
+   10.199999809265137,
+   10.199999809265137
+  ],
+  "color": [
+   20,
+   74,
+   74
+  ]
+ },
+ {
+  "group": "StationPencil",
+  "name": "StrainRelief",
+  "mesh": "StationPencil_StrainRelief",
+  "center": [
+   131.5,
+   0.0,
+   -0.0
+  ],
+  "size": [
+   17.0,
+   6.599999904632568,
+   6.599999904632568
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "AirHandpiece",
+  "name": "IronTip",
+  "mesh": "AirHandpiece_IronTip",
+  "center": [
+   15.0,
+   0.0,
+   -0.0
+  ],
+  "size": [
+   30.0,
+   14.399999618530273,
+   14.399999618530273
+  ],
+  "color": [
+   107,
+   117,
+   122
+  ]
+ },
+ {
+  "group": "AirHandpiece",
+  "name": "HeaterTube",
+  "mesh": "AirHandpiece_HeaterTube",
+  "center": [
+   53.5,
+   0.0,
+   -0.0
+  ],
+  "size": [
+   49.0,
+   22.0,
+   22.0
+  ],
+  "color": [
+   184,
+   189,
+   184
+  ]
+ },
+ {
+  "group": "AirHandpiece",
+  "name": "HeatGuard",
+  "mesh": "AirHandpiece_HeatGuard",
+  "center": [
+   84.5,
+   0.0,
+   -0.0
+  ],
+  "size": [
+   17.0,
+   26.0,
+   26.0
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "AirHandpiece",
+  "name": "Grip",
+  "mesh": "AirHandpiece_Grip",
+  "center": [
+   140.0,
+   0.0,
+   -0.0
+  ],
+  "size": [
+   98.0,
+   32.0,
+   32.0
+  ],
+  "color": [
+   31,
+   51,
+   79
+  ]
+ },
+ {
+  "group": "AirHandpiece",
+  "name": "AirSwitch",
+  "mesh": "AirHandpiece_AirSwitch",
+  "center": [
+   132.0,
+   15.0,
+   -0.0
+  ],
+  "size": [
+   16.0,
+   4.0,
+   7.0
+  ],
+  "color": [
+   178,
+   82,
+   18
+  ]
+ },
+ {
+  "group": "AirHandpiece",
+  "name": "StrainRelief",
+  "mesh": "AirHandpiece_StrainRelief",
+  "center": [
+   201.0,
+   0.0,
+   -0.0
+  ],
+  "size": [
+   30.0,
+   20.0,
+   20.0
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "MainsRest",
+  "name": "Foot",
+  "mesh": "MainsRest_Foot",
+  "center": [
+   0.0,
+   4.0,
+   -0.0
+  ],
+  "size": [
+   100.0,
+   8.0,
+   78.0
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "MainsRest",
+  "name": "Fork00",
+  "mesh": "MainsRest_Fork00",
+  "center": [
+   -25.0,
+   16.0,
+   10.0
+  ],
+  "size": [
+   7.0,
+   23.0,
+   7.0
+  ],
+  "color": [
+   107,
+   117,
+   122
+  ]
+ },
+ {
+  "group": "MainsRest",
+  "name": "Fork01",
+  "mesh": "MainsRest_Fork01",
+  "center": [
+   -25.0,
+   16.0,
+   -10.0
+  ],
+  "size": [
+   7.0,
+   23.0,
+   7.0
+  ],
+  "color": [
+   107,
+   117,
+   122
+  ]
+ },
+ {
+  "group": "MainsRest",
+  "name": "Fork10",
+  "mesh": "MainsRest_Fork10",
+  "center": [
+   25.0,
+   16.0,
+   10.0
+  ],
+  "size": [
+   7.0,
+   23.0,
+   7.0
+  ],
+  "color": [
+   107,
+   117,
+   122
+  ]
+ },
+ {
+  "group": "MainsRest",
+  "name": "Fork11",
+  "mesh": "MainsRest_Fork11",
+  "center": [
+   25.0,
+   16.0,
+   -10.0
+  ],
+  "size": [
+   7.0,
+   23.0,
+   7.0
+  ],
+  "color": [
+   107,
+   117,
+   122
+  ]
+ },
+ {
+  "group": "PencilBase",
+  "name": "Feet",
+  "mesh": "PencilBase_Feet",
+  "center": [
+   0.0,
+   3.0,
+   -0.0
+  ],
+  "size": [
+   100.0,
+   6.0,
+   95.0
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "PencilBase",
+  "name": "Chassis",
+  "mesh": "PencilBase_Chassis",
+  "center": [
+   0.0,
+   33.5,
+   -0.0
+  ],
+  "size": [
+   111.0,
+   57.0,
+   105.0
+  ],
+  "color": [
+   20,
+   74,
+   74
+  ]
+ },
+ {
+  "group": "PencilBase",
+  "name": "Fascia",
+  "mesh": "PencilBase_Fascia",
+  "center": [
+   0.0,
+   30.209999084472656,
+   52.5
+  ],
+  "size": [
+   103.0,
+   47.0,
+   4.0
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "PencilBase",
+  "name": "Display",
+  "mesh": "PencilBase_Display",
+  "center": [
+   -18.87000274658203,
+   36.47999954223633,
+   54.5
+  ],
+  "size": [
+   53.279998779296875,
+   20.51999855041504,
+   3.0
+  ],
+  "color": [
+   9,
+   22,
+   26
+  ]
+ },
+ {
+  "group": "PencilBase",
+  "name": "Dial0",
+  "mesh": "PencilBase_Dial0",
+  "center": [
+   28.860000610351562,
+   42.75,
+   57.5
+  ],
+  "size": [
+   16.0,
+   15.0,
+   10.0
+  ],
+  "color": [
+   20,
+   74,
+   74
+  ]
+ },
+ {
+  "group": "PencilBase",
+  "name": "Vent0",
+  "mesh": "PencilBase_Vent0",
+  "center": [
+   55.5,
+   31.350000381469727,
+   22.049999237060547
+  ],
+  "size": [
+   2.0,
+   25.64999771118164,
+   3.0
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "PencilBase",
+  "name": "Vent1",
+  "mesh": "PencilBase_Vent1",
+  "center": [
+   55.5,
+   31.350000381469727,
+   14.050000190734863
+  ],
+  "size": [
+   2.0,
+   25.64999771118164,
+   3.0
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "PencilBase",
+  "name": "Vent2",
+  "mesh": "PencilBase_Vent2",
+  "center": [
+   55.5,
+   31.350000381469727,
+   6.050000190734863
+  ],
+  "size": [
+   2.0,
+   25.64999771118164,
+   3.0
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "PencilBase",
+  "name": "Vent3",
+  "mesh": "PencilBase_Vent3",
+  "center": [
+   55.5,
+   31.350000381469727,
+   -1.9500000476837158
+  ],
+  "size": [
+   2.0,
+   25.64999771118164,
+   3.0
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "PencilBase",
+  "name": "Vent4",
+  "mesh": "PencilBase_Vent4",
+  "center": [
+   55.5,
+   31.350000381469727,
+   -9.949999809265137
+  ],
+  "size": [
+   2.0,
+   25.64999771118164,
+   3.0
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "PencilBase",
+  "name": "Vent5",
+  "mesh": "PencilBase_Vent5",
+  "center": [
+   55.5,
+   31.350000381469727,
+   -17.950000762939453
+  ],
+  "size": [
+   2.0,
+   25.64999771118164,
+   3.0
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "AirBase",
+  "name": "Feet",
+  "mesh": "AirBase_Feet",
+  "center": [
+   0.0,
+   3.0,
+   -0.0
+  ],
+  "size": [
+   140.0,
+   6.0,
+   123.0
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "AirBase",
+  "name": "Chassis",
+  "mesh": "AirBase_Chassis",
+  "center": [
+   0.0,
+   46.5,
+   -0.0
+  ],
+  "size": [
+   151.0,
+   83.0,
+   133.0
+  ],
+  "color": [
+   31,
+   51,
+   79
+  ]
+ },
+ {
+  "group": "AirBase",
+  "name": "Fascia",
+  "mesh": "AirBase_Fascia",
+  "center": [
+   0.0,
+   43.99000549316406,
+   66.5
+  ],
+  "size": [
+   143.0,
+   73.0,
+   4.0
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "AirBase",
+  "name": "Display",
+  "mesh": "AirBase_Display",
+  "center": [
+   -25.670001983642578,
+   53.119998931884766,
+   68.5
+  ],
+  "size": [
+   72.4800033569336,
+   29.87999725341797,
+   3.0
+  ],
+  "color": [
+   9,
+   22,
+   26
+  ]
+ },
+ {
+  "group": "AirBase",
+  "name": "Dial0",
+  "mesh": "AirBase_Dial0",
+  "center": [
+   39.2599983215332,
+   62.25,
+   71.5
+  ],
+  "size": [
+   16.0,
+   15.0,
+   10.0
+  ],
+  "color": [
+   178,
+   82,
+   18
+  ]
+ },
+ {
+  "group": "AirBase",
+  "name": "Dial1",
+  "mesh": "AirBase_Dial1",
+  "center": [
+   39.2599983215332,
+   29.87999725341797,
+   71.5
+  ],
+  "size": [
+   16.0,
+   14.999998092651367,
+   10.0
+  ],
+  "color": [
+   178,
+   82,
+   18
+  ]
+ },
+ {
+  "group": "AirBase",
+  "name": "Vent0",
+  "mesh": "AirBase_Vent0",
+  "center": [
+   75.5,
+   45.650001525878906,
+   27.93000030517578
+  ],
+  "size": [
+   2.0,
+   37.34999465942383,
+   3.0
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "AirBase",
+  "name": "Vent1",
+  "mesh": "AirBase_Vent1",
+  "center": [
+   75.5,
+   45.650001525878906,
+   19.93000030517578
+  ],
+  "size": [
+   2.0,
+   37.34999465942383,
+   3.0
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "AirBase",
+  "name": "Vent2",
+  "mesh": "AirBase_Vent2",
+  "center": [
+   75.5,
+   45.650001525878906,
+   11.930000305175781
+  ],
+  "size": [
+   2.0,
+   37.34999465942383,
+   3.0
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "AirBase",
+  "name": "Vent3",
+  "mesh": "AirBase_Vent3",
+  "center": [
+   75.5,
+   45.650001525878906,
+   3.9300003051757812
+  ],
+  "size": [
+   2.0,
+   37.34999465942383,
+   3.000000238418579
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "AirBase",
+  "name": "Vent4",
+  "mesh": "AirBase_Vent4",
+  "center": [
+   75.5,
+   45.650001525878906,
+   -4.070000171661377
+  ],
+  "size": [
+   2.0,
+   37.34999465942383,
+   3.0
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ },
+ {
+  "group": "AirBase",
+  "name": "Vent5",
+  "mesh": "AirBase_Vent5",
+  "center": [
+   75.5,
+   45.650001525878906,
+   -12.069999694824219
+  ],
+  "size": [
+   2.0,
+   37.34999465942383,
+   3.0
+  ],
+  "color": [
+   14,
+   16,
+   17
+  ]
+ }
+]
