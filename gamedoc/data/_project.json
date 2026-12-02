@@ -4,7 +4,8 @@
   "activePageId": "page_garages_relocation",
   "migrations": {
     "electronics_catalog_v1": true,
-    "progression_markets_v1": true
+    "progression_markets_v1": true,
+    "garages_relocation_v1": true
   },
   "kanban": [
     {
