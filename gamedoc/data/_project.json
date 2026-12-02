@@ -1,7 +1,7 @@
 {
   "projectTitle": "Tech Foundry",
   "activeView": "page",
-  "activePageId": "page_progression_markets",
+  "activePageId": "page_garages_relocation",
   "migrations": {
     "electronics_catalog_v1": true,
     "progression_markets_v1": true
@@ -41,6 +41,7 @@
     "p_mwwcdy2s_avq50",
     "p_mwwje6kl_gy8h4",
     "page_progression_markets",
-    "p_mx0nep95_95f9z"
+    "p_mx0nep95_95f9z",
+    "page_garages_relocation"
   ]
 }
