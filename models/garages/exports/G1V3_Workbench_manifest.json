@@ -1,0 +1,1164 @@
+{
+  "garageId": "G1V3_Workbench",
+  "metersPerStud": 0.28,
+  "worldCenterXZ": [
+    70.0,
+    0.0
+  ],
+  "width": 26.0,
+  "height": 12.4,
+  "depth": 22.0,
+  "expectedHeightStuds": 5.94,
+  "minYStuds": 0.6,
+  "orientCheck": "V3 Workbench Pack",
+  "meshes": {
+    "G1W_WB_Frame_RubberDark": {
+      "positionStuds": [
+        10.975,
+        0.64,
+        -1.1
+      ],
+      "sizeStuds": [
+        2.89,
+        0.08,
+        8.04
+      ],
+      "triangles": 360,
+      "hasTex": false,
+      "rgb": [
+        28,
+        30,
+        34
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Frame_SteelCharcoal": {
+      "positionStuds": [
+        10.975,
+        2.115,
+        -1.1
+      ],
+      "sizeStuds": [
+        2.83,
+        2.87,
+        7.98
+      ],
+      "triangles": 660,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Frame_Gunmetal": {
+      "positionStuds": [
+        10.93,
+        2.4975,
+        -1.1
+      ],
+      "sizeStuds": [
+        3.1,
+        2.515,
+        8.42
+      ],
+      "triangles": 480,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Top_OakPlank": {
+      "positionStuds": [
+        10.9825,
+        3.65,
+        -1.1
+      ],
+      "sizeStuds": [
+        3.015,
+        0.2,
+        8.4
+      ],
+      "triangles": 360,
+      "hasTex": false,
+      "rgb": [
+        146,
+        102,
+        62
+      ],
+      "material": "WoodPlanks",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Pedestal_OliveSteel": {
+      "positionStuds": [
+        10.905,
+        2.42,
+        -3.78
+      ],
+      "sizeStuds": [
+        2.61,
+        2.22,
+        2.44
+      ],
+      "triangles": 300,
+      "hasTex": false,
+      "rgb": [
+        68,
+        88,
+        60
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Pedestal_SteelCharcoal": {
+      "positionStuds": [
+        9.68,
+        2.44,
+        -3.78
+      ],
+      "sizeStuds": [
+        0.05,
+        1.84,
+        2.14
+      ],
+      "triangles": 240,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_PedPulls_AlumTrim": {
+      "positionStuds": [
+        9.5675,
+        2.5931,
+        -3.6825
+      ],
+      "sizeStuds": [
+        0.095,
+        1.6811,
+        1.795
+      ],
+      "triangles": 292,
+      "hasTex": false,
+      "rgb": [
+        186,
+        192,
+        198
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Pegboard_SteelCharcoal": {
+      "positionStuds": [
+        12.095,
+        5.06,
+        -1.1
+      ],
+      "sizeStuds": [
+        0.79,
+        2.62,
+        8.0
+      ],
+      "triangles": 120,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Pegboard_Gunmetal": {
+      "positionStuds": [
+        12.04,
+        5.3325,
+        -1.1
+      ],
+      "sizeStuds": [
+        0.7,
+        2.115,
+        8.0
+      ],
+      "triangles": 240,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Bins_YellowBin": {
+      "positionStuds": [
+        12.02,
+        6.36,
+        -4.45
+      ],
+      "sizeStuds": [
+        0.58,
+        0.36,
+        0.56
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        208,
+        164,
+        38
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Bins_CreamDial": {
+      "positionStuds": [
+        11.72,
+        6.38,
+        -3.37
+      ],
+      "sizeStuds": [
+        0.03,
+        0.14,
+        2.48
+      ],
+      "triangles": 240,
+      "hasTex": false,
+      "rgb": [
+        214,
+        210,
+        192
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Bins_BlueBin": {
+      "positionStuds": [
+        12.02,
+        6.36,
+        -3.73
+      ],
+      "sizeStuds": [
+        0.58,
+        0.36,
+        0.56
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        48,
+        106,
+        176
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Bins_RedBin": {
+      "positionStuds": [
+        12.02,
+        6.36,
+        -3.01
+      ],
+      "sizeStuds": [
+        0.58,
+        0.36,
+        0.56
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        178,
+        46,
+        46
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Bins_GreenBin": {
+      "positionStuds": [
+        12.02,
+        6.36,
+        -2.29
+      ],
+      "sizeStuds": [
+        0.58,
+        0.36,
+        0.56
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        52,
+        142,
+        74
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_HandTools_AlumTrim": {
+      "positionStuds": [
+        12.1313,
+        5.0824,
+        -0.021
+      ],
+      "sizeStuds": [
+        0.3925,
+        0.9048,
+        3.778
+      ],
+      "triangles": 844,
+      "hasTex": false,
+      "rgb": [
+        186,
+        192,
+        198
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_HandTools_RedBin": {
+      "positionStuds": [
+        12.3,
+        5.135,
+        0.7387
+      ],
+      "sizeStuds": [
+        0.11,
+        0.77,
+        0.5325
+      ],
+      "triangles": 260,
+      "hasTex": false,
+      "rgb": [
+        178,
+        46,
+        46
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_HandTools_Gunmetal": {
+      "positionStuds": [
+        12.2,
+        5.1275,
+        0.091
+      ],
+      "sizeStuds": [
+        0.48,
+        0.155,
+        3.642
+      ],
+      "triangles": 280,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_HandTools_YellowBin": {
+      "positionStuds": [
+        12.3,
+        5.36,
+        1.25
+      ],
+      "sizeStuds": [
+        0.11,
+        0.32,
+        0.11
+      ],
+      "triangles": 140,
+      "hasTex": false,
+      "rgb": [
+        208,
+        164,
+        38
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_HandTools_BlueBin": {
+      "positionStuds": [
+        12.3,
+        5.36,
+        1.55
+      ],
+      "sizeStuds": [
+        0.11,
+        0.32,
+        0.11
+      ],
+      "triangles": 140,
+      "hasTex": false,
+      "rgb": [
+        48,
+        106,
+        176
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_HandTools_GreenBin": {
+      "positionStuds": [
+        12.3,
+        5.36,
+        1.85
+      ],
+      "sizeStuds": [
+        0.11,
+        0.32,
+        0.11
+      ],
+      "triangles": 140,
+      "hasTex": false,
+      "rgb": [
+        52,
+        142,
+        74
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_HandTools_CopperCoil": {
+      "positionStuds": [
+        12.08,
+        5.08,
+        -1.7
+      ],
+      "sizeStuds": [
+        0.24,
+        0.3348,
+        0.34
+      ],
+      "triangles": 68,
+      "hasTex": false,
+      "rgb": [
+        176,
+        106,
+        58
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Scope_SlateCase": {
+      "positionStuds": [
+        11.55,
+        4.21,
+        -3.35
+      ],
+      "sizeStuds": [
+        1.15,
+        0.88,
+        1.38
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        58,
+        64,
+        72
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Scope_Gunmetal": {
+      "positionStuds": [
+        11.4,
+        4.36,
+        -3.2938
+      ],
+      "sizeStuds": [
+        1.24,
+        0.74,
+        1.3125
+      ],
+      "triangles": 424,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Scope_AlumTrim": {
+      "positionStuds": [
+        11.24,
+        4.275,
+        -3.35
+      ],
+      "sizeStuds": [
+        0.68,
+        0.93,
+        1.3
+      ],
+      "triangles": 236,
+      "hasTex": false,
+      "rgb": [
+        186,
+        192,
+        198
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_ScopeScreen_ScreenDark": {
+      "positionStuds": [
+        10.98,
+        4.27,
+        -3.59
+      ],
+      "sizeStuds": [
+        0.04,
+        0.45,
+        0.61
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        20,
+        26,
+        34
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Scope_SteelCharcoal": {
+      "positionStuds": [
+        10.94,
+        4.27,
+        -2.99
+      ],
+      "sizeStuds": [
+        0.07,
+        0.4136,
+        0.416
+      ],
+      "triangles": 1476,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_PSU_SteelCharcoal": {
+      "positionStuds": [
+        11.6,
+        4.09,
+        -4.5
+      ],
+      "sizeStuds": [
+        1.0,
+        0.64,
+        0.88
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_PSU_AlumTrim": {
+      "positionStuds": [
+        11.11,
+        4.09,
+        -4.5
+      ],
+      "sizeStuds": [
+        0.04,
+        0.56,
+        0.8
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        186,
+        192,
+        198
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_PSUDials_CreamDial": {
+      "positionStuds": [
+        11.08,
+        4.19,
+        -4.5
+      ],
+      "sizeStuds": [
+        0.03,
+        0.24,
+        0.64
+      ],
+      "triangles": 120,
+      "hasTex": false,
+      "rgb": [
+        214,
+        210,
+        192
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_PSU_Gunmetal": {
+      "positionStuds": [
+        11.08,
+        3.95,
+        -4.5
+      ],
+      "sizeStuds": [
+        0.07,
+        0.0975,
+        0.46
+      ],
+      "triangles": 328,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_PSU_RedEnamel": {
+      "positionStuds": [
+        11.08,
+        3.86,
+        -4.76
+      ],
+      "sizeStuds": [
+        0.08,
+        0.07,
+        0.07
+      ],
+      "triangles": 44,
+      "hasTex": false,
+      "rgb": [
+        168,
+        40,
+        34
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_PSU_RubberDark": {
+      "positionStuds": [
+        11.08,
+        3.86,
+        -4.24
+      ],
+      "sizeStuds": [
+        0.08,
+        0.07,
+        0.07
+      ],
+      "triangles": 44,
+      "hasTex": false,
+      "rgb": [
+        28,
+        30,
+        34
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_ESDMat_ESDTeal": {
+      "positionStuds": [
+        10.65,
+        3.768,
+        -0.75
+      ],
+      "sizeStuds": [
+        1.85,
+        0.036,
+        2.8
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        34,
+        84,
+        98
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Solder_SlateCase": {
+      "positionStuds": [
+        11.55,
+        3.94,
+        1.05
+      ],
+      "sizeStuds": [
+        0.7,
+        0.36,
+        0.56
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        58,
+        64,
+        72
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Solder_ScreenDark": {
+      "positionStuds": [
+        11.19,
+        3.99,
+        1.05
+      ],
+      "sizeStuds": [
+        0.03,
+        0.16,
+        0.34
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        20,
+        26,
+        34
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Solder_Gunmetal": {
+      "positionStuds": [
+        10.82,
+        3.89,
+        1.25
+      ],
+      "sizeStuds": [
+        0.34,
+        0.24,
+        0.24
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Solder_BlueBin": {
+      "positionStuds": [
+        10.7023,
+        4.0488,
+        1.0825
+      ],
+      "sizeStuds": [
+        0.58,
+        0.5975,
+        0.425
+      ],
+      "triangles": 328,
+      "hasTex": false,
+      "rgb": [
+        48,
+        106,
+        176
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Solder_Brass": {
+      "positionStuds": [
+        10.88,
+        3.85,
+        0.82
+      ],
+      "sizeStuds": [
+        0.26,
+        0.18,
+        0.26
+      ],
+      "triangles": 188,
+      "hasTex": false,
+      "rgb": [
+        196,
+        160,
+        72
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Solder_YellowBin": {
+      "positionStuds": [
+        10.5,
+        3.88,
+        0.72
+      ],
+      "sizeStuds": [
+        0.156,
+        0.26,
+        0.16
+      ],
+      "triangles": 164,
+      "hasTex": false,
+      "rgb": [
+        208,
+        164,
+        38
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Solder_AlumTrim": {
+      "positionStuds": [
+        10.5,
+        4.05,
+        0.72
+      ],
+      "sizeStuds": [
+        0.0418,
+        0.1,
+        0.044
+      ],
+      "triangles": 36,
+      "hasTex": false,
+      "rgb": [
+        186,
+        192,
+        198
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Solder_CreamDial": {
+      "positionStuds": [
+        10.5,
+        4.09,
+        0.96
+      ],
+      "sizeStuds": [
+        0.0571,
+        0.09,
+        0.06
+      ],
+      "triangles": 36,
+      "hasTex": false,
+      "rgb": [
+        214,
+        210,
+        192
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Lamp_Gunmetal": {
+      "positionStuds": [
+        12.15,
+        3.81,
+        0.4
+      ],
+      "sizeStuds": [
+        0.28,
+        0.12,
+        0.28
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Lamp_SteelCharcoal": {
+      "positionStuds": [
+        11.4539,
+        4.6483,
+        -0.0072
+      ],
+      "sizeStuds": [
+        1.4434,
+        1.5687,
+        0.9455
+      ],
+      "triangles": 92,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Lamp_AlumTrim": {
+      "positionStuds": [
+        11.97,
+        5.0,
+        0.2
+      ],
+      "sizeStuds": [
+        0.13,
+        0.13,
+        0.13
+      ],
+      "triangles": 168,
+      "hasTex": false,
+      "rgb": [
+        186,
+        192,
+        198
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Lamp_OliveSteel": {
+      "positionStuds": [
+        10.75,
+        5.32,
+        -0.45
+      ],
+      "sizeStuds": [
+        0.68,
+        0.38,
+        0.6731
+      ],
+      "triangles": 128,
+      "hasTex": false,
+      "rgb": [
+        68,
+        88,
+        60
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_LampBulb_WarmGlow": {
+      "positionStuds": [
+        10.75,
+        5.19,
+        -0.45
+      ],
+      "sizeStuds": [
+        0.273,
+        0.28,
+        0.28
+      ],
+      "triangles": 196,
+      "hasTex": false,
+      "rgb": [
+        244,
+        212,
+        162
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Stool_Gunmetal": {
+      "positionStuds": [
+        8.3,
+        1.98,
+        -1.3
+      ],
+      "sizeStuds": [
+        0.195,
+        0.72,
+        0.2
+      ],
+      "triangles": 52,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Stool_AlumTrim": {
+      "positionStuds": [
+        8.3,
+        1.824,
+        -1.3
+      ],
+      "sizeStuds": [
+        1.0628,
+        1.212,
+        1.0628
+      ],
+      "triangles": 500,
+      "hasTex": false,
+      "rgb": [
+        186,
+        192,
+        198
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Stool_RubberDark": {
+      "positionStuds": [
+        8.3,
+        0.64,
+        -1.3
+      ],
+      "sizeStuds": [
+        1.1217,
+        0.08,
+        1.1217
+      ],
+      "triangles": 176,
+      "hasTex": false,
+      "rgb": [
+        28,
+        30,
+        34
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Stool_SteelCharcoal": {
+      "positionStuds": [
+        8.3,
+        1.195,
+        -1.3
+      ],
+      "sizeStuds": [
+        1.0636,
+        1.1595,
+        1.0636
+      ],
+      "triangles": 144,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_Stool_FabricCharcoal": {
+      "positionStuds": [
+        8.3,
+        2.51,
+        -1.3
+      ],
+      "sizeStuds": [
+        1.12,
+        0.26,
+        1.12
+      ],
+      "triangles": 140,
+      "hasTex": false,
+      "rgb": [
+        42,
+        46,
+        52
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1W_WB_FloorMat_RubberDark": {
+      "positionStuds": [
+        8.65,
+        0.635,
+        0.5
+      ],
+      "sizeStuds": [
+        1.7,
+        0.07,
+        3.2
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        28,
+        30,
+        34
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    }
+  },
+  "shell": {},
+  "lights": {},
+  "signs": {},
+  "markers": {}
+}

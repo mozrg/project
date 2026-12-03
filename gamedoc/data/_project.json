@@ -1,11 +1,12 @@
 {
   "projectTitle": "Tech Foundry",
   "activeView": "page",
-  "activePageId": "page_garages_relocation",
+  "activePageId": "page_implemented_overview",
   "migrations": {
     "electronics_catalog_v1": true,
     "progression_markets_v1": true,
-    "garages_relocation_v1": true
+    "garages_relocation_v1": true,
+    "implemented_overview_v1": true
   },
   "kanban": [
     {
@@ -34,6 +35,7 @@
     }
   ],
   "order": [
+    "page_implemented_overview",
     "page_stage_1",
     "page_stage_2",
     "page_stage_3",

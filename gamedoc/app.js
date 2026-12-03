@@ -27,6 +27,7 @@
   };
 
   const SECTIONS = [
+    { id: 'implemented', name: 'Реализовано в игре' },
     { id: 'stages', name: 'Этапы разработки' },
     { id: 'ideas', name: 'Идеи и механики' },
     { id: 'logic', name: 'Логика и системы' }
@@ -372,14 +373,110 @@
     return true;
   }
 
+  function createImplementedOverviewPage() {
+    return {
+      id: 'page_implemented_overview',
+      sectionId: 'implemented',
+      title: 'Что сейчас есть в игре',
+      summary: 'Актуальный список всех реализованных механик, систем, приложений ПК, R&D, экономики и контента в текущей сборке Tech Foundry (v185).',
+      status: 'done',
+      tags: ['Реализовано', 'Сборка v185', 'Сводка'],
+      blocks: [
+        {
+          id: 'b_impl_callout_1',
+          type: 'callout',
+          title: 'Текущий игровой цикл (v185)',
+          content: 'Игрок собирает и ремонтирует электронику на 3D-верстаке, проверяет её мультиметром, тепловизором и ЛБП, берёт заказы на бирже и в переписке, продаёт устройства на 17 рынках и в тендерах, развивает бизнес-офис, персонал, комплексы НИОКР и конкурирует с эволюционирующими ИИ-брендами.'
+        },
+        {
+          id: 'b_impl_workbench_tbl',
+          type: 'table',
+          title: '1. 3D-верстак, электроника и инструменты',
+          headers: ['Система', 'Что реализовано', 'Ключевые параметры'],
+          rows: [
+            ['Устройства (5 плат)', 'Powerbank20k (20 000 мАч), AudioAmpHiFi (2×50Вт), MiniUPS12V, GaN100W (PD 3.1), DroneFC (FPV F7)', 'Уникальные сокеты, корпуса и PCB в 3D'],
+            ['Элементная база (21 деталь)', 'Текстолит, корпуса, контроллеры, 18650, MOSFET, GaN FET, SMD предохранители, трансформаторы, гироскопы и разъёмы', 'Базовые и динамические цены на рынке'],
+            ['Инструменты (3 тира)', 'Дешёвый паяльник, цифровая паяльная станция, термовоздушная станция (Фен)', 'Качество пайки SMD, риск непропая и брака'],
+            ['Диагностика и ЛБП', 'Мультиметр, тепловизор, программатор прошивки, стенд ЛБП и электрощит в гараже', 'Измерение В, Вт, °C, дБ, КПД, троттлинг и защита от КЗ']
+          ]
+        },
+        {
+          id: 'b_impl_apps_tbl',
+          type: 'table',
+          title: '2. Foundry OS — приложения ПК',
+          headers: ['Приложение', 'Функции и логика', 'Связанные сервисы'],
+          rows: [
+            ['Биржа и Сообщения', 'Лента заказов, отклики, переписка с клиентами, 1 раунд торга, уточнённая смета при ремонте и жалобы', 'OrderService, DialogueService'],
+            ['Магазин и Барахолка', 'Закупка новых деталей и доноров, новостные события с дефицитом/ростом цен, скупка лишних сборок', 'MarketService, MarketEvents'],
+            ['Foundry Mail', 'Уведомления о счетах аренды, ручная оплата и переключатель автоплатежа по аренде', 'ProfileService, Bootstrap'],
+            ['GlobalTech', 'Вкладки TechBench, Тендеры, Мировые рынки и R&D (древо, комплексы, бесконечные прорывы, чертежи)', 'CompetitionService, WorldMarkets'],
+            ['Foundry Office', 'Учёт транзакций, налоги, кредиты, бренд/гарантия/линейки, штат персонала, фьючерсы/опт и карьера', 'BusinessService'],
+            ['Терминал и Справочник', 'Диагностические команды, справка по инструментам и горячим клавишам верстака', 'ComputerOS']
+          ]
+        },
+        {
+          id: 'b_impl_rd_markets_tbl',
+          type: 'table',
+          title: '3. GlobalTech — R&D, TechBench, Тендеры и Мировые рынки',
+          headers: ['Подсистема', 'Как работает сейчас', 'Баланс и ограничения'],
+          rows: [
+            ['Древо R&D (20 узлов)', 'Ветки Основа, Термо, Питание/SMD, Акустика и Техпроцесс (14 нм → 7 нм → 3 нм → 1.4 нм → 8 Å)', '3 тира: САМ (мгновенно), КОМ (учёные + RP), КМП (комплекс + чертёж)'],
+            ['Комплексы (3 шт.)', 'Чистая комната ISO-5 (+2 места, +25%), Крио-стенд ТЕСЛА (+3, +40%), ИИ-суперкомпьютер (+3, +50%)', 'Стоимость $1800–$7200, содержание $80–$260 раз в 120с'],
+            ['Бесконечные прорывы (4 Mk.N)', 'Калибровка ангстрем-литографии, крио-топология, фазовая матрица GaN+, антирезонансная нейросеть', 'Открываются после 8 Å + ИИ-суперкомпьютера; экспоненциальный рост цены и RP'],
+            ['Перепайка прототипов', 'R&D не обновляет готовые чертежи и TechBench автоматически; для нового Gen нужно спаять новый прототип на верстаке', 'Единая формула Perf, проверка новизны при обновлении модели на рынке'],
+            ['17 рынков мира', 'Локальный город + 16 субрегионов (Азия, Европа, С./Ю. Америка, Африка), сертификация, пошлины, локальные цеха', 'Контрактная фабрика с наценкой, отгрузка со склада, свежесть, пауза и Recall'],
+            ['Живой ИИ конкурентов', 'Эволюция NPC на TechBench (до Gen+1), подтягивание поколений соперников по регионам и ценовые войны (демпинг -12%..-20%)', 'Лента «СВОДКА КОНКУРЕНТОВ» в интерфейсе рынков'],
+            ['Тендеры', 'Срочные корпоративные и VIP-контракты по жёсткому ТЗ (°C, дБ, КПД, оценка) и торги по цене (-10% / базовая)', 'Динамическая генерация и перебивание заявок NPC']
+          ]
+        },
+        {
+          id: 'b_impl_office_tbl',
+          type: 'table',
+          title: '4. Foundry Office — бизнес, финансы и персонал',
+          headers: ['Раздел офиса', 'Реализованные возможности', 'Детали баланса'],
+          rows: [
+            ['Финансы и налоги', 'Журнал доходов/расходов, оборотный налог с таймером, 3 кредитные программы с автосписанием', 'Просрочки влияют на рейтинг и статус выплат'],
+            ['Бренд и линейка', 'Название бренда, 4 типа гарантии (0–36 мес.), уровни моделей Base / Pro / Ultra', 'Меняет долю рынка, отпускную цену и риск/стоимость Recall'],
+            ['Персонал (4 роли)', 'Инженер ОТК, Менеджер закупок, Оператор SMD-линии, Инженер НИОКР (найм ×N + увольнение по 1)', 'Лимит рынков на человека и шкала перегрузки; 2 места лаб. в гараже, сверх лимита — 15% КПД'],
+            ['Фьючерсы и опт', 'Фиксация цен на компоненты и оптовые заказы с доставкой по таймеру', 'Снижает наценки фабрики и защищает от скачков BOM'],
+            ['Карьера', '8 достижений с наградами в $, рейтингом, скидкой поставщиков и разблокировкой VIP-тендеров', 'Автоматический трекинг по ходу игры']
+          ]
+        },
+        {
+          id: 'b_impl_infra_tbl',
+          type: 'table',
+          title: '5. Инфраструктура, сохранения и ассеты',
+          headers: ['Область', 'Текущее состояние', 'Готовые ассеты в проекте'],
+          rows: [
+            ['Гараж и сцена', '1 стартовый бокс (ГСК №14 · Бокс 01) с электрощитом, верстаком, лотком и ПК', 'В models/garages/exports/ экспортированы 9 .glb моделей (Тир 1–3) для будущего переезда'],
+            ['Сохранения и режимы', '3 слота сохранений с автосейвом и миграциями версий, выбор сложности', 'ProfileService + Difficulties'],
+            ['Обучение и звук', 'Интерактивный гайд первого заказа и диагностики, процедурный звук/атмосфера бокса', 'FirstOrderGuide, RepairBenchGuide, GarageAudio, SoundFX'],
+            ['Администрирование', 'Встроенная панель разработчика для тестирования рынков, денег, R&D и чертежей', 'AdminService, AdminPanel']
+          ]
+        }
+      ]
+    };
+  }
+
+  function applyImplementedOverviewMigration(s) {
+    if (!s || !Array.isArray(s.pages)) return false;
+    if (s.migrations && s.migrations.implemented_overview_v1) return false;
+    if (!s.pages.some(p => p.id === 'page_implemented_overview')) {
+      s.pages.unshift(createImplementedOverviewPage());
+    }
+    s.migrations = { ...(s.migrations || {}), implemented_overview_v1: true };
+    return true;
+  }
+
   function createStarterData() {
     const stage1Id = 'page_stage_1';
     return {
       projectTitle: 'Tech Foundry',
       activeView: 'page',
-      activePageId: stage1Id,
-      migrations: { electronics_catalog_v1: true, progression_markets_v1: true, garages_relocation_v1: true },
+      activePageId: 'page_implemented_overview',
+      migrations: { electronics_catalog_v1: true, progression_markets_v1: true, garages_relocation_v1: true, implemented_overview_v1: true },
       pages: [
+        createImplementedOverviewPage(),
         {
           id: stage1Id,
           sectionId: 'stages',
@@ -568,7 +665,7 @@
               localStorage.setItem(STORAGE_KEY, JSON.stringify(parsed));
             } catch (_) {}
           }
-          if ([applyProgressionMigration(parsed), applyGaragesRelocationMigration(parsed)].some(Boolean)) {
+          if ([applyProgressionMigration(parsed), applyGaragesRelocationMigration(parsed), applyImplementedOverviewMigration(parsed)].some(Boolean)) {
             try {
               localStorage.setItem(STORAGE_KEY, JSON.stringify(parsed));
             } catch (_) {}
@@ -819,7 +916,7 @@
         const data = await r.json();
         if (data && Array.isArray(data.pages) && data.pages.length) {
           state = normalizeState(data);
-          const migrated = [applyProgressionMigration(state), applyGaragesRelocationMigration(state)].some(Boolean);
+          const migrated = [applyProgressionMigration(state), applyGaragesRelocationMigration(state), applyImplementedOverviewMigration(state)].some(Boolean);
           try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (_) {}
           renderAll();
           if (migrated) syncServer();

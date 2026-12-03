@@ -1,0 +1,1229 @@
+{
+  "garageId": "Tier1_ModularOSB",
+  "metersPerStud": 0.28,
+  "worldCenterXZ": [
+    200.0,
+    0.0
+  ],
+  "width": 28.0,
+  "height": 11.2,
+  "depth": 22.0,
+  "expectedHeightStuds": 10.3,
+  "minYStuds": 0.45,
+  "orientCheck": {
+    "meshA": "G3_Workbench_LabBlue",
+    "meshB": "G3_PCDesk_WhiteSandwich"
+  },
+  "meshes": {
+    "G3_SandwichBand_WhiteSandwich": {
+      "positionStuds": [
+        0.0,
+        9.3,
+        -0.02
+      ],
+      "sizeStuds": [
+        27.18,
+        2.4,
+        21.14
+      ],
+      "triangles": 180,
+      "rgb": [
+        214,
+        218,
+        222
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_HProfiles_GraphiteSteel": {
+      "positionStuds": [
+        0.0,
+        5.6,
+        -1.97
+      ],
+      "sizeStuds": [
+        27.02,
+        10.3,
+        17.08
+      ],
+      "triangles": 660,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_CeilTGrid_AlumFrame": {
+      "positionStuds": [
+        0.0,
+        10.55,
+        -0.0
+      ],
+      "sizeStuds": [
+        18.14,
+        0.08,
+        21.0
+      ],
+      "triangles": 300,
+      "rgb": [
+        176,
+        182,
+        188
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_ESDMat_LabBlue": {
+      "positionStuds": [
+        -6.8,
+        0.625,
+        -2.0
+      ],
+      "sizeStuds": [
+        2.4,
+        0.05,
+        5.4
+      ],
+      "triangles": 60,
+      "rgb": [
+        48,
+        94,
+        134
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_DoorTracks_AlumFrame": {
+      "positionStuds": [
+        0.0,
+        4.645,
+        7.2
+      ],
+      "sizeStuds": [
+        14.38,
+        8.29,
+        7.2
+      ],
+      "triangles": 240,
+      "rgb": [
+        176,
+        182,
+        188
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_SectionalGate_WhiteSandwich": {
+      "positionStuds": [
+        0.0,
+        7.9125,
+        7.635
+      ],
+      "sizeStuds": [
+        14.0,
+        2.075,
+        6.67
+      ],
+      "triangles": 120,
+      "rgb": [
+        214,
+        218,
+        222
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_GateVisionGlass_ClearGlass": {
+      "positionStuds": [
+        0.0,
+        7.55,
+        10.85
+      ],
+      "sizeStuds": [
+        9.4,
+        0.68,
+        0.28
+      ],
+      "triangles": 180,
+      "rgb": [
+        176,
+        204,
+        218
+      ],
+      "material": "Glass",
+      "transparency": 0.62,
+      "doubleSided": true
+    },
+    "G3_GateMotor_GraphiteSteel": {
+      "positionStuds": [
+        0.0,
+        9.25,
+        3.9
+      ],
+      "sizeStuds": [
+        0.8,
+        0.45,
+        1.2
+      ],
+      "triangles": 60,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_Workbench_AlumFrame": {
+      "positionStuds": [
+        -10.022,
+        3.16,
+        -2.0
+      ],
+      "sizeStuds": [
+        3.284,
+        5.12,
+        7.84
+      ],
+      "triangles": 912,
+      "rgb": [
+        176,
+        182,
+        188
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_Workbench_Rubber": {
+      "positionStuds": [
+        -10.2,
+        0.66,
+        -2.0
+      ],
+      "sizeStuds": [
+        2.94,
+        0.12,
+        7.94
+      ],
+      "triangles": 240,
+      "rgb": [
+        34,
+        36,
+        38
+      ],
+      "material": "Rubber",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_Workbench_GraphiteSteel": {
+      "positionStuds": [
+        -10.15,
+        2.575,
+        -2.051
+      ],
+      "sizeStuds": [
+        2.624,
+        3.29,
+        7.302
+      ],
+      "triangles": 120,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_Workbench_GalvZinc": {
+      "positionStuds": [
+        -8.664,
+        2.1,
+        -4.352
+      ],
+      "sizeStuds": [
+        0.1,
+        2.06,
+        2.2
+      ],
+      "triangles": 240,
+      "rgb": [
+        154,
+        162,
+        166
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_Workbench_LabBlue": {
+      "positionStuds": [
+        -10.2,
+        3.605,
+        -2.0
+      ],
+      "sizeStuds": [
+        3.2,
+        0.49,
+        8.4
+      ],
+      "triangles": 180,
+      "rgb": [
+        48,
+        94,
+        134
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_Workbench_ScreenGlow": {
+      "positionStuds": [
+        -10.22,
+        3.94,
+        0.9
+      ],
+      "sizeStuds": [
+        0.06,
+        0.36,
+        0.8
+      ],
+      "triangles": 60,
+      "rgb": [
+        74,
+        118,
+        156
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_Workbench_WarmBulb": {
+      "positionStuds": [
+        -10.25,
+        4.98,
+        -0.0
+      ],
+      "sizeStuds": [
+        0.28,
+        0.08,
+        1.05
+      ],
+      "triangles": 60,
+      "rgb": [
+        224,
+        196,
+        152
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_Workbench_NeutralBulb": {
+      "positionStuds": [
+        -11.288,
+        5.5,
+        -2.0
+      ],
+      "sizeStuds": [
+        0.14,
+        0.08,
+        6.72
+      ],
+      "triangles": 60,
+      "rgb": [
+        214,
+        222,
+        228
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_Workbench_MatteBlack": {
+      "positionStuds": [
+        -7.576,
+        1.4408,
+        -1.8
+      ],
+      "sizeStuds": [
+        1.1335,
+        1.6183,
+        1.1335
+      ],
+      "triangles": 188,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_Workbench_DarkFabric": {
+      "positionStuds": [
+        -7.576,
+        2.32,
+        -1.8
+      ],
+      "sizeStuds": [
+        1.3393,
+        0.22,
+        1.36
+      ],
+      "triangles": 212,
+      "rgb": [
+        54,
+        58,
+        66
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_PCDesk_WhiteSandwich": {
+      "positionStuds": [
+        8.2,
+        3.25,
+        -7.8
+      ],
+      "sizeStuds": [
+        5.6,
+        0.2,
+        2.8
+      ],
+      "triangles": 60,
+      "rgb": [
+        214,
+        218,
+        222
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_PCDesk_GraphiteSteel": {
+      "positionStuds": [
+        8.2,
+        2.695,
+        -7.8
+      ],
+      "sizeStuds": [
+        5.148,
+        4.19,
+        2.46
+      ],
+      "triangles": 300,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_PCDesk_ScreenGlow": {
+      "positionStuds": [
+        8.503,
+        4.46,
+        -7.775
+      ],
+      "sizeStuds": [
+        4.494,
+        1.2,
+        1.37
+      ],
+      "triangles": 180,
+      "rgb": [
+        74,
+        118,
+        156
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_PCDesk_MatteBlack": {
+      "positionStuds": [
+        8.8,
+        2.8857,
+        -6.8103
+      ],
+      "sizeStuds": [
+        4.05,
+        4.5087,
+        3.9295
+      ],
+      "triangles": 584,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_PCDesk_DarkFabric": {
+      "positionStuds": [
+        8.5,
+        3.0525,
+        -5.672
+      ],
+      "sizeStuds": [
+        1.65,
+        2.045,
+        1.55
+      ],
+      "triangles": 120,
+      "rgb": [
+        54,
+        58,
+        66
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_ToolChest_GraphiteSteel": {
+      "positionStuds": [
+        -10.365,
+        2.45,
+        5.4
+      ],
+      "sizeStuds": [
+        2.07,
+        2.7,
+        3.6
+      ],
+      "triangles": 360,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_ToolChest_Rubber": {
+      "positionStuds": [
+        -10.4,
+        2.2678,
+        5.4
+      ],
+      "sizeStuds": [
+        2.08,
+        3.2645,
+        3.66
+      ],
+      "triangles": 716,
+      "rgb": [
+        34,
+        36,
+        38
+      ],
+      "material": "Rubber",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_ToolChest_AlumFrame": {
+      "positionStuds": [
+        -9.3,
+        2.565,
+        5.4
+      ],
+      "sizeStuds": [
+        0.12,
+        2.1,
+        2.75
+      ],
+      "triangles": 300,
+      "rgb": [
+        176,
+        182,
+        188
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_BinRack_AnodizedAlum": {
+      "positionStuds": [
+        11.5,
+        3.6,
+        2.2
+      ],
+      "sizeStuds": [
+        5.352,
+        6.0,
+        2.136
+      ],
+      "triangles": 240,
+      "rgb": [
+        188,
+        194,
+        200
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_BinRack_LabOffWhite": {
+      "positionStuds": [
+        11.5,
+        3.65,
+        2.2
+      ],
+      "sizeStuds": [
+        5.5,
+        4.94,
+        2.2
+      ],
+      "triangles": 180,
+      "rgb": [
+        218,
+        222,
+        226
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_BinRack_BlueTote": {
+      "positionStuds": [
+        11.5,
+        4.17,
+        2.2
+      ],
+      "sizeStuds": [
+        4.636,
+        5.68,
+        1.65
+      ],
+      "triangles": 180,
+      "rgb": [
+        74,
+        118,
+        146
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_BinRack_GraphiteSteel": {
+      "positionStuds": [
+        11.5,
+        4.63,
+        2.2
+      ],
+      "sizeStuds": [
+        4.696,
+        4.9,
+        1.7
+      ],
+      "triangles": 180,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_BinRack_LabBlue": {
+      "positionStuds": [
+        11.5,
+        4.13,
+        2.2
+      ],
+      "sizeStuds": [
+        4.586,
+        5.6,
+        1.6
+      ],
+      "triangles": 180,
+      "rgb": [
+        48,
+        94,
+        134
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_BinRack_Cardboard": {
+      "positionStuds": [
+        11.5,
+        4.21,
+        2.2
+      ],
+      "sizeStuds": [
+        4.686,
+        5.76,
+        1.65
+      ],
+      "triangles": 180,
+      "rgb": [
+        158,
+        128,
+        88
+      ],
+      "material": "Cardboard",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_MainBreaker_Gunmetal": {
+      "positionStuds": [
+        -5.5,
+        4.8,
+        -10.35
+      ],
+      "sizeStuds": [
+        1.85,
+        2.6,
+        0.55
+      ],
+      "triangles": 60,
+      "rgb": [
+        82,
+        92,
+        98
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_MainBreaker_AlumFrame": {
+      "positionStuds": [
+        -5.5,
+        4.8,
+        -10.07
+      ],
+      "sizeStuds": [
+        1.55,
+        2.25,
+        0.08
+      ],
+      "triangles": 60,
+      "rgb": [
+        176,
+        182,
+        188
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_MainBreaker_RedTool": {
+      "positionStuds": [
+        -5.981,
+        4.228,
+        -10.0
+      ],
+      "sizeStuds": [
+        0.35,
+        0.35,
+        0.14
+      ],
+      "triangles": 60,
+      "rgb": [
+        166,
+        52,
+        42
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_MainBreaker_CircuitGreen": {
+      "positionStuds": [
+        -5.056,
+        5.372,
+        -10.01
+      ],
+      "sizeStuds": [
+        0.18,
+        0.18,
+        0.1
+      ],
+      "triangles": 60,
+      "rgb": [
+        34,
+        92,
+        62
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_SurgeAux_Gunmetal": {
+      "positionStuds": [
+        -8.5,
+        4.8,
+        -10.35
+      ],
+      "sizeStuds": [
+        1.85,
+        2.6,
+        0.55
+      ],
+      "triangles": 60,
+      "rgb": [
+        82,
+        92,
+        98
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_SurgeAux_AlumFrame": {
+      "positionStuds": [
+        -8.5,
+        4.8,
+        -10.07
+      ],
+      "sizeStuds": [
+        1.55,
+        2.25,
+        0.08
+      ],
+      "triangles": 60,
+      "rgb": [
+        176,
+        182,
+        188
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_SurgeAux_RedTool": {
+      "positionStuds": [
+        -8.981,
+        4.228,
+        -10.0
+      ],
+      "sizeStuds": [
+        0.35,
+        0.35,
+        0.14
+      ],
+      "triangles": 60,
+      "rgb": [
+        166,
+        52,
+        42
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_SurgeAux_CircuitGreen": {
+      "positionStuds": [
+        -8.056,
+        5.372,
+        -10.01
+      ],
+      "sizeStuds": [
+        0.18,
+        0.18,
+        0.1
+      ],
+      "triangles": 60,
+      "rgb": [
+        34,
+        92,
+        62
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_MeterBox_WhiteSandwich": {
+      "positionStuds": [
+        -2.6,
+        4.8,
+        -10.38
+      ],
+      "sizeStuds": [
+        1.9,
+        2.2,
+        0.35
+      ],
+      "triangles": 60,
+      "rgb": [
+        214,
+        218,
+        222
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_PVCTrunking_WhiteSandwich": {
+      "positionStuds": [
+        -5.675,
+        3.2,
+        -5.2
+      ],
+      "sizeStuds": [
+        15.75,
+        0.24,
+        11.2
+      ],
+      "triangles": 120,
+      "rgb": [
+        214,
+        218,
+        222
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_MiniSplit_WhiteSandwich": {
+      "positionStuds": [
+        1.2,
+        8.1,
+        -10.15
+      ],
+      "sizeStuds": [
+        4.6,
+        1.25,
+        0.95
+      ],
+      "triangles": 60,
+      "rgb": [
+        214,
+        218,
+        222
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_MiniSplitVane_GraphiteSteel": {
+      "positionStuds": [
+        1.2,
+        7.55,
+        -9.78
+      ],
+      "sizeStuds": [
+        4.1,
+        0.14,
+        0.22
+      ],
+      "triangles": 60,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_SnorkelArm_GraphiteSteel": {
+      "positionStuds": [
+        -9.6132,
+        4.9476,
+        -3.5219
+      ],
+      "sizeStuds": [
+        2.7737,
+        2.2952,
+        2.3563
+      ],
+      "triangles": 92,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_SnorkelBell_AlumFrame": {
+      "positionStuds": [
+        -8.3919,
+        4.5865,
+        -2.4419
+      ],
+      "sizeStuds": [
+        0.7629,
+        0.7254,
+        0.7629
+      ],
+      "triangles": 60,
+      "rgb": [
+        176,
+        182,
+        188
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_Fixtures_AlumFrame": {
+      "positionStuds": [
+        0.0,
+        10.52,
+        -0.0
+      ],
+      "sizeStuds": [
+        16.0,
+        0.14,
+        10.0
+      ],
+      "triangles": 240,
+      "rgb": [
+        176,
+        182,
+        188
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G3_FixtureBulbs_NeutralBulb": {
+      "positionStuds": [
+        0.0,
+        10.44,
+        -0.0
+      ],
+      "sizeStuds": [
+        15.5,
+        0.06,
+        9.6
+      ],
+      "triangles": 240,
+      "rgb": [
+        214,
+        222,
+        228
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    }
+  },
+  "shell": {
+    "floorCol": [
+      98,
+      104,
+      110
+    ],
+    "floorMat": "SmoothPlastic",
+    "wallCol": [
+      192,
+      156,
+      102
+    ],
+    "wallMat": "Wood",
+    "ceilCol": [
+      206,
+      210,
+      214
+    ],
+    "ceilMat": "SmoothPlastic",
+    "roofCol": [
+      64,
+      68,
+      74
+    ],
+    "roofMat": "Metal",
+    "doorW": 14.0,
+    "doorH": 8.0
+  },
+  "lights": [
+    {
+      "type": "Point",
+      "pos": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "b": 0.4,
+      "r": 24,
+      "col": [
+        232,
+        238,
+        246
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        -6.0,
+        10.2,
+        -4.0
+      ],
+      "b": 1.35,
+      "r": 20,
+      "ang": 105,
+      "col": [
+        236,
+        242,
+        250
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        6.0,
+        10.2,
+        -4.0
+      ],
+      "b": 1.35,
+      "r": 20,
+      "ang": 105,
+      "col": [
+        236,
+        242,
+        250
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        -6.0,
+        10.2,
+        4.0
+      ],
+      "b": 1.35,
+      "r": 20,
+      "ang": 105,
+      "col": [
+        236,
+        242,
+        250
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        6.0,
+        10.2,
+        4.0
+      ],
+      "b": 1.35,
+      "r": 20,
+      "ang": 105,
+      "col": [
+        236,
+        242,
+        250
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        -8.8,
+        5.5,
+        -2.0
+      ],
+      "b": 1.6,
+      "r": 11,
+      "ang": 95,
+      "col": [
+        244,
+        246,
+        252
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "kind": "Facade",
+      "y": 9.4,
+      "tag": "ТИР 1 · ЭЛЕКТРИКА+",
+      "title": "УТЕПЛЁННЫЙ МОДУЛЬНЫЙ БОКС",
+      "sub": "28×22 · OSB + LED · +2 кВт со старта"
+    },
+    {
+      "kind": "Wall",
+      "pos": [
+        -2.6,
+        4.8,
+        -10.18
+      ],
+      "size": [
+        1.75,
+        2.0,
+        0.04
+      ],
+      "face": "Back",
+      "bg": [
+        224,
+        228,
+        232
+      ],
+      "col": [
+        32,
+        42,
+        54
+      ],
+      "title": "АВР +2 кВт",
+      "body": "6.0 кВт · 230В\nСТАБИЛИЗАТОР OK"
+    }
+  ],
+  "markers": {
+    "SpawnAnchor": [
+      0,
+      0.6,
+      7.5
+    ],
+    "WorkbenchAnchor": [
+      -10.2,
+      0.6,
+      -2.0
+    ],
+    "OrderPCAnchor": [
+      8.2,
+      0.6,
+      -7.8
+    ],
+    "ToolCartAnchor": [
+      -10.4,
+      0.6,
+      5.4
+    ],
+    "BreakerAnchor": [
+      -5.5,
+      4.8,
+      -10.0
+    ],
+    "StorageAnchor": [
+      11.5,
+      0.6,
+      2.2
+    ],
+    "MenuCamPos": [
+      8.8,
+      6.6,
+      8.2
+    ],
+    "MenuCamFocus": [
+      -4.5,
+      3.4,
+      -3.5
+    ]
+  }
+}

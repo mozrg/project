@@ -1,0 +1,463 @@
+{
+  "garageId": "Tier1_GSK_CADProps",
+  "metersPerStud": 0.28,
+  "worldCenterXZ": [
+    70.0,
+    0.0
+  ],
+  "width": 28.0,
+  "height": 11.4,
+  "depth": 24.0,
+  "expectedHeightStuds": 10.225,
+  "minYStuds": 0.575,
+  "orientCheck": {
+    "meshA": "G1_SpareTire_Rubber",
+    "meshB": "G1_WasteBin_Gunmetal"
+  },
+  "meshes": {
+    "G1_Batch_CADSteelDark": {
+      "positionStuds": [
+        1.1566,
+        5.7112,
+        -0.0275
+      ],
+      "sizeStuds": [
+        23.7932,
+        10.1776,
+        23.235
+      ],
+      "triangles": 980,
+      "hasTex": false,
+      "rgb": [
+        54,
+        59,
+        65
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1_Batch_Gunmetal": {
+      "positionStuds": [
+        -0.916,
+        5.307,
+        -6.887
+      ],
+      "sizeStuds": [
+        24.96,
+        9.414,
+        9.394
+      ],
+      "triangles": 4900,
+      "hasTex": false,
+      "rgb": [
+        74,
+        82,
+        88
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1_FanRotor_MatteBlack": {
+      "positionStuds": [
+        6.2057,
+        8.4769,
+        -10.8684
+      ],
+      "sizeStuds": [
+        1.1298,
+        1.1126,
+        0.1856
+      ],
+      "triangles": 336,
+      "hasTex": false,
+      "rgb": [
+        28,
+        30,
+        34
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1_FanLed_LEDGreen": {
+      "positionStuds": [
+        6.92,
+        7.78,
+        -10.72
+      ],
+      "sizeStuds": [
+        0.1,
+        0.1,
+        0.04
+      ],
+      "triangles": 44,
+      "hasTex": false,
+      "rgb": [
+        64,
+        188,
+        102
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1_Batch_AlumBright": {
+      "positionStuds": [
+        0.0889,
+        5.895,
+        -0.05
+      ],
+      "sizeStuds": [
+        25.9278,
+        9.81,
+        22.94
+      ],
+      "triangles": 2240,
+      "hasTex": false,
+      "rgb": [
+        182,
+        188,
+        194
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1_DuctHood_Gunmetal": {
+      "positionStuds": [
+        11.1,
+        7.25,
+        -3.2
+      ],
+      "sizeStuds": [
+        2.16,
+        0.84,
+        2.16
+      ],
+      "triangles": 140,
+      "hasTex": false,
+      "rgb": [
+        74,
+        82,
+        88
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1_Batch_MatteBlack": {
+      "positionStuds": [
+        11.645,
+        4.4825,
+        -0.305
+      ],
+      "sizeStuds": [
+        2.37,
+        4.765,
+        7.07
+      ],
+      "triangles": 136,
+      "hasTex": false,
+      "rgb": [
+        28,
+        30,
+        34
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1_Batch_CADCastIron": {
+      "positionStuds": [
+        -1.225,
+        2.4625,
+        0.6175
+      ],
+      "sizeStuds": [
+        24.53,
+        3.775,
+        16.685
+      ],
+      "triangles": 1040,
+      "hasTex": false,
+      "rgb": [
+        62,
+        65,
+        70
+      ],
+      "material": "CorrodedMetal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1_Batch_CADRed": {
+      "positionStuds": [
+        0.015,
+        4.24,
+        2.385
+      ],
+      "sizeStuds": [
+        26.18,
+        2.98,
+        18.43
+      ],
+      "triangles": 432,
+      "hasTex": false,
+      "rgb": [
+        166,
+        46,
+        38
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1_Batch_Rubber": {
+      "positionStuds": [
+        -0.5484,
+        3.3791,
+        0.3935
+      ],
+      "sizeStuds": [
+        20.3033,
+        1.8782,
+        21.937
+      ],
+      "triangles": 496,
+      "hasTex": false,
+      "rgb": [
+        30,
+        32,
+        34
+      ],
+      "material": "Rubber",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1_PCTowerGlass_ClearGlass": {
+      "positionStuds": [
+        -9.74,
+        4.38,
+        -9.7
+      ],
+      "sizeStuds": [
+        0.04,
+        1.28,
+        1.45
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        176,
+        204,
+        218
+      ],
+      "material": "Glass",
+      "transparency": 0.74,
+      "doubleSided": true
+    },
+    "G1_Batch_GreenAcc": {
+      "positionStuds": [
+        -9.89,
+        4.38,
+        -9.85
+      ],
+      "sizeStuds": [
+        0.08,
+        1.05,
+        1.1
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        46,
+        118,
+        68
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1_Batch_Copper": {
+      "positionStuds": [
+        -9.87,
+        4.51,
+        -9.8
+      ],
+      "sizeStuds": [
+        0.22,
+        0.36,
+        0.36
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        156,
+        98,
+        56
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1_PCTowerLed_LEDGreen": {
+      "positionStuds": [
+        -9.95,
+        5.14,
+        -8.75
+      ],
+      "sizeStuds": [
+        0.08,
+        0.08,
+        0.05
+      ],
+      "triangles": 44,
+      "hasTex": false,
+      "rgb": [
+        64,
+        188,
+        102
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1_Batch_YellowTool": {
+      "positionStuds": [
+        13.03,
+        5.52,
+        -5.36
+      ],
+      "sizeStuds": [
+        0.15,
+        0.42,
+        0.91
+      ],
+      "triangles": 88,
+      "hasTex": false,
+      "rgb": [
+        206,
+        162,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1_BenchBulb_WarmBulb": {
+      "positionStuds": [
+        11.8,
+        5.37,
+        -5.3
+      ],
+      "sizeStuds": [
+        0.3,
+        0.08,
+        1.1
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        224,
+        194,
+        148
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1_SpareTire_Rubber": {
+      "positionStuds": [
+        -13.05,
+        1.72,
+        8.8
+      ],
+      "sizeStuds": [
+        0.76,
+        2.24,
+        2.24
+      ],
+      "triangles": 256,
+      "hasTex": false,
+      "rgb": [
+        30,
+        32,
+        34
+      ],
+      "material": "Rubber",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1_Batch_CADRustBlue": {
+      "positionStuds": [
+        -13.05,
+        1.72,
+        8.8
+      ],
+      "sizeStuds": [
+        0.42,
+        1.26,
+        1.26
+      ],
+      "triangles": 284,
+      "hasTex": false,
+      "rgb": [
+        78,
+        96,
+        108
+      ],
+      "material": "CorrodedMetal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1_WasteBin_Gunmetal": {
+      "positionStuds": [
+        12.2,
+        1.43,
+        2.6
+      ],
+      "sizeStuds": [
+        1.4,
+        1.66,
+        1.4
+      ],
+      "triangles": 140,
+      "hasTex": false,
+      "rgb": [
+        74,
+        82,
+        88
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1_ToolBox_CADRustBlue": {
+      "positionStuds": [
+        11.6,
+        1.0,
+        5.2
+      ],
+      "sizeStuds": [
+        1.88,
+        0.8,
+        0.96
+      ],
+      "triangles": 180,
+      "hasTex": false,
+      "rgb": [
+        78,
+        96,
+        108
+      ],
+      "material": "CorrodedMetal",
+      "transparency": 0.0,
+      "doubleSided": false
+    }
+  },
+  "shell": {},
+  "lights": [],
+  "signs": [],
+  "markers": {}
+}

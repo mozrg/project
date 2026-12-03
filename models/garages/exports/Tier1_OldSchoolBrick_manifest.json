@@ -1,0 +1,1267 @@
+{
+  "garageId": "Tier1_OldSchoolBrick",
+  "metersPerStud": 0.28,
+  "worldCenterXZ": [
+    135.0,
+    0.0
+  ],
+  "width": 28.0,
+  "height": 11.8,
+  "depth": 22.0,
+  "expectedHeightStuds": 10.9,
+  "minYStuds": 0.5,
+  "orientCheck": {
+    "meshA": "G2_PCDesk_WarmTimber",
+    "meshB": "G2_RadioShelves_WarmTimber"
+  },
+  "meshes": {
+    "G2_BrickPilasters_RedBrick": {
+      "positionStuds": [
+        0.0,
+        5.9,
+        -0.0
+      ],
+      "sizeStuds": [
+        27.35,
+        10.8,
+        10.9
+      ],
+      "triangles": 240,
+      "rgb": [
+        146,
+        76,
+        58
+      ],
+      "material": "Brick",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_TimberRafters_DarkOak": {
+      "positionStuds": [
+        0.0,
+        10.8,
+        -0.0
+      ],
+      "sizeStuds": [
+        20.42,
+        0.72,
+        21.0
+      ],
+      "triangles": 300,
+      "rgb": [
+        108,
+        76,
+        50
+      ],
+      "material": "WoodPlanks",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_RidgeBeam_DarkOak": {
+      "positionStuds": [
+        0.0,
+        11.0,
+        -0.0
+      ],
+      "sizeStuds": [
+        26.8,
+        0.75,
+        0.65
+      ],
+      "triangles": 60,
+      "rgb": [
+        108,
+        76,
+        50
+      ],
+      "material": "WoodPlanks",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_WoolRug_BurgundyRug": {
+      "positionStuds": [
+        -1.5,
+        0.625,
+        -4.6
+      ],
+      "sizeStuds": [
+        6.2,
+        0.05,
+        2.8
+      ],
+      "triangles": 60,
+      "rgb": [
+        96,
+        48,
+        42
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_OliveGates_EnamelGreen": {
+      "positionStuds": [
+        -0.0008,
+        4.4,
+        11.2188
+      ],
+      "sizeStuds": [
+        13.2377,
+        7.6,
+        12.2104
+      ],
+      "triangles": 120,
+      "rgb": [
+        44,
+        92,
+        58
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_GateTimber_WarmTimber": {
+      "positionStuds": [
+        -0.0042,
+        2.6,
+        11.2175
+      ],
+      "sizeStuds": [
+        13.232,
+        0.35,
+        11.8331
+      ],
+      "triangles": 120,
+      "rgb": [
+        148,
+        106,
+        68
+      ],
+      "material": "WoodPlanks",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_GateWindow_FrostedGlass": {
+      "positionStuds": [
+        -0.0143,
+        6.4,
+        11.2158
+      ],
+      "sizeStuds": [
+        12.9657,
+        1.1,
+        10.6496
+      ],
+      "triangles": 120,
+      "rgb": [
+        196,
+        206,
+        210
+      ],
+      "material": "Glass",
+      "transparency": 0.42,
+      "doubleSided": true
+    },
+    "G2_BackWindowFrame_DarkOak": {
+      "positionStuds": [
+        -1.5,
+        7.2,
+        -10.45
+      ],
+      "sizeStuds": [
+        5.2,
+        2.2,
+        0.32
+      ],
+      "triangles": 60,
+      "rgb": [
+        108,
+        76,
+        50
+      ],
+      "material": "WoodPlanks",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_BackWindowGlass_WarmGlass": {
+      "positionStuds": [
+        -1.5,
+        7.2,
+        -10.52
+      ],
+      "sizeStuds": [
+        4.6,
+        1.7,
+        0.12
+      ],
+      "triangles": 60,
+      "rgb": [
+        224,
+        198,
+        156
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": true
+    },
+    "G2_WindowBars_MatteBlack": {
+      "positionStuds": [
+        -1.5,
+        7.2,
+        -10.32
+      ],
+      "sizeStuds": [
+        3.1141,
+        1.9,
+        0.12
+      ],
+      "triangles": 108,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_Workbench_MatteBlack": {
+      "positionStuds": [
+        -1.5,
+        3.2,
+        -7.3396
+      ],
+      "sizeStuds": [
+        8.36,
+        5.2,
+        4.9888
+      ],
+      "triangles": 740,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_Workbench_Rubber": {
+      "positionStuds": [
+        -1.5,
+        2.14,
+        -8.2
+      ],
+      "sizeStuds": [
+        8.3,
+        3.08,
+        3.1
+      ],
+      "triangles": 300,
+      "rgb": [
+        34,
+        36,
+        38
+      ],
+      "material": "Rubber",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_Workbench_DarkOak": {
+      "positionStuds": [
+        0.964,
+        2.08,
+        -8.15
+      ],
+      "sizeStuds": [
+        2.7,
+        2.3,
+        2.788
+      ],
+      "triangles": 60,
+      "rgb": [
+        108,
+        76,
+        50
+      ],
+      "material": "WoodPlanks",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_Workbench_GalvZinc": {
+      "positionStuds": [
+        0.964,
+        2.1,
+        -6.568
+      ],
+      "sizeStuds": [
+        2.2,
+        2.06,
+        0.1
+      ],
+      "triangles": 240,
+      "rgb": [
+        154,
+        162,
+        166
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_Workbench_AlumFrame": {
+      "positionStuds": [
+        0.964,
+        2.18,
+        -6.33
+      ],
+      "sizeStuds": [
+        1.3,
+        1.71,
+        0.12
+      ],
+      "triangles": 240,
+      "rgb": [
+        176,
+        182,
+        188
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_Workbench_WarmTimber": {
+      "positionStuds": [
+        -1.5,
+        4.015,
+        -7.316
+      ],
+      "sizeStuds": [
+        8.8,
+        3.61,
+        5.168
+      ],
+      "triangles": 332,
+      "rgb": [
+        148,
+        106,
+        68
+      ],
+      "material": "WoodPlanks",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_Workbench_GraphiteSteel": {
+      "positionStuds": [
+        -4.4,
+        3.92,
+        -8.7
+      ],
+      "sizeStuds": [
+        1.4,
+        0.64,
+        0.9
+      ],
+      "triangles": 60,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_Workbench_ScreenGlow": {
+      "positionStuds": [
+        -4.4,
+        3.96,
+        -8.22
+      ],
+      "sizeStuds": [
+        0.8,
+        0.36,
+        0.06
+      ],
+      "triangles": 60,
+      "rgb": [
+        74,
+        118,
+        156
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_Workbench_LabBlue": {
+      "positionStuds": [
+        -3.1,
+        3.74,
+        -8.95
+      ],
+      "sizeStuds": [
+        0.75,
+        0.26,
+        0.55
+      ],
+      "triangles": 60,
+      "rgb": [
+        48,
+        94,
+        134
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_Workbench_WarmBulb": {
+      "positionStuds": [
+        -3.5,
+        5.0,
+        -8.25
+      ],
+      "sizeStuds": [
+        1.05,
+        0.08,
+        0.28
+      ],
+      "triangles": 60,
+      "rgb": [
+        224,
+        196,
+        152
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_PCDesk_WarmTimber": {
+      "positionStuds": [
+        10.2,
+        3.25,
+        -1.8
+      ],
+      "sizeStuds": [
+        2.8,
+        0.2,
+        5.6
+      ],
+      "triangles": 60,
+      "rgb": [
+        148,
+        106,
+        68
+      ],
+      "material": "WoodPlanks",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_PCDesk_RustIron": {
+      "positionStuds": [
+        10.2,
+        1.925,
+        -1.8
+      ],
+      "sizeStuds": [
+        2.46,
+        2.65,
+        5.148
+      ],
+      "triangles": 240,
+      "rgb": [
+        98,
+        66,
+        50
+      ],
+      "material": "CorrodedMetal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_PCDesk_GraphiteSteel": {
+      "positionStuds": [
+        10.4,
+        4.07,
+        -3.704
+      ],
+      "sizeStuds": [
+        1.75,
+        1.44,
+        0.92
+      ],
+      "triangles": 60,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_PCDesk_WarmBulb": {
+      "positionStuds": [
+        9.52,
+        4.07,
+        -3.704
+      ],
+      "sizeStuds": [
+        0.06,
+        0.42,
+        0.08
+      ],
+      "triangles": 60,
+      "rgb": [
+        224,
+        196,
+        152
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_PCDesk_MatteBlack": {
+      "positionStuds": [
+        9.2103,
+        2.8682,
+        -1.35
+      ],
+      "sizeStuds": [
+        3.9295,
+        4.4737,
+        2.1
+      ],
+      "triangles": 524,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_PCDesk_ScreenGlow": {
+      "positionStuds": [
+        10.74,
+        4.43,
+        -1.35
+      ],
+      "sizeStuds": [
+        0.05,
+        1.1,
+        1.85
+      ],
+      "triangles": 60,
+      "rgb": [
+        74,
+        118,
+        156
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_PCDesk_DarkFabric": {
+      "positionStuds": [
+        8.072,
+        3.0525,
+        -1.5
+      ],
+      "sizeStuds": [
+        1.55,
+        2.045,
+        1.65
+      ],
+      "triangles": 120,
+      "rgb": [
+        54,
+        58,
+        66
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_ToolChest_EnamelGreen": {
+      "positionStuds": [
+        6.2,
+        2.45,
+        -8.765
+      ],
+      "sizeStuds": [
+        3.6,
+        2.7,
+        2.07
+      ],
+      "triangles": 360,
+      "rgb": [
+        44,
+        92,
+        58
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_ToolChest_Rubber": {
+      "positionStuds": [
+        6.2,
+        2.2678,
+        -8.8
+      ],
+      "sizeStuds": [
+        3.66,
+        3.2645,
+        2.08
+      ],
+      "triangles": 716,
+      "rgb": [
+        34,
+        36,
+        38
+      ],
+      "material": "Rubber",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_ToolChest_AlumFrame": {
+      "positionStuds": [
+        6.2,
+        2.565,
+        -7.7
+      ],
+      "sizeStuds": [
+        2.75,
+        2.1,
+        0.12
+      ],
+      "triangles": 300,
+      "rgb": [
+        176,
+        182,
+        188
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_RadioShelves_Walnut": {
+      "positionStuds": [
+        -11.6,
+        3.9,
+        1.5
+      ],
+      "sizeStuds": [
+        6.824,
+        6.6,
+        2.136
+      ],
+      "triangles": 240,
+      "rgb": [
+        134,
+        92,
+        58
+      ],
+      "material": "Wood",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_RadioShelves_WarmTimber": {
+      "positionStuds": [
+        -11.6,
+        3.95,
+        1.5
+      ],
+      "sizeStuds": [
+        7.1,
+        5.54,
+        2.2
+      ],
+      "triangles": 240,
+      "rgb": [
+        148,
+        106,
+        68
+      ],
+      "material": "WoodPlanks",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_RadioShelves_Cardboard": {
+      "positionStuds": [
+        -11.6,
+        4.51,
+        1.5
+      ],
+      "sizeStuds": [
+        5.582,
+        6.36,
+        1.65
+      ],
+      "triangles": 480,
+      "rgb": [
+        158,
+        128,
+        88
+      ],
+      "material": "Cardboard",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_RadioShelves_GraphiteSteel": {
+      "positionStuds": [
+        -11.6,
+        4.93,
+        1.5
+      ],
+      "sizeStuds": [
+        5.592,
+        5.5,
+        1.7
+      ],
+      "triangles": 240,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_RadioShelves_OliveTote": {
+      "positionStuds": [
+        -11.6,
+        4.43,
+        1.5
+      ],
+      "sizeStuds": [
+        5.482,
+        6.2,
+        1.6
+      ],
+      "triangles": 240,
+      "rgb": [
+        104,
+        114,
+        84
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_Breaker_Gunmetal": {
+      "positionStuds": [
+        10.5,
+        4.8,
+        -10.35
+      ],
+      "sizeStuds": [
+        1.85,
+        2.6,
+        0.55
+      ],
+      "triangles": 60,
+      "rgb": [
+        82,
+        92,
+        98
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_Breaker_AlumFrame": {
+      "positionStuds": [
+        10.5,
+        4.8,
+        -10.07
+      ],
+      "sizeStuds": [
+        1.55,
+        2.25,
+        0.08
+      ],
+      "triangles": 60,
+      "rgb": [
+        176,
+        182,
+        188
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_Breaker_RedTool": {
+      "positionStuds": [
+        10.019,
+        4.228,
+        -10.0
+      ],
+      "sizeStuds": [
+        0.35,
+        0.35,
+        0.14
+      ],
+      "triangles": 60,
+      "rgb": [
+        166,
+        52,
+        42
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_Breaker_CircuitGreen": {
+      "positionStuds": [
+        10.944,
+        5.372,
+        -10.01
+      ],
+      "sizeStuds": [
+        0.18,
+        0.18,
+        0.1
+      ],
+      "triangles": 60,
+      "rgb": [
+        34,
+        92,
+        62
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_CanopyRim_EnamelGreen": {
+      "positionStuds": [
+        -1.5,
+        6.8,
+        -8.0
+      ],
+      "sizeStuds": [
+        2.9,
+        0.22,
+        2.9
+      ],
+      "triangles": 284,
+      "rgb": [
+        44,
+        92,
+        58
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_CanopyCone_EnamelGreen": {
+      "positionStuds": [
+        -1.5,
+        7.45,
+        -8.0
+      ],
+      "sizeStuds": [
+        2.84,
+        1.15,
+        2.84
+      ],
+      "triangles": 92,
+      "rgb": [
+        44,
+        92,
+        58
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_ChimneyFlue_GalvZinc": {
+      "positionStuds": [
+        -1.5,
+        9.5,
+        -8.0
+      ],
+      "sizeStuds": [
+        0.8272,
+        3.2,
+        0.84
+      ],
+      "triangles": 68,
+      "rgb": [
+        154,
+        162,
+        166
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_ChimneyCollar_MatteBlack": {
+      "positionStuds": [
+        -1.5,
+        11.08,
+        -8.0
+      ],
+      "sizeStuds": [
+        1.103,
+        0.22,
+        1.12
+      ],
+      "triangles": 68,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_PosterBoard_PaperCream": {
+      "positionStuds": [
+        0.0,
+        6.0,
+        -10.48
+      ],
+      "sizeStuds": [
+        21.2,
+        2.4,
+        0.1
+      ],
+      "triangles": 120,
+      "rgb": [
+        222,
+        212,
+        182
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_PosterFrame_DarkOak": {
+      "positionStuds": [
+        0.0,
+        6.0,
+        -10.52
+      ],
+      "sizeStuds": [
+        21.45,
+        2.65,
+        0.08
+      ],
+      "triangles": 120,
+      "rgb": [
+        108,
+        76,
+        50
+      ],
+      "material": "WoodPlanks",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_WoodCrate_WarmTimber": {
+      "positionStuds": [
+        -10.8,
+        1.2,
+        7.8
+      ],
+      "sizeStuds": [
+        2.6494,
+        1.2,
+        2.309
+      ],
+      "triangles": 60,
+      "rgb": [
+        148,
+        106,
+        68
+      ],
+      "material": "WoodPlanks",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_LampCords_MatteBlack": {
+      "positionStuds": [
+        -0.75,
+        10.2,
+        1.0
+      ],
+      "sizeStuds": [
+        10.6141,
+        2.4,
+        7.12
+      ],
+      "triangles": 108,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_EnamelDomes_EnamelGreen": {
+      "positionStuds": [
+        -0.75,
+        8.9,
+        1.0
+      ],
+      "sizeStuds": [
+        12.8,
+        0.65,
+        9.3
+      ],
+      "triangles": 228,
+      "rgb": [
+        44,
+        92,
+        58
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G2_FixtureBulbs_WarmBulb": {
+      "positionStuds": [
+        -0.75,
+        8.65,
+        1.0
+      ],
+      "sizeStuds": [
+        11.124,
+        0.14,
+        7.64
+      ],
+      "triangles": 156,
+      "rgb": [
+        224,
+        196,
+        152
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    }
+  },
+  "shell": {
+    "floorCol": [
+      88,
+      80,
+      72
+    ],
+    "floorMat": "Concrete",
+    "wallCol": [
+      146,
+      76,
+      58
+    ],
+    "wallMat": "Brick",
+    "ceilCol": [
+      96,
+      68,
+      48
+    ],
+    "ceilMat": "WoodPlanks",
+    "roofCol": [
+      72,
+      50,
+      42
+    ],
+    "roofMat": "Slate",
+    "dadoCol": [
+      104,
+      70,
+      46
+    ],
+    "dadoMat": "WoodPlanks",
+    "dadoH": 3.2,
+    "doorW": 13.0,
+    "doorH": 8.0
+  },
+  "lights": [
+    {
+      "type": "Point",
+      "pos": [
+        0.0,
+        8.2,
+        0.0
+      ],
+      "b": 0.44,
+      "r": 24,
+      "col": [
+        255,
+        212,
+        162
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        -6.0,
+        8.5,
+        -2.5
+      ],
+      "b": 1.45,
+      "r": 20,
+      "ang": 108,
+      "col": [
+        255,
+        210,
+        154
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        1.8,
+        8.5,
+        -2.5
+      ],
+      "b": 1.45,
+      "r": 20,
+      "ang": 108,
+      "col": [
+        255,
+        210,
+        154
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        4.5,
+        8.5,
+        4.5
+      ],
+      "b": 1.4,
+      "r": 20,
+      "ang": 108,
+      "col": [
+        255,
+        210,
+        154
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        -1.5,
+        5.6,
+        -7.2
+      ],
+      "b": 1.65,
+      "r": 12,
+      "ang": 95,
+      "col": [
+        255,
+        218,
+        168
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "kind": "Facade",
+      "y": 9.8,
+      "tag": "ТИР 1 · СТАБИЛЬНОСТЬ",
+      "title": "КИРПИЧНЫЙ ГАРАЖ «СТАРОЙ ШКОЛЫ»",
+      "sub": "28×22 · тёплый свет · аренда ×0.5 рост"
+    },
+    {
+      "kind": "Wall",
+      "pos": [
+        -8.8,
+        6.0,
+        -10.41
+      ],
+      "size": [
+        3.5,
+        2.2,
+        0.04
+      ],
+      "face": "Back",
+      "bg": [
+        224,
+        214,
+        184
+      ],
+      "col": [
+        48,
+        36,
+        28
+      ],
+      "title": "СХЕМА БП 12В / 5А",
+      "body": "LM317 + 2N3055\nТрансформатор ТПП-288\nПульсации < 15 мВ"
+    },
+    {
+      "kind": "Wall",
+      "pos": [
+        8.8,
+        6.0,
+        -10.41
+      ],
+      "size": [
+        3.5,
+        2.2,
+        0.04
+      ],
+      "face": "Back",
+      "bg": [
+        224,
+        214,
+        184
+      ],
+      "col": [
+        48,
+        36,
+        28
+      ],
+      "title": "ЦОКОЛЁВКА MOSFET",
+      "body": "Pin 1: GATE\nPin 2: DRAIN\nPin 3: SOURCE · <28 mOhm"
+    }
+  ],
+  "markers": {
+    "SpawnAnchor": [
+      0,
+      0.6,
+      7.5
+    ],
+    "WorkbenchAnchor": [
+      -1.5,
+      0.6,
+      -8.2
+    ],
+    "OrderPCAnchor": [
+      10.2,
+      0.6,
+      -1.8
+    ],
+    "ToolCartAnchor": [
+      6.2,
+      0.6,
+      -8.8
+    ],
+    "BreakerAnchor": [
+      10.5,
+      4.8,
+      -10.0
+    ],
+    "StorageAnchor": [
+      -11.6,
+      0.6,
+      1.5
+    ],
+    "MenuCamPos": [
+      8.8,
+      6.8,
+      8.2
+    ],
+    "MenuCamFocus": [
+      -3.5,
+      3.6,
+      -5.0
+    ]
+  }
+}

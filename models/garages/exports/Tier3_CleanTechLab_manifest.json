@@ -1,0 +1,1839 @@
+{
+  "garageId": "Tier3_CleanTechLab",
+  "metersPerStud": 0.28,
+  "worldCenterXZ": [
+    135.0,
+    -140.0
+  ],
+  "width": 54.0,
+  "height": 15.5,
+  "depth": 40.0,
+  "expectedHeightStuds": 14.7,
+  "minYStuds": 0.4,
+  "orientCheck": {
+    "meshA": "G8_ClimateTower_LabOffWhite",
+    "meshB": "G8_MainBench_LabBlue"
+  },
+  "meshes": {
+    "G8_WallProfiles_AnodizedAlum": {
+      "positionStuds": [
+        0.0,
+        7.75,
+        -0.0
+      ],
+      "sizeStuds": [
+        53.14,
+        14.7,
+        30.24
+      ],
+      "triangles": 600,
+      "rgb": [
+        188,
+        194,
+        200
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_CeilGrid_AnodizedAlum": {
+      "positionStuds": [
+        0.0,
+        14.86,
+        -0.0
+      ],
+      "sizeStuds": [
+        52.8,
+        0.12,
+        38.8
+      ],
+      "triangles": 600,
+      "rgb": [
+        188,
+        194,
+        200
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_ESDBorder_LabBlue": {
+      "positionStuds": [
+        0.0,
+        0.618,
+        -1.0
+      ],
+      "sizeStuds": [
+        36.0,
+        0.025,
+        26.0
+      ],
+      "triangles": 60,
+      "rgb": [
+        48,
+        94,
+        134
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_ESDCleanPad_AnodizedAlum": {
+      "positionStuds": [
+        0.0,
+        0.625,
+        -1.0
+      ],
+      "sizeStuds": [
+        34.4,
+        0.025,
+        24.4
+      ],
+      "triangles": 60,
+      "rgb": [
+        188,
+        194,
+        200
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_AirlockFrames_AnodizedAlum": {
+      "positionStuds": [
+        0.0,
+        5.475,
+        15.42
+      ],
+      "sizeStuds": [
+        17.28,
+        9.75,
+        8.16
+      ],
+      "triangles": 300,
+      "rgb": [
+        188,
+        194,
+        200
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_AirlockGlass_ClearGlass": {
+      "positionStuds": [
+        0.0,
+        5.1,
+        15.32
+      ],
+      "sizeStuds": [
+        17.12,
+        8.4,
+        7.76
+      ],
+      "triangles": 240,
+      "rgb": [
+        176,
+        204,
+        218
+      ],
+      "material": "Glass",
+      "transparency": 0.62,
+      "doubleSided": true
+    },
+    "G8_StickyMat_LabBlue": {
+      "positionStuds": [
+        0.0,
+        0.622,
+        15.5
+      ],
+      "sizeStuds": [
+        6.4,
+        0.03,
+        5.6
+      ],
+      "triangles": 60,
+      "rgb": [
+        48,
+        94,
+        134
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_IslandTop_LabOffWhite": {
+      "positionStuds": [
+        1.0,
+        3.45,
+        -1.0
+      ],
+      "sizeStuds": [
+        11.0,
+        0.24,
+        4.6
+      ],
+      "triangles": 60,
+      "rgb": [
+        218,
+        222,
+        226
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_IslandESDMat_LabBlue": {
+      "positionStuds": [
+        1.0,
+        3.59,
+        -1.0
+      ],
+      "sizeStuds": [
+        8.2,
+        0.04,
+        3.0
+      ],
+      "triangles": 60,
+      "rgb": [
+        48,
+        94,
+        134
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_IslandLegs_AnodizedAlum": {
+      "positionStuds": [
+        1.0,
+        2.0,
+        -1.0
+      ],
+      "sizeStuds": [
+        9.88,
+        2.8,
+        4.08
+      ],
+      "triangles": 240,
+      "rgb": [
+        188,
+        194,
+        200
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_IslandGantry_AnodizedAlum": {
+      "positionStuds": [
+        1.0,
+        5.085,
+        -1.0
+      ],
+      "sizeStuds": [
+        9.6,
+        3.07,
+        0.42
+      ],
+      "triangles": 180,
+      "rgb": [
+        188,
+        194,
+        200
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_IslandGantryLed_NeutralBulb": {
+      "positionStuds": [
+        1.0,
+        6.24,
+        -1.0
+      ],
+      "sizeStuds": [
+        8.6,
+        0.06,
+        0.22
+      ],
+      "triangles": 60,
+      "rgb": [
+        214,
+        222,
+        228
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_MicroscopeBase_LabOffWhite": {
+      "positionStuds": [
+        -1.2,
+        3.7,
+        -1.0
+      ],
+      "sizeStuds": [
+        1.35,
+        0.22,
+        1.55
+      ],
+      "triangles": 60,
+      "rgb": [
+        218,
+        222,
+        226
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_MicroscopeCol_AnodizedAlum": {
+      "positionStuds": [
+        -1.2,
+        4.45,
+        -1.45
+      ],
+      "sizeStuds": [
+        0.273,
+        1.45,
+        0.28
+      ],
+      "triangles": 52,
+      "rgb": [
+        188,
+        194,
+        200
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_MicroscopeHead_MatteBlack": {
+      "positionStuds": [
+        -1.2,
+        4.95,
+        -0.95
+      ],
+      "sizeStuds": [
+        0.65,
+        0.65,
+        0.85
+      ],
+      "triangles": 60,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_ScopeMonitor_GraphiteSteel": {
+      "positionStuds": [
+        3.4,
+        4.05,
+        -1.3
+      ],
+      "sizeStuds": [
+        1.8,
+        0.95,
+        1.15
+      ],
+      "triangles": 60,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_ScopeScreen_ScreenGlow": {
+      "positionStuds": [
+        3.4,
+        4.1,
+        -0.7
+      ],
+      "sizeStuds": [
+        1.35,
+        0.62,
+        0.06
+      ],
+      "triangles": 60,
+      "rgb": [
+        74,
+        118,
+        156
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_LabStools_MatteBlack": {
+      "positionStuds": [
+        1.0,
+        1.45,
+        2.2
+      ],
+      "sizeStuds": [
+        4.66,
+        1.5,
+        0.26
+      ],
+      "triangles": 88,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_LabStoolPads_LabBlue": {
+      "positionStuds": [
+        1.0,
+        2.26,
+        2.2
+      ],
+      "sizeStuds": [
+        5.6999,
+        0.2,
+        1.32
+      ],
+      "triangles": 424,
+      "rgb": [
+        48,
+        94,
+        134
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_MainBench_AnodizedAlum": {
+      "positionStuds": [
+        14.5,
+        3.18,
+        -14.524
+      ],
+      "sizeStuds": [
+        8.56,
+        5.16,
+        3.048
+      ],
+      "triangles": 672,
+      "rgb": [
+        188,
+        194,
+        200
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_MainBench_Rubber": {
+      "positionStuds": [
+        14.5,
+        0.66,
+        -14.5
+      ],
+      "sizeStuds": [
+        8.66,
+        0.12,
+        3.1
+      ],
+      "triangles": 240,
+      "rgb": [
+        34,
+        36,
+        38
+      ],
+      "material": "Rubber",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_MainBench_LabBlue": {
+      "positionStuds": [
+        15.363,
+        2.41,
+        -14.45
+      ],
+      "sizeStuds": [
+        6.126,
+        2.96,
+        2.788
+      ],
+      "triangles": 180,
+      "rgb": [
+        48,
+        94,
+        134
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_MainBench_GalvZinc": {
+      "positionStuds": [
+        17.076,
+        2.1,
+        -12.868
+      ],
+      "sizeStuds": [
+        2.2,
+        2.06,
+        0.1
+      ],
+      "triangles": 240,
+      "rgb": [
+        154,
+        162,
+        166
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_MainBench_AlumFrame": {
+      "positionStuds": [
+        17.076,
+        2.18,
+        -12.63
+      ],
+      "sizeStuds": [
+        1.3,
+        1.71,
+        0.12
+      ],
+      "triangles": 240,
+      "rgb": [
+        176,
+        182,
+        188
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_MainBench_LabOffWhite": {
+      "positionStuds": [
+        14.5,
+        3.52,
+        -14.5
+      ],
+      "sizeStuds": [
+        9.2,
+        0.24,
+        3.4
+      ],
+      "triangles": 60,
+      "rgb": [
+        218,
+        222,
+        226
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_MainBench_GraphiteSteel": {
+      "positionStuds": [
+        11.6,
+        3.94,
+        -15.0
+      ],
+      "sizeStuds": [
+        1.4,
+        0.64,
+        0.9
+      ],
+      "triangles": 60,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_MainBench_ScreenGlow": {
+      "positionStuds": [
+        11.6,
+        3.98,
+        -14.52
+      ],
+      "sizeStuds": [
+        0.8,
+        0.36,
+        0.06
+      ],
+      "triangles": 60,
+      "rgb": [
+        74,
+        118,
+        156
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_MainBench_WarmBulb": {
+      "positionStuds": [
+        12.5,
+        5.02,
+        -14.55
+      ],
+      "sizeStuds": [
+        1.05,
+        0.08,
+        0.28
+      ],
+      "triangles": 60,
+      "rgb": [
+        224,
+        196,
+        152
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_MainBench_NeutralBulb": {
+      "positionStuds": [
+        14.5,
+        5.54,
+        -15.656
+      ],
+      "sizeStuds": [
+        7.36,
+        0.08,
+        0.14
+      ],
+      "triangles": 60,
+      "rgb": [
+        214,
+        222,
+        228
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_MainBench_MatteBlack": {
+      "positionStuds": [
+        14.3,
+        1.4408,
+        -11.712
+      ],
+      "sizeStuds": [
+        1.1335,
+        1.6183,
+        1.1335
+      ],
+      "triangles": 188,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_MainBench_DarkFabric": {
+      "positionStuds": [
+        14.3,
+        2.32,
+        -11.712
+      ],
+      "sizeStuds": [
+        1.3393,
+        0.22,
+        1.36
+      ],
+      "triangles": 212,
+      "rgb": [
+        54,
+        58,
+        66
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_SideBench_AnodizedAlum": {
+      "positionStuds": [
+        22.024,
+        3.18,
+        -0.0
+      ],
+      "sizeStuds": [
+        3.048,
+        5.16,
+        8.56
+      ],
+      "triangles": 672,
+      "rgb": [
+        188,
+        194,
+        200
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_SideBench_Rubber": {
+      "positionStuds": [
+        22.0,
+        0.66,
+        -0.0
+      ],
+      "sizeStuds": [
+        3.1,
+        0.12,
+        8.66
+      ],
+      "triangles": 240,
+      "rgb": [
+        34,
+        36,
+        38
+      ],
+      "material": "Rubber",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_SideBench_LabBlue": {
+      "positionStuds": [
+        21.95,
+        2.41,
+        0.863
+      ],
+      "sizeStuds": [
+        2.788,
+        2.96,
+        6.126
+      ],
+      "triangles": 180,
+      "rgb": [
+        48,
+        94,
+        134
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_SideBench_GalvZinc": {
+      "positionStuds": [
+        20.368,
+        2.1,
+        2.576
+      ],
+      "sizeStuds": [
+        0.1,
+        2.06,
+        2.2
+      ],
+      "triangles": 240,
+      "rgb": [
+        154,
+        162,
+        166
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_SideBench_AlumFrame": {
+      "positionStuds": [
+        20.13,
+        2.18,
+        2.576
+      ],
+      "sizeStuds": [
+        0.12,
+        1.71,
+        1.3
+      ],
+      "triangles": 240,
+      "rgb": [
+        176,
+        182,
+        188
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_SideBench_LabOffWhite": {
+      "positionStuds": [
+        22.0,
+        3.52,
+        -0.0
+      ],
+      "sizeStuds": [
+        3.4,
+        0.24,
+        9.2
+      ],
+      "triangles": 60,
+      "rgb": [
+        218,
+        222,
+        226
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_SideBench_GraphiteSteel": {
+      "positionStuds": [
+        22.5,
+        3.94,
+        -2.9
+      ],
+      "sizeStuds": [
+        0.9,
+        0.64,
+        1.4
+      ],
+      "triangles": 60,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_SideBench_ScreenGlow": {
+      "positionStuds": [
+        22.02,
+        3.98,
+        -2.9
+      ],
+      "sizeStuds": [
+        0.06,
+        0.36,
+        0.8
+      ],
+      "triangles": 60,
+      "rgb": [
+        74,
+        118,
+        156
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_SideBench_WarmBulb": {
+      "positionStuds": [
+        22.05,
+        5.02,
+        -2.0
+      ],
+      "sizeStuds": [
+        0.28,
+        0.08,
+        1.05
+      ],
+      "triangles": 60,
+      "rgb": [
+        224,
+        196,
+        152
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_SideBench_NeutralBulb": {
+      "positionStuds": [
+        23.156,
+        5.54,
+        -0.0
+      ],
+      "sizeStuds": [
+        0.14,
+        0.08,
+        7.36
+      ],
+      "triangles": 60,
+      "rgb": [
+        214,
+        222,
+        228
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_SideBench_MatteBlack": {
+      "positionStuds": [
+        19.212,
+        1.4408,
+        -0.2
+      ],
+      "sizeStuds": [
+        1.1335,
+        1.6183,
+        1.1335
+      ],
+      "triangles": 188,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_SideBench_DarkFabric": {
+      "positionStuds": [
+        19.212,
+        2.32,
+        -0.2
+      ],
+      "sizeStuds": [
+        1.3393,
+        0.22,
+        1.36
+      ],
+      "triangles": 212,
+      "rgb": [
+        54,
+        58,
+        66
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_LabPC_LabOffWhite": {
+      "positionStuds": [
+        -22.0,
+        3.97,
+        4.5
+      ],
+      "sizeStuds": [
+        2.8,
+        1.64,
+        5.6
+      ],
+      "triangles": 120,
+      "rgb": [
+        218,
+        222,
+        226
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_LabPC_AnodizedAlum": {
+      "positionStuds": [
+        -22.0,
+        1.925,
+        4.5
+      ],
+      "sizeStuds": [
+        2.46,
+        2.65,
+        5.148
+      ],
+      "triangles": 240,
+      "rgb": [
+        188,
+        194,
+        200
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_LabPC_ScreenGlow": {
+      "positionStuds": [
+        -21.975,
+        4.46,
+        4.197
+      ],
+      "sizeStuds": [
+        1.37,
+        1.2,
+        4.494
+      ],
+      "triangles": 180,
+      "rgb": [
+        74,
+        118,
+        156
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_LabPC_MatteBlack": {
+      "positionStuds": [
+        -21.0103,
+        2.8857,
+        3.9
+      ],
+      "sizeStuds": [
+        3.9295,
+        4.5087,
+        4.05
+      ],
+      "triangles": 584,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_LabPC_DarkFabric": {
+      "positionStuds": [
+        -19.872,
+        3.0525,
+        4.2
+      ],
+      "sizeStuds": [
+        1.55,
+        2.045,
+        1.65
+      ],
+      "triangles": 120,
+      "rgb": [
+        54,
+        58,
+        66
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_CleanChest_LabBlue": {
+      "positionStuds": [
+        22.5,
+        2.45,
+        -14.465
+      ],
+      "sizeStuds": [
+        3.6,
+        2.7,
+        2.07
+      ],
+      "triangles": 360,
+      "rgb": [
+        48,
+        94,
+        134
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_CleanChest_Rubber": {
+      "positionStuds": [
+        22.5,
+        2.2678,
+        -14.5
+      ],
+      "sizeStuds": [
+        3.66,
+        3.2645,
+        2.08
+      ],
+      "triangles": 716,
+      "rgb": [
+        34,
+        36,
+        38
+      ],
+      "material": "Rubber",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_CleanChest_AlumFrame": {
+      "positionStuds": [
+        22.5,
+        2.565,
+        -13.4
+      ],
+      "sizeStuds": [
+        2.75,
+        2.1,
+        0.12
+      ],
+      "triangles": 300,
+      "rgb": [
+        176,
+        182,
+        188
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_CleanRack_Gunmetal": {
+      "positionStuds": [
+        23.8,
+        4.3,
+        11.5
+      ],
+      "sizeStuds": [
+        6.64,
+        7.4,
+        2.136
+      ],
+      "triangles": 240,
+      "rgb": [
+        82,
+        92,
+        98
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_CleanRack_GalvZinc": {
+      "positionStuds": [
+        23.8,
+        4.35,
+        11.5
+      ],
+      "sizeStuds": [
+        6.9,
+        6.34,
+        2.2
+      ],
+      "triangles": 240,
+      "rgb": [
+        154,
+        162,
+        166
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_CleanRack_BlueTote": {
+      "positionStuds": [
+        23.8,
+        4.87,
+        11.5
+      ],
+      "sizeStuds": [
+        5.42,
+        7.08,
+        1.65
+      ],
+      "triangles": 240,
+      "rgb": [
+        74,
+        118,
+        146
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_CleanRack_GraphiteSteel": {
+      "positionStuds": [
+        23.8,
+        5.33,
+        11.5
+      ],
+      "sizeStuds": [
+        5.48,
+        6.3,
+        1.7
+      ],
+      "triangles": 240,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_CleanRack_OliveTote": {
+      "positionStuds": [
+        23.8,
+        4.83,
+        11.5
+      ],
+      "sizeStuds": [
+        5.37,
+        7.0,
+        1.6
+      ],
+      "triangles": 240,
+      "rgb": [
+        104,
+        114,
+        84
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_CleanRack_Cardboard": {
+      "positionStuds": [
+        23.8,
+        4.91,
+        11.5
+      ],
+      "sizeStuds": [
+        5.47,
+        7.16,
+        1.65
+      ],
+      "triangles": 240,
+      "rgb": [
+        158,
+        128,
+        88
+      ],
+      "material": "Cardboard",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_Breaker_GraphiteSteel": {
+      "positionStuds": [
+        -11.0,
+        4.8,
+        -19.35
+      ],
+      "sizeStuds": [
+        2.8,
+        4.2,
+        0.55
+      ],
+      "triangles": 60,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_Breaker_AlumFrame": {
+      "positionStuds": [
+        -11.0,
+        4.8,
+        -19.07
+      ],
+      "sizeStuds": [
+        2.5,
+        3.85,
+        0.08
+      ],
+      "triangles": 60,
+      "rgb": [
+        176,
+        182,
+        188
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_Breaker_RedTool": {
+      "positionStuds": [
+        -11.728,
+        3.876,
+        -19.0
+      ],
+      "sizeStuds": [
+        0.35,
+        0.35,
+        0.14
+      ],
+      "triangles": 60,
+      "rgb": [
+        166,
+        52,
+        42
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_Breaker_CircuitGreen": {
+      "positionStuds": [
+        -10.328,
+        5.724,
+        -19.01
+      ],
+      "sizeStuds": [
+        0.18,
+        0.18,
+        0.1
+      ],
+      "triangles": 60,
+      "rgb": [
+        34,
+        92,
+        62
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_ServerRacks_MatteBlack": {
+      "positionStuds": [
+        -24.2,
+        4.3,
+        -8.5
+      ],
+      "sizeStuds": [
+        3.4,
+        7.4,
+        11.4
+      ],
+      "triangles": 180,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_RackDoors_ClearGlass": {
+      "positionStuds": [
+        -22.46,
+        4.3,
+        -8.5
+      ],
+      "sizeStuds": [
+        0.08,
+        6.6,
+        10.8
+      ],
+      "triangles": 180,
+      "rgb": [
+        176,
+        204,
+        218
+      ],
+      "material": "Glass",
+      "transparency": 0.62,
+      "doubleSided": true
+    },
+    "G8_RackLeds_CircuitGreen": {
+      "positionStuds": [
+        -22.55,
+        4.3,
+        -9.3
+      ],
+      "sizeStuds": [
+        0.08,
+        4.34,
+        8.45
+      ],
+      "triangles": 720,
+      "rgb": [
+        34,
+        92,
+        62
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_RackLeds_ScreenGlow": {
+      "positionStuds": [
+        -22.55,
+        4.3,
+        -7.9
+      ],
+      "sizeStuds": [
+        0.08,
+        4.34,
+        8.65
+      ],
+      "triangles": 720,
+      "rgb": [
+        74,
+        118,
+        156
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_HEPADiffusers_AnodizedAlum": {
+      "positionStuds": [
+        3.0,
+        14.82,
+        -5.0
+      ],
+      "sizeStuds": [
+        30.4,
+        0.25,
+        12.22
+      ],
+      "triangles": 360,
+      "rgb": [
+        188,
+        194,
+        200
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_HEPADiffusers_GalvZinc": {
+      "positionStuds": [
+        3.0,
+        14.82,
+        -5.0
+      ],
+      "sizeStuds": [
+        30.1,
+        0.2362,
+        12.2773
+      ],
+      "triangles": 2160,
+      "rgb": [
+        154,
+        162,
+        166
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_ClimateTower_LabOffWhite": {
+      "positionStuds": [
+        -18.5,
+        4.4,
+        -17.2
+      ],
+      "sizeStuds": [
+        4.6,
+        7.6,
+        3.4
+      ],
+      "triangles": 60,
+      "rgb": [
+        218,
+        222,
+        226
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_ClimateTrim_AnodizedAlum": {
+      "positionStuds": [
+        -18.5,
+        4.4,
+        -15.46
+      ],
+      "sizeStuds": [
+        4.1,
+        6.8,
+        0.1
+      ],
+      "triangles": 60,
+      "rgb": [
+        188,
+        194,
+        200
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_ClimateScreen_ScreenGlow": {
+      "positionStuds": [
+        -18.5,
+        5.6,
+        -15.38
+      ],
+      "sizeStuds": [
+        1.8,
+        1.1,
+        0.08
+      ],
+      "triangles": 60,
+      "rgb": [
+        74,
+        118,
+        156
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_ClimateRiser_AnodizedAlum": {
+      "positionStuds": [
+        -18.5,
+        11.4,
+        -17.2
+      ],
+      "sizeStuds": [
+        2.8,
+        6.8,
+        2.0
+      ],
+      "triangles": 60,
+      "rgb": [
+        188,
+        194,
+        200
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_TrofferFrames_AnodizedAlum": {
+      "positionStuds": [
+        0.0,
+        14.84,
+        -3.0
+      ],
+      "sizeStuds": [
+        32.8,
+        0.18,
+        16.2
+      ],
+      "triangles": 360,
+      "rgb": [
+        188,
+        194,
+        200
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G8_TrofferBulbs_NeutralBulb": {
+      "positionStuds": [
+        0.0,
+        14.74,
+        -3.0
+      ],
+      "sizeStuds": [
+        32.3,
+        0.05,
+        15.85
+      ],
+      "triangles": 360,
+      "rgb": [
+        214,
+        222,
+        228
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    }
+  },
+  "shell": {
+    "floorCol": [
+      138,
+      148,
+      158
+    ],
+    "floorMat": "SmoothPlastic",
+    "wallCol": [
+      186,
+      192,
+      198
+    ],
+    "wallMat": "SmoothPlastic",
+    "ceilCol": [
+      176,
+      182,
+      188
+    ],
+    "ceilMat": "SmoothPlastic",
+    "roofCol": [
+      64,
+      70,
+      78
+    ],
+    "roofMat": "Metal",
+    "dadoCol": [
+      64,
+      104,
+      138
+    ],
+    "dadoMat": "SmoothPlastic",
+    "dadoH": 3.2,
+    "doorW": 16.0,
+    "doorH": 9.0
+  },
+  "lights": [
+    {
+      "type": "Point",
+      "pos": [
+        -10.0,
+        11.2,
+        -3.0
+      ],
+      "b": 0.28,
+      "r": 32,
+      "col": [
+        230,
+        238,
+        248
+      ]
+    },
+    {
+      "type": "Point",
+      "pos": [
+        10.0,
+        11.2,
+        -3.0
+      ],
+      "b": 0.28,
+      "r": 32,
+      "col": [
+        230,
+        238,
+        248
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        -14.0,
+        13.8,
+        -10.0
+      ],
+      "b": 1.05,
+      "r": 26,
+      "ang": 104,
+      "col": [
+        234,
+        242,
+        250
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        0.0,
+        13.8,
+        -10.0
+      ],
+      "b": 1.05,
+      "r": 26,
+      "ang": 104,
+      "col": [
+        234,
+        242,
+        250
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        14.0,
+        13.8,
+        -10.0
+      ],
+      "b": 1.05,
+      "r": 26,
+      "ang": 104,
+      "col": [
+        234,
+        242,
+        250
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        -14.0,
+        13.8,
+        4.0
+      ],
+      "b": 1.05,
+      "r": 26,
+      "ang": 104,
+      "col": [
+        234,
+        242,
+        250
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        0.0,
+        13.8,
+        4.0
+      ],
+      "b": 1.05,
+      "r": 26,
+      "ang": 104,
+      "col": [
+        234,
+        242,
+        250
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        14.0,
+        13.8,
+        4.0
+      ],
+      "b": 1.05,
+      "r": 26,
+      "ang": 104,
+      "col": [
+        234,
+        242,
+        250
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        1.0,
+        8.8,
+        -1.0
+      ],
+      "b": 1.15,
+      "r": 14,
+      "ang": 96,
+      "col": [
+        240,
+        246,
+        252
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "kind": "Facade",
+      "y": 12.4,
+      "tag": "ТИР 3 · R&D КЛАСС 7",
+      "title": "ЧИСТАЯ ТЕХНОЛАБОРАТОРИЯ",
+      "sub": "54×40 · ESD + климат · 0% брак пыли"
+    },
+    {
+      "kind": "Wall",
+      "pos": [
+        0.0,
+        9.6,
+        11.32
+      ],
+      "size": [
+        6.8,
+        1.3,
+        0.08
+      ],
+      "face": "Back",
+      "bg": [
+        34,
+        62,
+        92
+      ],
+      "col": [
+        228,
+        240,
+        250
+      ],
+      "title": "ISO CLASS 7 · ESD CLEANROOM",
+      "body": "ШЛЮЗ · КОНТРОЛЬ ПЫЛИ И СТАТИКИ"
+    },
+    {
+      "kind": "Wall",
+      "pos": [
+        -18.5,
+        8.8,
+        -19.45
+      ],
+      "size": [
+        4.4,
+        1.5,
+        0.08
+      ],
+      "face": "Back",
+      "bg": [
+        220,
+        228,
+        236
+      ],
+      "col": [
+        34,
+        62,
+        92
+      ],
+      "title": "КЛИМАТ-КОНТРОЛЬ",
+      "body": "22.0°C · 45% RH · HEPA H14 OK"
+    }
+  ],
+  "markers": {
+    "SpawnAnchor": [
+      0.0,
+      0.6,
+      15.5
+    ],
+    "WorkbenchAnchor": [
+      14.5,
+      0.6,
+      -14.5
+    ],
+    "SecondBenchAnchor": [
+      22.0,
+      0.6,
+      0.0
+    ],
+    "OrderPCAnchor": [
+      -22.0,
+      0.6,
+      4.5
+    ],
+    "ToolCartAnchor": [
+      22.5,
+      0.6,
+      -14.5
+    ],
+    "BreakerAnchor": [
+      -11.0,
+      4.8,
+      -19.0
+    ],
+    "StorageAnchor": [
+      23.8,
+      0.6,
+      11.5
+    ],
+    "MenuCamPos": [
+      16.0,
+      8.5,
+      10.0
+    ],
+    "MenuCamFocus": [
+      -4.0,
+      3.8,
+      -6.0
+    ]
+  }
+}

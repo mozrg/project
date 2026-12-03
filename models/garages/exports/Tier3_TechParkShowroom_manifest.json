@@ -1,0 +1,1756 @@
+{
+  "garageId": "Tier3_TechParkShowroom",
+  "metersPerStud": 0.28,
+  "worldCenterXZ": [
+    200.0,
+    -140.0
+  ],
+  "width": 54.0,
+  "height": 16.5,
+  "depth": 40.0,
+  "expectedHeightStuds": 14.575,
+  "minYStuds": 0.5,
+  "orientCheck": {
+    "meshA": "G9_RecepCounter_Walnut",
+    "meshB": "G9_StudioBenchR_Brass"
+  },
+  "meshes": {
+    "G9_StorefrontMullions_MatteBlack": {
+      "positionStuds": [
+        0.0,
+        5.6,
+        19.65
+      ],
+      "sizeStuds": [
+        54.0,
+        10.0,
+        0.28
+      ],
+      "triangles": 120,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StorefrontGlass_ClearGlass": {
+      "positionStuds": [
+        0.0,
+        5.6,
+        19.65
+      ],
+      "sizeStuds": [
+        52.6,
+        9.2,
+        0.1
+      ],
+      "triangles": 120,
+      "rgb": [
+        176,
+        204,
+        218
+      ],
+      "material": "Glass",
+      "transparency": 0.62,
+      "doubleSided": true
+    },
+    "G9_StorefrontMullions_Brass": {
+      "positionStuds": [
+        0.0,
+        5.6,
+        19.68
+      ],
+      "sizeStuds": [
+        48.28,
+        10.2,
+        0.34
+      ],
+      "triangles": 480,
+      "rgb": [
+        184,
+        154,
+        92
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_WalnutFloor_Walnut": {
+      "positionStuds": [
+        0.0,
+        0.625,
+        10.5
+      ],
+      "sizeStuds": [
+        51.0,
+        0.05,
+        16.0
+      ],
+      "triangles": 60,
+      "rgb": [
+        134,
+        92,
+        58
+      ],
+      "material": "Wood",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_WallSlats_Walnut": {
+      "positionStuds": [
+        -16.88,
+        6.2,
+        5.65
+      ],
+      "sizeStuds": [
+        12.52,
+        10.8,
+        0.2
+      ],
+      "triangles": 1080,
+      "rgb": [
+        134,
+        92,
+        58
+      ],
+      "material": "Wood",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_DividerFrame_MatteBlack": {
+      "positionStuds": [
+        0.0,
+        7.2,
+        -0.5
+      ],
+      "sizeStuds": [
+        53.0,
+        13.2,
+        0.32
+      ],
+      "triangles": 180,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_DividerGlass_ClearGlass": {
+      "positionStuds": [
+        0.0,
+        6.8,
+        -0.5
+      ],
+      "sizeStuds": [
+        51.8,
+        11.8,
+        0.12
+      ],
+      "triangles": 120,
+      "rgb": [
+        176,
+        204,
+        218
+      ],
+      "material": "Glass",
+      "transparency": 0.62,
+      "doubleSided": true
+    },
+    "G9_DividerBrass_Brass": {
+      "positionStuds": [
+        0.0,
+        0.85,
+        -0.5
+      ],
+      "sizeStuds": [
+        53.0,
+        0.5,
+        0.32
+      ],
+      "triangles": 120,
+      "rgb": [
+        184,
+        154,
+        92
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_RecepCounter_Walnut": {
+      "positionStuds": [
+        -16.5,
+        2.2,
+        9.5
+      ],
+      "sizeStuds": [
+        8.2,
+        3.2,
+        2.1
+      ],
+      "triangles": 60,
+      "rgb": [
+        134,
+        92,
+        58
+      ],
+      "material": "Wood",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_RecepTop_MatteBlack": {
+      "positionStuds": [
+        -16.5,
+        3.9,
+        9.5
+      ],
+      "sizeStuds": [
+        8.6,
+        0.2,
+        2.5
+      ],
+      "triangles": 60,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_RecepBrass_Brass": {
+      "positionStuds": [
+        -16.5,
+        0.82,
+        9.5
+      ],
+      "sizeStuds": [
+        8.4,
+        0.44,
+        2.3
+      ],
+      "triangles": 60,
+      "rgb": [
+        184,
+        154,
+        92
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_RecepBackdrop_MatteBlack": {
+      "positionStuds": [
+        -16.5,
+        6.2,
+        5.95
+      ],
+      "sizeStuds": [
+        7.6,
+        2.6,
+        0.18
+      ],
+      "triangles": 60,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_LoungeRug_BurgundyRug": {
+      "positionStuds": [
+        16.5,
+        0.66,
+        11.2
+      ],
+      "sizeStuds": [
+        10.8,
+        0.04,
+        8.6
+      ],
+      "triangles": 60,
+      "rgb": [
+        96,
+        48,
+        42
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_LoungeSofa_DarkFabric": {
+      "positionStuds": [
+        17.4,
+        1.98,
+        11.825
+      ],
+      "sizeStuds": [
+        8.2,
+        2.68,
+        7.25
+      ],
+      "triangles": 180,
+      "rgb": [
+        54,
+        58,
+        66
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_CoffeeTable_Walnut": {
+      "positionStuds": [
+        15.8,
+        1.75,
+        10.2
+      ],
+      "sizeStuds": [
+        4.2,
+        0.18,
+        2.4
+      ],
+      "triangles": 60,
+      "rgb": [
+        134,
+        92,
+        58
+      ],
+      "material": "Wood",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_CoffeeLegs_Brass": {
+      "positionStuds": [
+        15.8,
+        1.18,
+        10.2
+      ],
+      "sizeStuds": [
+        3.36,
+        1.08,
+        1.76
+      ],
+      "triangles": 240,
+      "rgb": [
+        184,
+        154,
+        92
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_Planters_MatteBlack": {
+      "positionStuds": [
+        16.9,
+        1.65,
+        15.2
+      ],
+      "sizeStuds": [
+        13.1,
+        2.0,
+        1.7
+      ],
+      "triangles": 120,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_Foliage_Foliage": {
+      "positionStuds": [
+        16.9,
+        3.45,
+        15.2
+      ],
+      "sizeStuds": [
+        13.7,
+        2.3,
+        2.3
+      ],
+      "triangles": 336,
+      "rgb": [
+        62,
+        104,
+        58
+      ],
+      "material": "Grass",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_VitrinePlinth_MatteBlack": {
+      "positionStuds": [
+        0.0,
+        2.2,
+        6.6
+      ],
+      "sizeStuds": [
+        19.4,
+        3.2,
+        5.2
+      ],
+      "triangles": 240,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_VitrineCollar_Brass": {
+      "positionStuds": [
+        0.0,
+        3.86,
+        6.6
+      ],
+      "sizeStuds": [
+        19.56,
+        0.14,
+        5.36
+      ],
+      "triangles": 240,
+      "rgb": [
+        184,
+        154,
+        92
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_VitrineCap_Brass": {
+      "positionStuds": [
+        0.0,
+        6.5,
+        6.6
+      ],
+      "sizeStuds": [
+        19.56,
+        0.16,
+        5.36
+      ],
+      "triangles": 240,
+      "rgb": [
+        184,
+        154,
+        92
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_VitrinePosts_Brass": {
+      "positionStuds": [
+        0.0,
+        5.18,
+        6.6
+      ],
+      "sizeStuds": [
+        19.41,
+        2.55,
+        5.21
+      ],
+      "triangles": 960,
+      "rgb": [
+        184,
+        154,
+        92
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_VitrineGlass_ClearGlass": {
+      "positionStuds": [
+        0.0,
+        5.18,
+        6.6
+      ],
+      "sizeStuds": [
+        19.34,
+        2.5,
+        5.14
+      ],
+      "triangles": 960,
+      "rgb": [
+        176,
+        204,
+        218
+      ],
+      "material": "Glass",
+      "transparency": 0.62,
+      "doubleSided": true
+    },
+    "G9_StudioBenchL_Brass": {
+      "positionStuds": [
+        -11.0,
+        3.195,
+        -11.3025
+      ],
+      "sizeStuds": [
+        8.74,
+        5.19,
+        3.575
+      ],
+      "triangles": 1152,
+      "rgb": [
+        184,
+        154,
+        92
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioBenchL_Rubber": {
+      "positionStuds": [
+        -11.0,
+        0.66,
+        -11.5
+      ],
+      "sizeStuds": [
+        8.84,
+        0.12,
+        3.18
+      ],
+      "triangles": 240,
+      "rgb": [
+        34,
+        36,
+        38
+      ],
+      "material": "Rubber",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioBenchL_Walnut": {
+      "positionStuds": [
+        -8.368,
+        2.08,
+        -11.45
+      ],
+      "sizeStuds": [
+        2.7,
+        2.3,
+        2.87
+      ],
+      "triangles": 60,
+      "rgb": [
+        134,
+        92,
+        58
+      ],
+      "material": "Wood",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioBenchL_GraphiteSteel": {
+      "positionStuds": [
+        -11.0,
+        3.86,
+        -11.5
+      ],
+      "sizeStuds": [
+        9.4,
+        0.86,
+        3.5
+      ],
+      "triangles": 120,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioBenchL_LabBlue": {
+      "positionStuds": [
+        -11.0,
+        3.79,
+        -11.4125
+      ],
+      "sizeStuds": [
+        4.4,
+        0.26,
+        2.225
+      ],
+      "triangles": 120,
+      "rgb": [
+        48,
+        94,
+        134
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioBenchL_ScreenGlow": {
+      "positionStuds": [
+        -13.9,
+        4.01,
+        -11.52
+      ],
+      "sizeStuds": [
+        0.8,
+        0.36,
+        0.06
+      ],
+      "triangles": 60,
+      "rgb": [
+        74,
+        118,
+        156
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioBenchL_WarmBulb": {
+      "positionStuds": [
+        -13.0,
+        5.05,
+        -11.55
+      ],
+      "sizeStuds": [
+        1.05,
+        0.08,
+        0.28
+      ],
+      "triangles": 60,
+      "rgb": [
+        224,
+        196,
+        152
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioBenchL_NeutralBulb": {
+      "positionStuds": [
+        -11.0,
+        5.57,
+        -12.69
+      ],
+      "sizeStuds": [
+        7.52,
+        0.08,
+        0.14
+      ],
+      "triangles": 60,
+      "rgb": [
+        214,
+        222,
+        228
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioBenchL_MatteBlack": {
+      "positionStuds": [
+        -11.2,
+        1.4408,
+        -8.63
+      ],
+      "sizeStuds": [
+        1.1335,
+        1.6183,
+        1.1335
+      ],
+      "triangles": 188,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioBenchL_DarkFabric": {
+      "positionStuds": [
+        -11.2,
+        2.32,
+        -8.63
+      ],
+      "sizeStuds": [
+        1.3393,
+        0.22,
+        1.36
+      ],
+      "triangles": 212,
+      "rgb": [
+        54,
+        58,
+        66
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioBenchR_Brass": {
+      "positionStuds": [
+        11.0,
+        3.195,
+        -11.3025
+      ],
+      "sizeStuds": [
+        8.74,
+        5.19,
+        3.575
+      ],
+      "triangles": 1152,
+      "rgb": [
+        184,
+        154,
+        92
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioBenchR_Rubber": {
+      "positionStuds": [
+        11.0,
+        0.66,
+        -11.5
+      ],
+      "sizeStuds": [
+        8.84,
+        0.12,
+        3.18
+      ],
+      "triangles": 240,
+      "rgb": [
+        34,
+        36,
+        38
+      ],
+      "material": "Rubber",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioBenchR_Walnut": {
+      "positionStuds": [
+        13.632,
+        2.08,
+        -11.45
+      ],
+      "sizeStuds": [
+        2.7,
+        2.3,
+        2.87
+      ],
+      "triangles": 60,
+      "rgb": [
+        134,
+        92,
+        58
+      ],
+      "material": "Wood",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioBenchR_GraphiteSteel": {
+      "positionStuds": [
+        11.0,
+        3.86,
+        -11.5
+      ],
+      "sizeStuds": [
+        9.4,
+        0.86,
+        3.5
+      ],
+      "triangles": 120,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioBenchR_LabBlue": {
+      "positionStuds": [
+        11.0,
+        3.79,
+        -11.4125
+      ],
+      "sizeStuds": [
+        4.4,
+        0.26,
+        2.225
+      ],
+      "triangles": 120,
+      "rgb": [
+        48,
+        94,
+        134
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioBenchR_ScreenGlow": {
+      "positionStuds": [
+        8.1,
+        4.01,
+        -11.52
+      ],
+      "sizeStuds": [
+        0.8,
+        0.36,
+        0.06
+      ],
+      "triangles": 60,
+      "rgb": [
+        74,
+        118,
+        156
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioBenchR_WarmBulb": {
+      "positionStuds": [
+        9.0,
+        5.05,
+        -11.55
+      ],
+      "sizeStuds": [
+        1.05,
+        0.08,
+        0.28
+      ],
+      "triangles": 60,
+      "rgb": [
+        224,
+        196,
+        152
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioBenchR_NeutralBulb": {
+      "positionStuds": [
+        11.0,
+        5.57,
+        -12.69
+      ],
+      "sizeStuds": [
+        7.52,
+        0.08,
+        0.14
+      ],
+      "triangles": 60,
+      "rgb": [
+        214,
+        222,
+        228
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioBenchR_MatteBlack": {
+      "positionStuds": [
+        10.8,
+        1.4408,
+        -8.63
+      ],
+      "sizeStuds": [
+        1.1335,
+        1.6183,
+        1.1335
+      ],
+      "triangles": 188,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioBenchR_DarkFabric": {
+      "positionStuds": [
+        10.8,
+        2.32,
+        -8.63
+      ],
+      "sizeStuds": [
+        1.3393,
+        0.22,
+        1.36
+      ],
+      "triangles": 212,
+      "rgb": [
+        54,
+        58,
+        66
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_ExecPC_Walnut": {
+      "positionStuds": [
+        -21.5,
+        3.25,
+        -8.0
+      ],
+      "sizeStuds": [
+        2.8,
+        0.2,
+        5.6
+      ],
+      "triangles": 60,
+      "rgb": [
+        134,
+        92,
+        58
+      ],
+      "material": "Wood",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_ExecPC_Brass": {
+      "positionStuds": [
+        -21.5,
+        1.925,
+        -8.0
+      ],
+      "sizeStuds": [
+        2.46,
+        2.65,
+        5.148
+      ],
+      "triangles": 240,
+      "rgb": [
+        184,
+        154,
+        92
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_ExecPC_GraphiteSteel": {
+      "positionStuds": [
+        -21.7,
+        4.07,
+        -6.096
+      ],
+      "sizeStuds": [
+        1.75,
+        1.44,
+        0.92
+      ],
+      "triangles": 60,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_ExecPC_ScreenGlow": {
+      "positionStuds": [
+        -21.475,
+        4.46,
+        -8.303
+      ],
+      "sizeStuds": [
+        1.37,
+        1.2,
+        4.494
+      ],
+      "triangles": 180,
+      "rgb": [
+        74,
+        118,
+        156
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_ExecPC_MatteBlack": {
+      "positionStuds": [
+        -20.5103,
+        2.8857,
+        -8.6
+      ],
+      "sizeStuds": [
+        3.9295,
+        4.5087,
+        4.05
+      ],
+      "triangles": 584,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_ExecPC_DarkFabric": {
+      "positionStuds": [
+        -19.372,
+        3.0525,
+        -8.3
+      ],
+      "sizeStuds": [
+        1.55,
+        2.045,
+        1.65
+      ],
+      "triangles": 120,
+      "rgb": [
+        54,
+        58,
+        66
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioChestL_MatteBlack": {
+      "positionStuds": [
+        -1.5,
+        2.45,
+        -14.465
+      ],
+      "sizeStuds": [
+        3.6,
+        2.7,
+        2.07
+      ],
+      "triangles": 360,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioChestL_Rubber": {
+      "positionStuds": [
+        -1.5,
+        2.2678,
+        -14.5
+      ],
+      "sizeStuds": [
+        3.66,
+        3.2645,
+        2.08
+      ],
+      "triangles": 716,
+      "rgb": [
+        34,
+        36,
+        38
+      ],
+      "material": "Rubber",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioChestL_AlumFrame": {
+      "positionStuds": [
+        -1.5,
+        2.565,
+        -13.4
+      ],
+      "sizeStuds": [
+        2.75,
+        2.1,
+        0.12
+      ],
+      "triangles": 300,
+      "rgb": [
+        176,
+        182,
+        188
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioChestR_MatteBlack": {
+      "positionStuds": [
+        20.5,
+        2.45,
+        -14.465
+      ],
+      "sizeStuds": [
+        3.6,
+        2.7,
+        2.07
+      ],
+      "triangles": 360,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioChestR_Rubber": {
+      "positionStuds": [
+        20.5,
+        2.2678,
+        -14.5
+      ],
+      "sizeStuds": [
+        3.66,
+        3.2645,
+        2.08
+      ],
+      "triangles": 716,
+      "rgb": [
+        34,
+        36,
+        38
+      ],
+      "material": "Rubber",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioChestR_AlumFrame": {
+      "positionStuds": [
+        20.5,
+        2.565,
+        -13.4
+      ],
+      "sizeStuds": [
+        2.75,
+        2.1,
+        0.12
+      ],
+      "triangles": 300,
+      "rgb": [
+        176,
+        182,
+        188
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioRack_Walnut": {
+      "positionStuds": [
+        24.0,
+        4.2,
+        -7.5
+      ],
+      "sizeStuds": [
+        6.824,
+        7.2,
+        2.136
+      ],
+      "triangles": 240,
+      "rgb": [
+        134,
+        92,
+        58
+      ],
+      "material": "Wood",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioRack_WarmTimber": {
+      "positionStuds": [
+        24.0,
+        4.25,
+        -7.5
+      ],
+      "sizeStuds": [
+        7.1,
+        6.14,
+        2.2
+      ],
+      "triangles": 240,
+      "rgb": [
+        148,
+        106,
+        68
+      ],
+      "material": "WoodPlanks",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioRack_Cardboard": {
+      "positionStuds": [
+        24.0,
+        4.81,
+        -7.5
+      ],
+      "sizeStuds": [
+        5.582,
+        6.96,
+        1.65
+      ],
+      "triangles": 480,
+      "rgb": [
+        158,
+        128,
+        88
+      ],
+      "material": "Cardboard",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioRack_GraphiteSteel": {
+      "positionStuds": [
+        24.0,
+        5.23,
+        -7.5
+      ],
+      "sizeStuds": [
+        5.592,
+        6.1,
+        1.7
+      ],
+      "triangles": 240,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_StudioRack_OliveTote": {
+      "positionStuds": [
+        24.0,
+        4.73,
+        -7.5
+      ],
+      "sizeStuds": [
+        5.482,
+        6.8,
+        1.6
+      ],
+      "triangles": 240,
+      "rgb": [
+        104,
+        114,
+        84
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_Breaker_GraphiteSteel": {
+      "positionStuds": [
+        -1.5,
+        4.8,
+        -19.35
+      ],
+      "sizeStuds": [
+        2.8,
+        4.2,
+        0.55
+      ],
+      "triangles": 60,
+      "rgb": [
+        56,
+        60,
+        66
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_Breaker_AlumFrame": {
+      "positionStuds": [
+        -1.5,
+        4.8,
+        -19.07
+      ],
+      "sizeStuds": [
+        2.5,
+        3.85,
+        0.08
+      ],
+      "triangles": 60,
+      "rgb": [
+        176,
+        182,
+        188
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_Breaker_RedTool": {
+      "positionStuds": [
+        -2.228,
+        3.876,
+        -19.0
+      ],
+      "sizeStuds": [
+        0.35,
+        0.35,
+        0.14
+      ],
+      "triangles": 60,
+      "rgb": [
+        166,
+        52,
+        42
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_Breaker_CircuitGreen": {
+      "positionStuds": [
+        -0.828,
+        5.724,
+        -19.01
+      ],
+      "sizeStuds": [
+        0.18,
+        0.18,
+        0.1
+      ],
+      "triangles": 60,
+      "rgb": [
+        34,
+        92,
+        62
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_AcousticBaffles_Walnut": {
+      "positionStuds": [
+        0.0,
+        14.2,
+        -0.0
+      ],
+      "sizeStuds": [
+        51.0,
+        1.35,
+        30.24
+      ],
+      "triangles": 660,
+      "rgb": [
+        134,
+        92,
+        58
+      ],
+      "material": "Wood",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_SlotDiffusers_MatteBlack": {
+      "positionStuds": [
+        0.0,
+        14.9,
+        -1.0
+      ],
+      "sizeStuds": [
+        28.85,
+        0.35,
+        34.0
+      ],
+      "triangles": 180,
+      "rgb": [
+        34,
+        36,
+        40
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_SlotTrim_Brass": {
+      "positionStuds": [
+        0.0,
+        14.7,
+        -1.0
+      ],
+      "sizeStuds": [
+        28.95,
+        0.08,
+        34.0
+      ],
+      "triangles": 180,
+      "rgb": [
+        184,
+        154,
+        92
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G9_CoveBulbs_WarmBulb": {
+      "positionStuds": [
+        0.0,
+        14.75,
+        -1.0
+      ],
+      "sizeStuds": [
+        33.5,
+        0.06,
+        18.45
+      ],
+      "triangles": 240,
+      "rgb": [
+        224,
+        196,
+        152
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    }
+  },
+  "shell": {
+    "floorCol": [
+      78,
+      74,
+      70
+    ],
+    "floorMat": "Concrete",
+    "wallCol": [
+      196,
+      192,
+      186
+    ],
+    "wallMat": "SmoothPlastic",
+    "ceilCol": [
+      52,
+      50,
+      48
+    ],
+    "ceilMat": "SmoothPlastic",
+    "roofCol": [
+      44,
+      44,
+      48
+    ],
+    "roofMat": "Metal",
+    "dadoCol": [
+      116,
+      82,
+      54
+    ],
+    "dadoMat": "Wood",
+    "dadoH": 3.6,
+    "doorW": 24.0,
+    "doorH": 10.5
+  },
+  "lights": [
+    {
+      "type": "Point",
+      "pos": [
+        0.0,
+        11.5,
+        9.0
+      ],
+      "b": 0.34,
+      "r": 34,
+      "col": [
+        255,
+        228,
+        192
+      ]
+    },
+    {
+      "type": "Point",
+      "pos": [
+        0.0,
+        11.5,
+        -10.0
+      ],
+      "b": 0.34,
+      "r": 34,
+      "col": [
+        255,
+        228,
+        192
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        -14.0,
+        13.4,
+        8.0
+      ],
+      "b": 1.25,
+      "r": 26,
+      "ang": 104,
+      "col": [
+        255,
+        226,
+        188
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        14.0,
+        13.4,
+        8.0
+      ],
+      "b": 1.25,
+      "r": 26,
+      "ang": 104,
+      "col": [
+        255,
+        226,
+        188
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        -11.0,
+        13.4,
+        -10.0
+      ],
+      "b": 1.25,
+      "r": 26,
+      "ang": 104,
+      "col": [
+        255,
+        226,
+        188
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        11.0,
+        13.4,
+        -10.0
+      ],
+      "b": 1.25,
+      "r": 26,
+      "ang": 104,
+      "col": [
+        255,
+        226,
+        188
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        -11.0,
+        6.2,
+        -11.0
+      ],
+      "b": 1.4,
+      "r": 12,
+      "ang": 94,
+      "col": [
+        255,
+        232,
+        200
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        11.0,
+        6.2,
+        -11.0
+      ],
+      "b": 1.4,
+      "r": 12,
+      "ang": 94,
+      "col": [
+        255,
+        232,
+        200
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        -8.5,
+        6.3,
+        8.0
+      ],
+      "b": 1.35,
+      "r": 8,
+      "ang": 75,
+      "col": [
+        255,
+        238,
+        210
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        -3.0,
+        6.3,
+        5.2
+      ],
+      "b": 1.35,
+      "r": 8,
+      "ang": 75,
+      "col": [
+        255,
+        238,
+        210
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        3.0,
+        6.3,
+        5.2
+      ],
+      "b": 1.35,
+      "r": 8,
+      "ang": 75,
+      "col": [
+        255,
+        238,
+        210
+      ]
+    },
+    {
+      "type": "Spot",
+      "pos": [
+        8.5,
+        6.3,
+        8.0
+      ],
+      "b": 1.35,
+      "r": 8,
+      "ang": 75,
+      "col": [
+        255,
+        238,
+        210
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "kind": "Facade",
+      "y": 13.2,
+      "tag": "ТИР 3 · ФЛАГМАН",
+      "title": "ШОУРУМ-СТУДИЯ В ТЕХНОПАРКЕ",
+      "sub": "54×40 · витрины + студия · +20% оплата и престиж"
+    },
+    {
+      "kind": "Wall",
+      "pos": [
+        -16.5,
+        6.2,
+        6.08
+      ],
+      "size": [
+        6.8,
+        2.0,
+        0.08
+      ],
+      "face": "Back",
+      "bg": [
+        26,
+        26,
+        28
+      ],
+      "col": [
+        232,
+        198,
+        124
+      ],
+      "title": "TECH FOUNDRY",
+      "body": "ФЛАГМАНСКАЯ ИНЖЕНЕРНАЯ СТУДИЯ"
+    }
+  ],
+  "markers": {
+    "SpawnAnchor": [
+      0.0,
+      0.6,
+      15.5
+    ],
+    "WorkbenchAnchor": [
+      -11.0,
+      0.6,
+      -11.5
+    ],
+    "SecondBenchAnchor": [
+      11.0,
+      0.6,
+      -11.5
+    ],
+    "OrderPCAnchor": [
+      -21.5,
+      0.6,
+      -8.0
+    ],
+    "ToolCartAnchor": [
+      -1.5,
+      0.6,
+      -14.5
+    ],
+    "BreakerAnchor": [
+      -1.5,
+      4.8,
+      -19.0
+    ],
+    "StorageAnchor": [
+      24.0,
+      0.6,
+      -7.5
+    ],
+    "MenuCamPos": [
+      16.0,
+      8.2,
+      15.0
+    ],
+    "MenuCamFocus": [
+      -4.0,
+      3.8,
+      -6.0
+    ]
+  }
+}

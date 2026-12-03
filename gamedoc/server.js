@@ -11,7 +11,7 @@ const DATA = path.join(ROOT, 'data');
 const PORT = process.env.PORT || 3000;
 const HOST = process.env.HOST || '127.0.0.1';
 const PASSWORD_FILE = path.join(ROOT, '.editor-password');
-const SECTIONS = { stages: 'Этапы разработки', ideas: 'Идеи и механики', logic: 'Логика и системы' };
+const SECTIONS = { implemented: 'Реализовано в игре', stages: 'Этапы разработки', ideas: 'Идеи и механики', logic: 'Логика и системы' };
 const STATIC = {
   '/': 'index.html',
   '/index.html': 'index.html',

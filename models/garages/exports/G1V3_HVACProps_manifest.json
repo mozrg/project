@@ -1,0 +1,592 @@
+{
+  "garageId": "G1V3_HVACProps",
+  "metersPerStud": 0.28,
+  "worldCenterXZ": [
+    70.0,
+    0.0
+  ],
+  "width": 26.0,
+  "height": 12.4,
+  "depth": 22.0,
+  "expectedHeightStuds": 11.2,
+  "minYStuds": 0.6,
+  "orientCheck": "V3 HVAC and Props Pack",
+  "meshes": {
+    "G1H_Vent_Shroud_Gunmetal": {
+      "positionStuds": [
+        12.16,
+        8.0125,
+        7.1
+      ],
+      "sizeStuds": [
+        0.98,
+        2.475,
+        2.25
+      ],
+      "triangles": 120,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Vent_Shroud_SlateCase": {
+      "positionStuds": [
+        12.16,
+        7.9,
+        7.1
+      ],
+      "sizeStuds": [
+        0.6,
+        1.8,
+        1.8
+      ],
+      "triangles": 332,
+      "hasTex": false,
+      "rgb": [
+        58,
+        64,
+        72
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Vent_Rotor_SteelCharcoal": {
+      "positionStuds": [
+        12.0548,
+        7.8705,
+        7.1073
+      ],
+      "sizeStuds": [
+        0.2368,
+        1.4196,
+        1.4415
+      ],
+      "triangles": 336,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Vent_Guard_Gunmetal": {
+      "positionStuds": [
+        11.84,
+        7.9,
+        7.1
+      ],
+      "sizeStuds": [
+        0.03,
+        1.592,
+        1.592
+      ],
+      "triangles": 1016,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Vent_Shroud_SteelCharcoal": {
+      "positionStuds": [
+        12.46,
+        7.05,
+        5.75
+      ],
+      "sizeStuds": [
+        0.24,
+        0.44,
+        0.32
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Vent_LED_LEDGreen": {
+      "positionStuds": [
+        12.33,
+        7.15,
+        5.75
+      ],
+      "sizeStuds": [
+        0.1046,
+        0.11,
+        0.11
+      ],
+      "triangles": 140,
+      "hasTex": false,
+      "rgb": [
+        64,
+        210,
+        108
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Vent_Shroud_AlumTrim": {
+      "positionStuds": [
+        12.16,
+        9.28,
+        7.1
+      ],
+      "sizeStuds": [
+        0.96,
+        0.12,
+        0.96
+      ],
+      "triangles": 284,
+      "hasTex": false,
+      "rgb": [
+        186,
+        192,
+        198
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Vent_Duct_GalvMetal": {
+      "positionStuds": [
+        11.5529,
+        8.9083,
+        3.0017
+      ],
+      "sizeStuds": [
+        2.0457,
+        2.5167,
+        9.0367
+      ],
+      "triangles": 1008,
+      "hasTex": false,
+      "rgb": [
+        164,
+        170,
+        176
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Vent_Duct_Gunmetal": {
+      "positionStuds": [
+        11.5525,
+        9.5176,
+        3.0025
+      ],
+      "sizeStuds": [
+        2.1794,
+        1.4392,
+        9.1694
+      ],
+      "triangles": 1560,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Vent_Hangers_Gunmetal": {
+      "positionStuds": [
+        10.95,
+        10.54,
+        1.45
+      ],
+      "sizeStuds": [
+        1.22,
+        2.52,
+        5.36
+      ],
+      "triangles": 1116,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Vent_Hangers_AlumTrim": {
+      "positionStuds": [
+        10.95,
+        10.775,
+        1.45
+      ],
+      "sizeStuds": [
+        1.0647,
+        2.05,
+        5.168
+      ],
+      "triangles": 216,
+      "hasTex": false,
+      "rgb": [
+        186,
+        192,
+        198
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Vent_Hood_Gunmetal": {
+      "positionStuds": [
+        10.95,
+        7.325,
+        -1.1
+      ],
+      "sizeStuds": [
+        3.04,
+        0.85,
+        3.04
+      ],
+      "triangles": 164,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Vent_Guard_SteelCharcoal": {
+      "positionStuds": [
+        10.95,
+        6.88,
+        -1.1
+      ],
+      "sizeStuds": [
+        2.72,
+        0.06,
+        2.72
+      ],
+      "triangles": 92,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Props_Radiator_CastIron": {
+      "positionStuds": [
+        -12.18,
+        2.0,
+        -4.9
+      ],
+      "sizeStuds": [
+        0.48,
+        1.98,
+        3.3
+      ],
+      "triangles": 1144,
+      "hasTex": false,
+      "rgb": [
+        118,
+        122,
+        118
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Props_Radiator_Gunmetal": {
+      "positionStuds": [
+        -12.312,
+        1.715,
+        -4.9
+      ],
+      "sizeStuds": [
+        0.576,
+        2.23,
+        3.76
+      ],
+      "triangles": 224,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Props_Radiator_SteelCharcoal": {
+      "positionStuds": [
+        -12.18,
+        1.69,
+        -4.9
+      ],
+      "sizeStuds": [
+        0.0951,
+        2.18,
+        3.54
+      ],
+      "triangles": 72,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Props_ExtRed_RedEnamel": {
+      "positionStuds": [
+        -1.5775,
+        3.44,
+        1.89
+      ],
+      "sizeStuds": [
+        20.955,
+        1.58,
+        17.34
+      ],
+      "triangles": 472,
+      "hasTex": false,
+      "rgb": [
+        168,
+        40,
+        34
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Props_ExtBrass_Brass": {
+      "positionStuds": [
+        -1.7,
+        3.5662,
+        3.595
+      ],
+      "sizeStuds": [
+        20.8,
+        1.6676,
+        13.53
+      ],
+      "triangles": 96,
+      "hasTex": false,
+      "rgb": [
+        196,
+        160,
+        72
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Props_ExtTrim_SteelCharcoal": {
+      "positionStuds": [
+        8.6,
+        3.35,
+        10.54
+      ],
+      "sizeStuds": [
+        0.34,
+        1.25,
+        0.12
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Props_ExtTrim_Gunmetal": {
+      "positionStuds": [
+        8.6,
+        3.3,
+        10.26
+      ],
+      "sizeStuds": [
+        0.64,
+        0.08,
+        0.64
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Props_ExtTrim_AlumTrim": {
+      "positionStuds": [
+        10.05,
+        3.1425,
+        6.6425
+      ],
+      "sizeStuds": [
+        2.94,
+        2.495,
+        7.305
+      ],
+      "triangles": 180,
+      "hasTex": false,
+      "rgb": [
+        186,
+        192,
+        198
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Props_ExtHose_RubberDark": {
+      "positionStuds": [
+        8.2763,
+        3.6689,
+        10.18
+      ],
+      "sizeStuds": [
+        0.5126,
+        1.3979,
+        0.32
+      ],
+      "triangles": 236,
+      "hasTex": false,
+      "rgb": [
+        28,
+        30,
+        34
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Props_Bucket_GalvMetal": {
+      "positionStuds": [
+        11.4,
+        1.38,
+        3.7
+      ],
+      "sizeStuds": [
+        1.38,
+        1.56,
+        1.38
+      ],
+      "triangles": 236,
+      "hasTex": false,
+      "rgb": [
+        164,
+        170,
+        176
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Props_BucketInner_RubberDark": {
+      "positionStuds": [
+        11.4,
+        2.08,
+        3.7
+      ],
+      "sizeStuds": [
+        1.18,
+        0.04,
+        1.18
+      ],
+      "triangles": 76,
+      "hasTex": false,
+      "rgb": [
+        28,
+        30,
+        34
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Props_Toolbox_TealHammer": {
+      "positionStuds": [
+        11.45,
+        1.075,
+        7.4
+      ],
+      "sizeStuds": [
+        1.14,
+        0.95,
+        2.08
+      ],
+      "triangles": 238,
+      "hasTex": false,
+      "rgb": [
+        52,
+        84,
+        102
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1H_Props_ToolboxTrim_AlumTrim": {
+      "positionStuds": [
+        11.3022,
+        1.3279,
+        7.4
+      ],
+      "sizeStuds": [
+        0.9244,
+        0.7942,
+        2.128
+      ],
+      "triangles": 264,
+      "hasTex": false,
+      "rgb": [
+        186,
+        192,
+        198
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    }
+  },
+  "shell": {},
+  "lights": {},
+  "signs": {},
+  "markers": {}
+}

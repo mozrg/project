@@ -1,0 +1,1164 @@
+{
+  "garageId": "G1V3_PCBreaker",
+  "metersPerStud": 0.28,
+  "worldCenterXZ": [
+    70.0,
+    0.0
+  ],
+  "width": 26.0,
+  "height": 12.4,
+  "depth": 22.0,
+  "expectedHeightStuds": 6.33,
+  "minYStuds": 0.6,
+  "orientCheck": "V3 PC and Breaker Pack",
+  "meshes": {
+    "G1P_PC_Desk_RubberDark": {
+      "positionStuds": [
+        -7.6,
+        2.165,
+        -9.025
+      ],
+      "sizeStuds": [
+        6.4,
+        3.13,
+        2.75
+      ],
+      "triangles": 360,
+      "hasTex": false,
+      "rgb": [
+        28,
+        30,
+        34
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Desk_SteelCharcoal": {
+      "positionStuds": [
+        -7.6,
+        2.1175,
+        -9.025
+      ],
+      "sizeStuds": [
+        6.35,
+        2.895,
+        2.7
+      ],
+      "triangles": 300,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Desk_Gunmetal": {
+      "positionStuds": [
+        -7.6,
+        2.7975,
+        -9.225
+      ],
+      "sizeStuds": [
+        6.2,
+        1.595,
+        2.23
+      ],
+      "triangles": 180,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_DeskTop_OakPlank": {
+      "positionStuds": [
+        -7.6,
+        3.39,
+        -9.03
+      ],
+      "sizeStuds": [
+        6.6,
+        0.18,
+        2.705
+      ],
+      "triangles": 240,
+      "hasTex": false,
+      "rgb": [
+        146,
+        102,
+        62
+      ],
+      "material": "WoodPlanks",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Pedestal_OliveSteel": {
+      "positionStuds": [
+        -5.2,
+        2.02,
+        -9.05
+      ],
+      "sizeStuds": [
+        1.42,
+        2.4,
+        2.25
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        68,
+        88,
+        60
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Pedestal_SteelCharcoal": {
+      "positionStuds": [
+        -5.2,
+        2.22,
+        -7.9
+      ],
+      "sizeStuds": [
+        1.24,
+        1.8,
+        0.06
+      ],
+      "triangles": 180,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Desk_AlumTrim": {
+      "positionStuds": [
+        -5.2,
+        2.3,
+        -7.84
+      ],
+      "sizeStuds": [
+        0.85,
+        1.33,
+        0.06
+      ],
+      "triangles": 180,
+      "hasTex": false,
+      "rgb": [
+        186,
+        192,
+        198
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Pinboard_OakPlank": {
+      "positionStuds": [
+        -8.2,
+        5.45,
+        -10.56
+      ],
+      "sizeStuds": [
+        3.4,
+        2.15,
+        0.08
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        146,
+        102,
+        62
+      ],
+      "material": "WoodPlanks",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Pinboard_CorkMat": {
+      "positionStuds": [
+        -8.2,
+        5.45,
+        -10.53
+      ],
+      "sizeStuds": [
+        3.18,
+        1.94,
+        0.04
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        158,
+        118,
+        74
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Notes_CreamDial": {
+      "positionStuds": [
+        -8.2927,
+        5.53,
+        -10.5
+      ],
+      "sizeStuds": [
+        2.234,
+        1.26,
+        0.0839
+      ],
+      "triangles": 120,
+      "hasTex": false,
+      "rgb": [
+        214,
+        210,
+        192
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Notes_YellowBin": {
+      "positionStuds": [
+        -6.95,
+        5.75,
+        -10.495
+      ],
+      "sizeStuds": [
+        0.48,
+        0.48,
+        0.018
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        208,
+        164,
+        38
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Desk_RedBin": {
+      "positionStuds": [
+        -8.9,
+        6.08,
+        -10.48
+      ],
+      "sizeStuds": [
+        0.0666,
+        0.07,
+        0.04
+      ],
+      "triangles": 36,
+      "hasTex": false,
+      "rgb": [
+        178,
+        46,
+        46
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Desk_BlueBin": {
+      "positionStuds": [
+        -7.65,
+        5.74,
+        -10.48
+      ],
+      "sizeStuds": [
+        0.0666,
+        0.07,
+        0.04
+      ],
+      "triangles": 36,
+      "hasTex": false,
+      "rgb": [
+        48,
+        106,
+        176
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Desk_GreenBin": {
+      "positionStuds": [
+        -6.95,
+        5.95,
+        -10.48
+      ],
+      "sizeStuds": [
+        0.0666,
+        0.07,
+        0.04
+      ],
+      "triangles": 36,
+      "hasTex": false,
+      "rgb": [
+        52,
+        142,
+        74
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Tower_RubberDark": {
+      "positionStuds": [
+        -5.15,
+        3.51,
+        -9.05
+      ],
+      "sizeStuds": [
+        0.74,
+        0.06,
+        1.42
+      ],
+      "triangles": 176,
+      "hasTex": false,
+      "rgb": [
+        28,
+        30,
+        34
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Tower_SlateCase": {
+      "positionStuds": [
+        -5.15,
+        4.285,
+        -9.05
+      ],
+      "sizeStuds": [
+        0.76,
+        1.49,
+        1.5
+      ],
+      "triangles": 292,
+      "hasTex": false,
+      "rgb": [
+        58,
+        64,
+        72
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Tower_SteelCharcoal": {
+      "positionStuds": [
+        -5.15,
+        4.28,
+        -8.33
+      ],
+      "sizeStuds": [
+        0.76,
+        1.48,
+        0.08
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Tower_Gunmetal": {
+      "positionStuds": [
+        -5.15,
+        4.2625,
+        -8.28
+      ],
+      "sizeStuds": [
+        0.6,
+        1.055,
+        0.04
+      ],
+      "triangles": 360,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Tower_LEDGreen": {
+      "positionStuds": [
+        -5.39,
+        4.9,
+        -8.28
+      ],
+      "sizeStuds": [
+        0.06,
+        0.06,
+        0.03
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        64,
+        210,
+        108
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_TowerGlass_GlassSmoked": {
+      "positionStuds": [
+        -5.5,
+        4.28,
+        -9.05
+      ],
+      "sizeStuds": [
+        0.02,
+        1.24,
+        1.26
+      ],
+      "triangles": 12,
+      "hasTex": false,
+      "rgb": [
+        140,
+        172,
+        196
+      ],
+      "material": "Glass",
+      "transparency": 0.72,
+      "doubleSided": true
+    },
+    "G1P_PC_Internals_SteelCharcoal": {
+      "positionStuds": [
+        -5.13,
+        3.8225,
+        -9.05
+      ],
+      "sizeStuds": [
+        0.62,
+        0.465,
+        1.32
+      ],
+      "triangles": 164,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Internals_PCBGreen": {
+      "positionStuds": [
+        -4.92,
+        4.36,
+        -9.13
+      ],
+      "sizeStuds": [
+        0.04,
+        0.94,
+        0.9
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        28,
+        96,
+        52
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Internals_AlumTrim": {
+      "positionStuds": [
+        -5.055,
+        4.58,
+        -9.1275
+      ],
+      "sizeStuds": [
+        0.27,
+        0.4,
+        0.605
+      ],
+      "triangles": 660,
+      "hasTex": false,
+      "rgb": [
+        186,
+        192,
+        198
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Internals_CopperCoil": {
+      "positionStuds": [
+        -5.0,
+        4.52,
+        -9.17
+      ],
+      "sizeStuds": [
+        0.0666,
+        0.26,
+        0.07
+      ],
+      "triangles": 36,
+      "hasTex": false,
+      "rgb": [
+        176,
+        106,
+        58
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Internals_Gunmetal": {
+      "positionStuds": [
+        -5.1,
+        4.3484,
+        -9.03
+      ],
+      "sizeStuds": [
+        0.28,
+        0.5967,
+        0.84
+      ],
+      "triangles": 112,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_TowerLED_LEDBlue": {
+      "positionStuds": [
+        -5.25,
+        4.1,
+        -9.03
+      ],
+      "sizeStuds": [
+        0.03,
+        0.04,
+        0.56
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        72,
+        192,
+        245
+      ],
+      "material": "Neon",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Internals_RubberDark": {
+      "positionStuds": [
+        -5.0531,
+        4.1627,
+        -8.7009
+      ],
+      "sizeStuds": [
+        0.18,
+        0.6614,
+        0.078
+      ],
+      "triangles": 140,
+      "hasTex": false,
+      "rgb": [
+        28,
+        30,
+        34
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Monitors_CastIron": {
+      "positionStuds": [
+        -8.7675,
+        3.52,
+        -9.455
+      ],
+      "sizeStuds": [
+        2.785,
+        0.08,
+        0.93
+      ],
+      "triangles": 120,
+      "hasTex": false,
+      "rgb": [
+        118,
+        122,
+        118
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Monitors_Gunmetal": {
+      "positionStuds": [
+        -8.865,
+        3.9,
+        -9.505
+      ],
+      "sizeStuds": [
+        2.11,
+        0.72,
+        0.53
+      ],
+      "triangles": 120,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Monitors_SlateCase": {
+      "positionStuds": [
+        -8.4893,
+        4.54,
+        -9.2782
+      ],
+      "sizeStuds": [
+        3.7386,
+        1.65,
+        0.5636
+      ],
+      "triangles": 120,
+      "hasTex": false,
+      "rgb": [
+        58,
+        64,
+        72
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_MainScreen_ScreenDark": {
+      "positionStuds": [
+        -7.9,
+        4.6,
+        -9.43
+      ],
+      "sizeStuds": [
+        2.38,
+        1.26,
+        0.03
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        20,
+        26,
+        34
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_SideScreen_ScreenDark": {
+      "positionStuds": [
+        -9.833,
+        4.54,
+        -9.1477
+      ],
+      "sizeStuds": [
+        0.8627,
+        1.5,
+        0.3042
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        20,
+        26,
+        34
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Keys_CreamDial": {
+      "positionStuds": [
+        -8.68,
+        3.58,
+        -8.48
+      ],
+      "sizeStuds": [
+        0.088,
+        0.036,
+        0.075
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        214,
+        210,
+        192
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Keys_Gunmetal": {
+      "positionStuds": [
+        -8.1025,
+        3.58,
+        -8.3225
+      ],
+      "sizeStuds": [
+        1.243,
+        0.036,
+        0.39
+      ],
+      "triangles": 2460,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_PC_Mug_CeramicWhite": {
+      "positionStuds": [
+        -10.249,
+        3.635,
+        -8.25
+      ],
+      "sizeStuds": [
+        0.382,
+        0.31,
+        0.28
+      ],
+      "triangles": 464,
+      "hasTex": false,
+      "rgb": [
+        228,
+        226,
+        220
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_Breaker_Body_Gunmetal": {
+      "positionStuds": [
+        -0.8,
+        5.45,
+        -10.5
+      ],
+      "sizeStuds": [
+        2.16,
+        2.76,
+        0.2
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_Breaker_Body_SteelCharcoal": {
+      "positionStuds": [
+        -0.8,
+        5.45,
+        -10.24
+      ],
+      "sizeStuds": [
+        2.16,
+        2.76,
+        0.32
+      ],
+      "triangles": 64,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_Breaker_Internals_CeramicWhite": {
+      "positionStuds": [
+        -0.8,
+        5.425,
+        -10.38
+      ],
+      "sizeStuds": [
+        1.35,
+        1.86,
+        0.06
+      ],
+      "triangles": 264,
+      "hasTex": false,
+      "rgb": [
+        228,
+        226,
+        220
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_Breaker_Copper_CopperCoil": {
+      "positionStuds": [
+        -0.8,
+        5.43,
+        -10.35
+      ],
+      "sizeStuds": [
+        1.315,
+        1.75,
+        0.04
+      ],
+      "triangles": 180,
+      "hasTex": false,
+      "rgb": [
+        176,
+        106,
+        58
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_Breaker_WiresRed_RedEnamel": {
+      "positionStuds": [
+        -1.333,
+        6.0815,
+        -10.295
+      ],
+      "sizeStuds": [
+        0.226,
+        0.1926,
+        0.0996
+      ],
+      "triangles": 140,
+      "hasTex": false,
+      "rgb": [
+        168,
+        40,
+        34
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_Breaker_WiresBlue_WireBlue": {
+      "positionStuds": [
+        -0.267,
+        5.0005,
+        -10.295
+      ],
+      "sizeStuds": [
+        0.226,
+        0.3102,
+        0.1012
+      ],
+      "triangles": 140,
+      "hasTex": false,
+      "rgb": [
+        42,
+        104,
+        196
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_Breaker_WiresYellow_WireYellow": {
+      "positionStuds": [
+        -0.7,
+        6.09,
+        -10.295
+      ],
+      "sizeStuds": [
+        0.2269,
+        0.1649,
+        0.1004
+      ],
+      "triangles": 28,
+      "hasTex": false,
+      "rgb": [
+        214,
+        172,
+        36
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_Breaker_Internals_SteelCharcoal": {
+      "positionStuds": [
+        -0.3,
+        6.17,
+        -10.31
+      ],
+      "sizeStuds": [
+        0.58,
+        0.52,
+        0.16
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_Breaker_Meter_ScreenDark": {
+      "positionStuds": [
+        -0.3,
+        6.21,
+        -10.22
+      ],
+      "sizeStuds": [
+        0.44,
+        0.3,
+        0.02
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        20,
+        26,
+        34
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_Breaker_Internals_AlumTrim": {
+      "positionStuds": [
+        -1.0225,
+        5.45,
+        -10.2075
+      ],
+      "sizeStuds": [
+        1.825,
+        1.96,
+        0.365
+      ],
+      "triangles": 208,
+      "hasTex": false,
+      "rgb": [
+        186,
+        192,
+        198
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_Breaker_Internals_CreamDial": {
+      "positionStuds": [
+        -0.8,
+        5.38,
+        -10.31
+      ],
+      "sizeStuds": [
+        1.15,
+        1.04,
+        0.12
+      ],
+      "triangles": 720,
+      "hasTex": false,
+      "rgb": [
+        214,
+        210,
+        192
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_Breaker_Toggles_RedEnamel": {
+      "positionStuds": [
+        -1.3,
+        5.42,
+        -10.23
+      ],
+      "sizeStuds": [
+        0.09,
+        0.72,
+        0.06
+      ],
+      "triangles": 120,
+      "hasTex": false,
+      "rgb": [
+        168,
+        40,
+        34
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_Breaker_Toggles_SteelCharcoal": {
+      "positionStuds": [
+        -0.7,
+        5.42,
+        -10.23
+      ],
+      "sizeStuds": [
+        0.89,
+        0.72,
+        0.06
+      ],
+      "triangles": 600,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_Breaker_Door_SteelCharcoal": {
+      "positionStuds": [
+        -2.2396,
+        5.45,
+        -9.1899
+      ],
+      "sizeStuds": [
+        0.7636,
+        2.7,
+        1.7914
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_Breaker_Internals_Gunmetal": {
+      "positionStuds": [
+        -2.5839,
+        5.45,
+        -8.4446
+      ],
+      "sizeStuds": [
+        0.0931,
+        0.32,
+        0.1262
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_Breaker_RedSwitch_RedEnamel": {
+      "positionStuds": [
+        0.38,
+        5.15,
+        -10.26
+      ],
+      "sizeStuds": [
+        0.16,
+        0.44,
+        0.2
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        168,
+        40,
+        34
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1P_Breaker_Internals_Brass": {
+      "positionStuds": [
+        -0.8,
+        5.45,
+        -10.34
+      ],
+      "sizeStuds": [
+        0.273,
+        2.96,
+        0.28
+      ],
+      "triangles": 104,
+      "hasTex": false,
+      "rgb": [
+        196,
+        160,
+        72
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    }
+  },
+  "shell": {},
+  "lights": {},
+  "signs": {},
+  "markers": {}
+}

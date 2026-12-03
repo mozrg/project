@@ -1,0 +1,438 @@
+{
+  "garageId": "G1V3_StorageTrolley",
+  "metersPerStud": 0.28,
+  "worldCenterXZ": [
+    70.0,
+    0.0
+  ],
+  "width": 26.0,
+  "height": 12.4,
+  "depth": 22.0,
+  "expectedHeightStuds": 7.61,
+  "minYStuds": 0.6,
+  "orientCheck": "V3 Storage and Trolley Pack",
+  "meshes": {
+    "G1S_Trolley_Wheels_RubberDark": {
+      "positionStuds": [
+        9.8,
+        2.3364,
+        -9.1
+      ],
+      "sizeStuds": [
+        3.58,
+        3.4673,
+        1.94
+      ],
+      "triangles": 908,
+      "hasTex": false,
+      "rgb": [
+        28,
+        30,
+        34
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1S_Trolley_Trim_Gunmetal": {
+      "positionStuds": [
+        9.8,
+        0.94,
+        -9.1
+      ],
+      "sizeStuds": [
+        3.18,
+        0.22,
+        1.74
+      ],
+      "triangles": 240,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1S_Trolley_Body_TealHammer": {
+      "positionStuds": [
+        9.8,
+        2.52,
+        -9.0725
+      ],
+      "sizeStuds": [
+        3.7,
+        2.94,
+        2.115
+      ],
+      "triangles": 360,
+      "hasTex": false,
+      "rgb": [
+        52,
+        84,
+        102
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1S_Trolley_Trim_RubberDark": {
+      "positionStuds": [
+        9.8,
+        2.52,
+        -9.1
+      ],
+      "sizeStuds": [
+        3.77,
+        2.9,
+        2.13
+      ],
+      "triangles": 240,
+      "hasTex": false,
+      "rgb": [
+        28,
+        30,
+        34
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1S_Trolley_Trim_SteelCharcoal": {
+      "positionStuds": [
+        9.2875,
+        2.58,
+        -9.005
+      ],
+      "sizeStuds": [
+        4.385,
+        2.4,
+        1.94
+      ],
+      "triangles": 360,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1S_Trolley_Pulls_AlumTrim": {
+      "positionStuds": [
+        9.5631,
+        2.7938,
+        -8.96
+      ],
+      "sizeStuds": [
+        3.7037,
+        2.3225,
+        2.0
+      ],
+      "triangles": 396,
+      "hasTex": false,
+      "rgb": [
+        186,
+        192,
+        198
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1S_Trolley_Pulls_Gunmetal": {
+      "positionStuds": [
+        7.5275,
+        3.34,
+        -9.1
+      ],
+      "sizeStuds": [
+        0.865,
+        0.7,
+        1.75
+      ],
+      "triangles": 180,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1S_Rack_Frame_RubberDark": {
+      "positionStuds": [
+        -11.3,
+        0.63,
+        2.1
+      ],
+      "sizeStuds": [
+        2.5,
+        0.06,
+        5.6
+      ],
+      "triangles": 240,
+      "hasTex": false,
+      "rgb": [
+        28,
+        30,
+        34
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1S_Rack_Frame_Gunmetal": {
+      "positionStuds": [
+        -11.3,
+        4.26,
+        2.1
+      ],
+      "sizeStuds": [
+        2.45,
+        7.2,
+        5.55
+      ],
+      "triangles": 240,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1S_Rack_Frame_SteelCharcoal": {
+      "positionStuds": [
+        -11.3,
+        3.93,
+        2.1
+      ],
+      "sizeStuds": [
+        2.4,
+        5.84,
+        5.52
+      ],
+      "triangles": 1312,
+      "hasTex": false,
+      "rgb": [
+        48,
+        53,
+        59
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1S_Rack_Shelves_OakPlank": {
+      "positionStuds": [
+        -11.3,
+        3.97,
+        2.1
+      ],
+      "sizeStuds": [
+        2.18,
+        5.76,
+        5.28
+      ],
+      "triangles": 240,
+      "hasTex": false,
+      "rgb": [
+        146,
+        102,
+        62
+      ],
+      "material": "WoodPlanks",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1S_Rack_Cases_OliveSteel": {
+      "positionStuds": [
+        -11.3,
+        1.62,
+        1.975
+      ],
+      "sizeStuds": [
+        1.65,
+        0.94,
+        4.5
+      ],
+      "triangles": 120,
+      "hasTex": false,
+      "rgb": [
+        68,
+        88,
+        60
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1S_Rack_CaseTrim_Gunmetal": {
+      "positionStuds": [
+        -11.2825,
+        4.9425,
+        2.0225
+      ],
+      "sizeStuds": [
+        1.725,
+        5.715,
+        4.635
+      ],
+      "triangles": 660,
+      "hasTex": false,
+      "rgb": [
+        68,
+        74,
+        80
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1S_Rack_CaseTrim_AlumTrim": {
+      "positionStuds": [
+        -10.9492,
+        4.693,
+        2.1935
+      ],
+      "sizeStuds": [
+        1.0215,
+        6.394,
+        4.223
+      ],
+      "triangles": 792,
+      "hasTex": false,
+      "rgb": [
+        186,
+        192,
+        198
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1S_Rack_Cases_TealHammer": {
+      "positionStuds": [
+        -11.3,
+        3.5,
+        0.8
+      ],
+      "sizeStuds": [
+        1.6,
+        0.9,
+        1.75
+      ],
+      "triangles": 60,
+      "hasTex": false,
+      "rgb": [
+        52,
+        84,
+        102
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1S_Rack_Crates_CrateWood": {
+      "positionStuds": [
+        -11.3,
+        5.63,
+        2.275
+      ],
+      "sizeStuds": [
+        1.72,
+        5.16,
+        4.1
+      ],
+      "triangles": 748,
+      "hasTex": false,
+      "rgb": [
+        152,
+        120,
+        82
+      ],
+      "material": "WoodPlanks",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1S_Rack_CrateSlats_OakPlank": {
+      "positionStuds": [
+        -11.3,
+        4.48,
+        2.254
+      ],
+      "sizeStuds": [
+        1.76,
+        2.87,
+        3.736
+      ],
+      "triangles": 360,
+      "hasTex": false,
+      "rgb": [
+        146,
+        102,
+        62
+      ],
+      "material": "WoodPlanks",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1S_Rack_CaseTrim_RubberDark": {
+      "positionStuds": [
+        -11.3,
+        7.53,
+        1.75
+      ],
+      "sizeStuds": [
+        1.04,
+        1.04,
+        0.8
+      ],
+      "triangles": 76,
+      "hasTex": false,
+      "rgb": [
+        28,
+        30,
+        34
+      ],
+      "material": "Fabric",
+      "transparency": 0.0,
+      "doubleSided": false
+    },
+    "G1S_Rack_OilCans_RedEnamel": {
+      "positionStuds": [
+        -11.3,
+        7.31,
+        3.725
+      ],
+      "sizeStuds": [
+        0.48,
+        0.92,
+        1.31
+      ],
+      "triangles": 120,
+      "hasTex": false,
+      "rgb": [
+        168,
+        40,
+        34
+      ],
+      "material": "Metal",
+      "transparency": 0.0,
+      "doubleSided": false
+    }
+  },
+  "shell": {},
+  "lights": {},
+  "signs": {},
+  "markers": {}
+}
